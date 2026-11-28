@@ -46,3 +46,26 @@ with a page-level justification.
 
 Row 0.23's comma-at-line-start symptom is now gone on the page, fixed by rows 0.24 and 0.25 rather than by a
 break-prohibition rule. It should be re-measured and closed with that explanation.
+
+---
+
+## Row 0.23 closed — `c2da9538`
+
+Row 0.23 was opened for a line beginning with a comma. A paragraph-level scan of the whole page now finds **no
+line in the visible region that begins with closing punctuation**: 100 blocks, 321 lines, and all 14 remaining
+hits are below **y=8500** — outside the 768px viewport — each starting with `.` at x=75.2 and not investigated.
+
+The two lines the row was opened for now read:
+
+    ... As of 2026, the most used browsers worldwide
+    ... As of 2023, an estimated 5.4 billion ...
+
+**The mechanism was never a missing break-prohibition rule.** An empty `<span>` held the whole remaining line
+(row 0.24), which forced a break; once that stopped, the run after it started mid-line and indented its
+continuation lines to its own x (row 0.25). Two ordinary layout defects, each fixed with its own fixture, and
+the punctuation symptom went with them.
+
+Four candidate causes had been eliminated by measurement before that — the `else if` re-layout at
+`layout.cpp:654-656`, a break-before-comma rule, the `display:none` element between the span and the comma, and
+a span-plus-comma fixture that did not reproduce. The instrument that closed it was `AETHERIS_TRACE_INLINE=1`,
+which was already in the engine.
