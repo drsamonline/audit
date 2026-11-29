@@ -1,12 +1,10 @@
 {
-  "repo": "app-memory",
-  "category": "mind-mental-health",
+  "repo": "remedy-relationship-explorer",
+  "category": "medical-health",
   "kind": "update",
-  "date": "2026-11-28",
-  "commentary": "Memory was updated yesterday, and most of the change is about the screen it lands on.\n\nIt keeps the day: what you saw, where, a clip if you did not want to type. Everything is encrypted at rest with a key derived from your passphrase, which is never stored.\n\nWhat changed:\n- The app now sizes itself to the window it is open in: type scales, and the container no longer pins everything into a narrow column.\n- The landing page is a vault door now, not a card, which is closer to what the app is.\n- A new test opens the page and checks it draws something, so a blank build cannot pass quietly.\n\nWhat did not change, and matters more:\n- Search decrypts in memory at the moment you ask. No index on disk, and no network code at all.\n- The export is ciphertext. A plaintext export would be the one hole in the design.\n- If storage fails, capture stops and says so, and names the oldest hour lost, rather than going quiet.\n- There is no always-listening capture or transcription, because there is no speech model here; the words are typed or the clip is kept and marked.\n\nFree, offline, no account, no telemetry. Windows, Android, Linux, or the browser.\n\nhttps://drsamonline.github.io/app-memory/",
-  "link": "https://drsamonline.github.io/app-memory/",
-  "screenshot": null,
-  "status": "published",
-  "post_urn": "urn:li:share:7532317347101949952",
-  "posted_at": "2026-11-28T11:10:04+05:30"
+  "date": "2026-11-29",
+  "commentary": "Remedy Relationship Explorer was updated this week, mostly under the bonnet: the build pipeline is now pinned, so the Windows and Android builds come from exactly the same HTML file every time, and the repo screenshot now shows the live app.\n\nWhat it is: an offline study and reference tool for homeopathic remedy relationships. 686 remedies and 7,786 links (complementary, antidotal, inimical, follows well, compare), pulled from four public-domain materia medicas: Boericke, Clarke, Hering and Allen.\n\nWhat it actually does:\n- Search by symptom, not only by name. \"burning itching worse heat\" returns Sulphur, Oenanthe, Selenium, Fagopyrum.\n- Every link carries a superscript, B, C, H or A, so you can see which book it came from before trusting it.\n- A \"corroborated only\" filter keeps just the links confirmed by two or more books: 928 of the 7,786.\n- One HTML file. No server, no account, no telemetry, nothing leaves the device.\n\nThe data is OCR from books published between 1879 and 1927, so it can contain errors. Check anything that matters against the printed page. Study and reference only, not medical advice.\n\nhttps://drsamonline.github.io/remedy-relationship-explorer/",
+  "link": "https://drsamonline.github.io/remedy-relationship-explorer/",
+  "screenshot": "state/pending/remedy-relationship-explorer-shot.png",
+  "status": "pending"
 }
