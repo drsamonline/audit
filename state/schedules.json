@@ -12,6 +12,7 @@
  "NEO/mutants.yml": "0 6 * * 6\"      # Saturdays, 06:00 UTC",
  "NEO/security.yml": "0 5 * * 1\"      # Mondays, 05:00 UTC \u2014 advisories appear without a push",
  "UniRep/links.yml": "0 6 * * 1\" # Mondays, 06:00 UTC \u2014 catches links that rot remotely",
+ "a2z/live.yml": "0 3 * * 1' # Mondays, 03:00 UTC \u2014 a deploy that rots is a deploy that broke",
  "app-builder/kit-tests.yml": "0 5 * * 3\"   # weekly, Wednesday 05:00 UTC",
  "audit/contrast.yml": "25 5 * * 1\"        # Mondays, after the health run",
  "audit/health.yml": "51 3 * * *\"   # daily 03:43 UTC - clear of every other cron",
@@ -30,5 +31,9 @@
  "lm-kit/corpus.yml": "0 3 * * 1\"   # Mondays, 03:00 UTC",
  "local-first-tools/link-check.yml": "0 9 * * 1",
  "skills/refresh.yml": "23 3 * * 1\"   # weekly, Monday 03:23 UTC",
+ "smlz/codeql.yml": "17 5 * * 3\"      # Wednesdays, 05:17 UTC",
+ "smlz/links.yml": "41 4 * * 1\"      # Mondays, 04:41 UTC",
+ "smlz/ratio.yml": "47 6 * * 1\"      # Mondays, 06:47 UTC",
+ "smlz/smoke.yml": "23 6 * * *\"      # daily, 06:23 UTC \u2014 a host can change without a push",
  "ziptastic/vendor-check.yml": "17 4 * * 1"
 }
