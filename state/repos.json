@@ -6236,7 +6236,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-11-30T13:52:53Z",
+   "pushed_at": "2026-11-30T14:18:46Z",
    "readable": true,
    "releases": [
     {
@@ -10438,6 +10438,12 @@
    "releases": [
     {
      "assets": [
+      "planner-pro-14.9.0-android.apk"
+     ],
+     "tag": "v14.9.0"
+    },
+    {
+     "assets": [
       "planner-pro-15.2.0-android.apk",
       "planner-pro-15.2.0-macos-arm64.dmg",
       "planner-pro-15.2.0-windows-portable.exe",
@@ -10483,18 +10489,6 @@
       "planner-pro_14.10.0_amd64.deb"
      ],
      "tag": "v14.10.0"
-    },
-    {
-     "assets": [
-      "planner-pro-14.9.0-android.apk",
-      "planner-pro-14.9.0-macos-arm64.dmg",
-      "planner-pro-14.9.0-windows-portable.exe",
-      "planner-pro-14.9.0-windows-setup.exe",
-      "planner-pro-web.zip",
-      "planner-pro.html",
-      "planner-pro_14.9.0_amd64.deb"
-     ],
-     "tag": "v14.9.0"
     }
    ],
    "root_files": [
@@ -11767,6 +11761,10 @@
    "pushed_at": "2026-11-30T05:57:24Z",
    "readable": true,
    "releases": [
+    {
+     "assets": [],
+     "tag": "v0.10.0"
+    },
     {
      "assets": [],
      "tag": "v0.12.1"
