@@ -41,3 +41,19 @@ earlier than the reference, which is row 0.22's documented font-width residual a
 A spacing test must not hardcode a space width. Comparing a word's position against the same word in one run
 makes the assertion font-independent, and it is the difference between a test that survives a font change and
 one that has to be rewritten.
+
+---
+
+## Also today — the `sans-serif` face question, answered by measurement
+
+Row 0.22 left open whether to prefer **Liberation Sans** over Noto Sans for `sans-serif`. Chromium's
+`sans-serif` on this machine resolves to Liberation (385px for the test string against Noto's 405px), so
+matching it would close the 20px gap that has been the residual on every line-breaking comparison since.
+
+**Tried it: preferring Liberation gives 41544/49152 = 84.5% against Noto's 42373/49152 = 86.2% — 1.7 points
+worse, 829 pixels.** The page's text does not follow chromium's `sans-serif` choice even where the string
+metric agrees. The experiment was reverted and the candidate order left as it is.
+
+The value here is not the answer but its shape: a decision that had been argued twice from principle is now a
+number, and the argument for Liberation — which is sound on its own terms — would have cost 829 pixels.
+Recorded on row 0.22 and in `HANDOVER` 7t so it does not get reopened without the measurement.
