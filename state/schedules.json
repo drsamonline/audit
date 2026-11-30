@@ -21,7 +21,7 @@
  "control-panel/scan.yml": "40 8 * * 2\"   # weekly, Tuesday 06:00 UTC",
  "corpus-extendum/scan.yml": "0 3 * * 1",
  "dashboard/refresh.yml": "47 3 * * 2\"   # weekly, Tuesday 03:47 UTC",
- "drsamonline.github.io/refresh-hub.yml": "37 3 * * *\"   # daily, 03:37 UTC - clear of update-profile at 03:17",
+ "drsamonline.github.io/refresh-hub.yml": "37 */6 * * *\"   # 00:37, 06:37, 12:37, 18:37 UTC",
  "drsamonline/metrics.yml": "13 4 * * 2\"   # weekly, Tuesday 04:00 UTC",
  "drsamonline/update-profile.yml": "17 3 * * *\"   # daily, 03:17 UTC",
  "heavenzip/sync-binaries.yml": "23 5 * * *",
@@ -33,6 +33,7 @@
  "skills/refresh.yml": "23 3 * * 1\"   # weekly, Monday 03:23 UTC",
  "smlz/codeql.yml": "17 5 * * 3\"      # Wednesdays, 05:17 UTC",
  "smlz/links.yml": "41 4 * * 1\"      # Mondays, 04:41 UTC",
+ "smlz/perf.yml": "13 7 * * 1\"      # Mondays, 07:13 UTC",
  "smlz/ratio.yml": "47 6 * * 1\"      # Mondays, 06:47 UTC",
  "smlz/smoke.yml": "23 6 * * *\"      # daily, 06:23 UTC \u2014 a host can change without a push",
  "ziptastic/vendor-check.yml": "17 4 * * 1"
