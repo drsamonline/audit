@@ -1,12 +1,10 @@
 {
-  "repo": "remedy-relationship-explorer",
-  "category": "medical-health",
-  "kind": "update",
-  "date": "2026-11-29",
-  "commentary": "Spent this week on Remedy Relationship Explorer, and almost none of it is visible in the app. The build pipeline is now pinned to a fixed version, so the Windows and Android builds come off the same HTML file every time instead of drifting apart. The screenshot on the repo also got refreshed; it was showing an older build.\n\nThe app itself: 686 remedies, 7,786 relationships, all pulled from four public-domain materia medicas (Boericke, Clarke, Hering, Allen). You can search by symptom rather than by name, so \"burning itching worse heat\" brings up Sulphur, Oenanthe, Selenium and Fagopyrum. Every relationship carries a small superscript, B, C, H or A, telling you which book it came from. A corroborated-only filter keeps the 928 relationships confirmed by two or more books.\n\nIt is one HTML file. No server, no account, no telemetry, nothing leaves the machine, and it works with the network off.\n\nOne caveat: the data is OCR from books printed between 1879 and 1927, so it carries errors. Check anything that matters against the printed page. This is for study and reference, not medical advice.\n\nhttps://drsamonline.github.io/remedy-relationship-explorer/",
-  "link": "https://drsamonline.github.io/remedy-relationship-explorer/",
-  "screenshot": "state/pending/remedy-relationship-explorer-shot.png",
-  "status": "published",
-  "post_urn": "urn:li:share:7532666201123229696",
-  "posted_at": "2026-11-29T10:16:00+05:30"
+ "repo": "unstoppable-mind-companion",
+ "category": "lifestyle-wellness",
+ "kind": "rotation",
+ "date": "2026-11-30",
+ "commentary": "A book about changing habits has an obvious flaw: the exercises sit on a page you close. This companion app is my attempt to fix that for The Unstoppable Mind \u2014 the book's key points and its exercises in a form you can carry on your phone.\n\nWhat is in it: the five big ideas, one chapter at a time; the exercise from each chapter, broken into tickable moves; a 7-day challenge with one small action a day; 12 flashcards of the book's key terms; and a toolkit of nine practical moves, including the five-second move, if-then plans and the three A's.\n\nThe whole thing is one 30 KB HTML file with no JavaScript at all. The tabs, flashcards and checkboxes are plain HTML and CSS, so it still works where scripts are blocked, it opens with the network switched off, and it adds to a home screen in one tap. Your ticks and notes stay on your device: no accounts, no tracking, nothing leaves the phone.\n\nWindows and Android builds are in the releases if you would rather not use a browser.\n\nhttps://drsamonline.github.io/unstoppable-mind-companion/",
+ "link": "https://drsamonline.github.io/unstoppable-mind-companion/",
+ "screenshot": "state/pending/unstoppable-mind-companion-shot.png",
+ "status": "pending"
 }
