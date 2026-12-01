@@ -1,11 +1,10 @@
 {
- "repo": "unstoppable-mind-companion",
- "category": "lifestyle-wellness",
- "kind": "rotation",
- "date": "2026-11-30",
- "commentary": "A book about changing habits has an obvious flaw: the exercises sit on a page you close. This companion app is my attempt to fix that for The Unstoppable Mind — the book's key points and its exercises in a form you can carry on your phone.\n\nWhat is in it: the five big ideas, one chapter at a time; the exercise from each chapter, broken into tickable moves; a 7-day challenge with one small action a day; 12 flashcards of the book's key terms; and a toolkit of nine practical moves, including the five-second move, if-then plans and the three A's.\n\nThe whole thing is one 30 KB HTML file with no JavaScript at all. The tabs, flashcards and checkboxes are plain HTML and CSS, so it still works where scripts are blocked, it opens with the network switched off, and it adds to a home screen in one tap. Your ticks and notes stay on your device: no accounts, no tracking, nothing leaves the phone.\n\nWindows and Android builds are in the releases if you would rather not use a browser.\n\nhttps://drsamonline.github.io/unstoppable-mind-companion/",
- "link": "https://drsamonline.github.io/unstoppable-mind-companion/",
- "screenshot": "state/pending/unstoppable-mind-companion-shot.png",
- "status": "published",
- "post_urn": "urn:li:share:7533017926619283457"
+ "repo": "abhilekh",
+ "category": "medical-health",
+ "kind": "update",
+ "date": "2026-12-01",
+ "commentary": "Just updated Abhilekh: the Gujarati translation of the patient-facing documents is now in every pack, not just the homoeopathy one.\n\nAbhilekh builds the accreditation paperwork an Indian hospital has to keep — NABH 6th Edition, NABH Entry Level, AYUSH, SHCO and the NCH MES homoeopathy pack. 246 templates, all filled from one set of master settings: hospital identity, signatories, departments, licences. Documents come out pre-filled instead of blank.\n\nSpecifics:\n- Rights charter, consent and grievance forms print in Hindi, Marathi and Gujarati.\n- Export stays blocked until a document is complete, so a half-filled form cannot leave the desk.\n- True A4 output with running header, footer, page X of Y and a signature and seal block.\n- An audit hash chain records who changed what; backup and restore move the set between machines.\n- Optional passphrase, AES-256-GCM at rest.\n\nOne classic script, no build step, no server, no account. It runs from a file:// path or the Windows and Linux zips in the releases, with the network off. The bundled repertory is Boericke 1927, 5,415 rubrics.\n\nNot legal advice, and not a substitute for the published standards.\n\nhttps://drsamonline.github.io/abhilekh/",
+ "link": "https://drsamonline.github.io/abhilekh/",
+ "screenshot": null,
+ "status": "pending"
 }
