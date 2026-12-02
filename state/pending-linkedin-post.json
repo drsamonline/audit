@@ -1,11 +1,10 @@
 {
- "repo": "abhilekh",
- "category": "medical-health",
- "kind": "update",
- "date": "2026-12-01",
- "commentary": "Just updated Abhilekh: the Gujarati translation of the patient-facing documents is now in every pack, not just the homoeopathy one.\n\nAbhilekh builds the accreditation paperwork an Indian hospital has to keep — NABH 6th Edition, NABH Entry Level, AYUSH, SHCO and the NCH MES homoeopathy pack. 246 templates, all filled from one set of master settings: hospital identity, signatories, departments, licences. Documents come out pre-filled instead of blank.\n\nSpecifics:\n- Rights charter, consent and grievance forms print in Hindi, Marathi and Gujarati.\n- Export stays blocked until a document is complete, so a half-filled form cannot leave the desk.\n- True A4 output with running header, footer, page X of Y and a signature and seal block.\n- An audit hash chain records who changed what; backup and restore move the set between machines.\n- Optional passphrase, AES-256-GCM at rest.\n\nOne classic script, no build step, no server, no account. It runs from a file:// path or the Windows and Linux zips in the releases, with the network off. The bundled repertory is Boericke 1927, 5,415 rubrics.\n\nNot legal advice, and not a substitute for the published standards.\n\nhttps://drsamonline.github.io/abhilekh/",
- "link": "https://drsamonline.github.io/abhilekh/",
- "screenshot": "state/pending/abhilekh-shot.png",
- "status": "published",
- "post_urn": "urn:li:share:7533396582852096001"
+  "repo": "open-materia-medica",
+  "category": "medical-health",
+  "kind": "update",
+  "date": "2026-12-02",
+  "commentary": "Open Materia Medica was updated yesterday. The reader now uses the full width of a laptop screen instead of a narrow phone column, and the pages had a quiet design pass — flat panels, hairlines, labels that stay out of the way. I also fixed a landing-page header where the text had gone invisible.\n\nThe library behind it is unchanged: 344 remedy portraits in plain language, drawn from public-domain Boericke, Clarke, Kent, Allen, Nash and Farrington.\n\nThe part I care about most is structure. Every chapter keeps three different statements apart — what the old books claim a remedy answers, what is established about the source substance, and what trials of the preparations themselves show, null results included. A substance's pharmacology can be real and still tell you nothing about the remedy made from it.\n\nAlso inside: 66 conditions with their most-used remedies, a mini-repertory, a side-by-side compare view, study flashcards, and a 34-term classical glossary. It installs as a PWA and works offline; the Android app is 2.4 MB with no libraries. No accounts, no server, no tracking.\n\nEducational reference only, not medical advice.\n\nhttps://drsamonline.github.io/open-materia-medica/",
+  "link": "https://drsamonline.github.io/open-materia-medica/",
+  "screenshot": "state/pending/open-materia-medica-shot.png",
+  "status": "pending"
 }
