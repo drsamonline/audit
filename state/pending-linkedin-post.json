@@ -6,5 +6,7 @@
   "commentary": "Open Materia Medica was updated yesterday. The reader now uses the full width of a laptop screen instead of a narrow phone column, and the pages had a quiet design pass — flat panels, hairlines, labels that stay out of the way. I also fixed a landing-page header where the text had gone invisible.\n\nThe library behind it is unchanged: 344 remedy portraits in plain language, drawn from public-domain Boericke, Clarke, Kent, Allen, Nash and Farrington.\n\nThe part I care about most is structure. Every chapter keeps three different statements apart — what the old books claim a remedy answers, what is established about the source substance, and what trials of the preparations themselves show, null results included. A substance's pharmacology can be real and still tell you nothing about the remedy made from it.\n\nAlso inside: 66 conditions with their most-used remedies, a mini-repertory, a side-by-side compare view, study flashcards, and a 34-term classical glossary. It installs as a PWA and works offline; the Android app is 2.4 MB with no libraries. No accounts, no server, no tracking.\n\nEducational reference only, not medical advice.\n\nhttps://drsamonline.github.io/open-materia-medica/",
   "link": "https://drsamonline.github.io/open-materia-medica/",
   "screenshot": "state/pending/open-materia-medica-shot.png",
-  "status": "pending"
+  "status": "published",
+  "published_urn": "urn:li:share:7533857653618388992",
+  "published_at": "2026-12-02T11:45:00+05:30"
 }
