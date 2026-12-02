@@ -1,28 +1,29 @@
 {
- "_note": "Repos already posted to LinkedIn, per Asia/Kolkata month. Read and updated by the daily LinkedIn cron so the same app is never posted twice in one month.",
- "2026-11": [
-  "app-opd-register",
-  "lexora",
-  "NEO",
-  "HMS",
-  "The_Browser",
-  "boericke-repertory",
-  "app-panchang",
-  "conqueror-os",
-  "SmartNotes",
-  "idle-city-ages-of-growth",
-  "open-materia-medica",
-  "app-organon-reader",
-  "Repertorium-Publicum",
-  "the-symphony-companion",
-  "app-attention",
-  "app-memory-palace",
-  "app-memory",
-  "remedy-relationship-explorer",
-  "unstoppable-mind-companion"
- ],
- "_scope": "HARD-BOUND SCOPE. Posts cover medical/health, mind/mental-health and lifestyle/wellness apps only. No games, no dev tooling, no kits or engines, no infrastructure, no data dumps, no astrology/numerology, no finance, no general office utilities. The authoritative, machine-readable rule is state/linkedin-scope.json in this repo - read it and obey it on every run; it overrides the job prompt. Confirmed by Dr Momin on 2026-11-24, hard-bound 2026-11-26. If a repo's category is unclear, skip it. Repos outside that scope are never chosen.",
- "2026-12": [
-  "abhilekh"
- ]
+  "_note": "Repos already posted to LinkedIn, per Asia/Kolkata month. Read and updated by the daily LinkedIn cron so the same app is never posted twice in one month.",
+  "2026-11": [
+    "app-opd-register",
+    "lexora",
+    "NEO",
+    "HMS",
+    "The_Browser",
+    "boericke-repertory",
+    "app-panchang",
+    "conqueror-os",
+    "SmartNotes",
+    "idle-city-ages-of-growth",
+    "open-materia-medica",
+    "app-organon-reader",
+    "Repertorium-Publicum",
+    "the-symphony-companion",
+    "app-attention",
+    "app-memory-palace",
+    "app-memory",
+    "remedy-relationship-explorer",
+    "unstoppable-mind-companion"
+  ],
+  "_scope": "HARD-BOUND SCOPE. Posts cover medical/health, mind/mental-health and lifestyle/wellness apps only. No games, no dev tooling, no kits or engines, no infrastructure, no data dumps, no astrology/numerology, no finance, no general office utilities. The authoritative, machine-readable rule is state/linkedin-scope.json in this repo - read it and obey it on every run; it overrides the job prompt. Confirmed by Dr Momin on 2026-11-24, hard-bound 2026-11-26. If a repo's category is unclear, skip it. Repos outside that scope are never chosen.",
+  "2026-12": [
+    "abhilekh",
+    "open-materia-medica"
+  ]
 }
