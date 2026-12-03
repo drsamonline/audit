@@ -6,5 +6,7 @@
   "commentary": "Whether a remedy runs chilly or hot is about the first question a homeopath asks a book, and the books answer far less often than we assume. Of 366 remedies behind Thermals, only 115 carry a thermal statement in any source. The other 251 are unclassified.\n\nSo the app shows the quotes and stays with them. One row is one remedy, one source, one sentence in that source's own words, and above them a summary computed from those sentences: sources agree, sources disagree, or one source only, the common case, and not agreement.\n\nThe rule is narrow on purpose: a modality changes a state, it is not the state. The fragment floor is 12 characters rather than 20, and the reason is a line from Jahr's Manual of 1847: \"Chilly disposition.\" Nineteen characters, Cistus, exactly the line this app exists to show.\n\nThree sources: Jahr's Manual of 1847 and Bell of 1906, both public domain, and my own Open Materia Medica, quoted with permission. 164 sentences, twelve remedies where two sources speak. The books are OCR, so names arrive damaged, NTJX VOMICA for Nux vomica, each correction beside the printed name.\n\nOffline, no accounts, no telemetry, one page.\n\nhttps://drsamonline.github.io/app-thermals/",
   "link": "https://drsamonline.github.io/app-thermals/",
   "screenshot": "state/pending/app-thermals-shot.png",
-  "status": "pending"
+  "status": "published",
+  "published_urn": "urn:li:share:7534101523778236416",
+  "published_at": "2026-12-03T09:19:00+05:30"
 }
