@@ -1,12 +1,10 @@
 {
-  "repo": "open-materia-medica",
+  "repo": "app-thermals",
   "category": "medical-health",
-  "kind": "update",
-  "date": "2026-12-02",
-  "commentary": "Open Materia Medica was updated yesterday. The reader now uses the full width of a laptop screen instead of a narrow phone column, and the pages had a quiet design pass — flat panels, hairlines, labels that stay out of the way. I also fixed a landing-page header where the text had gone invisible.\n\nThe library behind it is unchanged: 344 remedy portraits in plain language, drawn from public-domain Boericke, Clarke, Kent, Allen, Nash and Farrington.\n\nThe part I care about most is structure. Every chapter keeps three different statements apart — what the old books claim a remedy answers, what is established about the source substance, and what trials of the preparations themselves show, null results included. A substance's pharmacology can be real and still tell you nothing about the remedy made from it.\n\nAlso inside: 66 conditions with their most-used remedies, a mini-repertory, a side-by-side compare view, study flashcards, and a 34-term classical glossary. It installs as a PWA and works offline; the Android app is 2.4 MB with no libraries. No accounts, no server, no tracking.\n\nEducational reference only, not medical advice.\n\nhttps://drsamonline.github.io/open-materia-medica/",
-  "link": "https://drsamonline.github.io/open-materia-medica/",
-  "screenshot": "state/pending/open-materia-medica-shot.png",
-  "status": "published",
-  "published_urn": "urn:li:share:7533857653618388992",
-  "published_at": "2026-12-02T11:45:00+05:30"
+  "kind": "rotation",
+  "date": "2026-12-03",
+  "commentary": "Open a materia medica and \"chilly patient\" sounds settled. It is not. Across the three sources I bundled for Thermals, only 115 of 366 remedies carry even one thermal statement. The other 251 come back unclassified - no quote, no summary, no guess.\n\nThermals is a small reference built to keep that gap visible. Look up a remedy and read what each source says about its thermal reaction in its own words, with the source named. Where two or more speak, it says whether they agree or disagree. Where only one speaks - the common case - it says \"one source only\", because one voice is not agreement.\n\nBehind it: 164 quoted sentences, three sources (Jahr 1847, Bell 1906, my own Open Materia Medica), 12 remedies carried by two sources, and 27 entries dropped where the transcription had merged two remedies.\n\nNames arrive damaged from OCR - NTJX VOMICA for Nux vomica. Every correction is listed with the authority that confirmed it, and the app shows the printed name beside the corrected one, so a reader can check it rather than trust it.\n\nIt never assigns or averages a thermal state, or selects a remedy.\n\nOne page, offline, no accounts, no telemetry.\n\nhttps://drsamonline.github.io/app-thermals/",
+  "link": "https://drsamonline.github.io/app-thermals/",
+  "screenshot": "state/pending/app-thermals-shot.png",
+  "status": "pending"
 }
