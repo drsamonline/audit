@@ -1,7 +1,12 @@
 # audit
 
-[![Licence](https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-3f7a52
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="audit — The change log for the drsamonline fleet: what was measured, what was fixed, and the evidence." width="100%">
+</p>
+<!-- visual:end -->
 
+[![Licence](https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-3f7a52
 
 ![Screenshot](docs/shot.png)
 The change log for the drsamonline fleet — **197 repositories, 383 workflow files, 38 scheduled jobs**.
