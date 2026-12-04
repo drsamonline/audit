@@ -1,12 +1,31 @@
 {
-  "repo": "app-thermals",
-  "category": "medical-health",
+  "repo": "bmi-bmr-tdee-macros-fluid-calculator",
+  "category": "lifestyle-wellness",
   "kind": "rotation",
-  "date": "2026-12-03",
-  "commentary": "Whether a remedy runs chilly or hot is about the first question a homeopath asks a book, and the books answer far less often than we assume. Of 366 remedies behind Thermals, only 115 carry a thermal statement in any source. The other 251 are unclassified.\n\nSo the app shows the quotes and stays with them. One row is one remedy, one source, one sentence in that source's own words, and above them a summary computed from those sentences: sources agree, sources disagree, or one source only, the common case, and not agreement.\n\nThe rule is narrow on purpose: a modality changes a state, it is not the state. The fragment floor is 12 characters rather than 20, and the reason is a line from Jahr's Manual of 1847: \"Chilly disposition.\" Nineteen characters, Cistus, exactly the line this app exists to show.\n\nThree sources: Jahr's Manual of 1847 and Bell of 1906, both public domain, and my own Open Materia Medica, quoted with permission. 164 sentences, twelve remedies where two sources speak. The books are OCR, so names arrive damaged, NTJX VOMICA for Nux vomica, each correction beside the printed name.\n\nOffline, no accounts, no telemetry, one page.\n\nhttps://drsamonline.github.io/app-thermals/",
-  "link": "https://drsamonline.github.io/app-thermals/",
-  "screenshot": "state/pending/app-thermals-shot.png",
-  "status": "published",
-  "published_urn": "urn:li:share:7534101523778236416",
-  "published_at": "2026-12-03T09:19:00+05:30"
+  "date": "2026-12-04",
+  "commentary": "A BMI of 23.3 is overweight on the Indian cut-off and normal on the WHO one. Both tables are right. One that shows only a single table has quietly chosen for you.\n\nThis one shows both, then prints the arithmetic under every number: BMI = 69 ÷ 1.72², BMR = 10×69 + 6.25×172 − 5×34 + 5, TDEE = 1600 × 1.55. Creatinine clearance, Cockcroft–Gault, comes with its limits in the same panel: adults only, steady state only, not valid in pregnancy or at extremes of body size. Kidney function is in the news this week; a formula you can read is the difference between a number and an argument.\n\nFluids: 30 mL/kg a day, adjusted for climate, exercise, fever and breastfeeding, in millilitres, litres and glasses.\n\nIt is one HTML file. Offline, no accounts, no telemetry. Entries stay on the device, export as a passphrase-encrypted CSV, and each record carries the SHA-256 of the one before it, so an edited log is named at the first break instead of hidden. 74 self-checks ship inside it; the eleven needing the browser's crypto print SKIP rather than pretend they passed.\n\nA decision aid, not a diagnosis, no substitute for your doctor.\n\nhttps://drsamonline.github.io/bmi-bmr-tdee-macros-fluid-calculator/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #MedicalApps #OfflineFirst #Nutrition",
+  "link": "https://drsamonline.github.io/bmi-bmr-tdee-macros-fluid-calculator/",
+  "screenshot": "state/pending/bmi-bmr-tdee-macros-fluid-calculator-shot.png",
+  "keywords_used": [
+    "creatinine clearance",
+    "kidney function"
+  ],
+  "trend_shortlist": [
+    "kidney disease early detection (serum creatinine, UACR)",
+    "creatinine clearance",
+    "'feverless' cough and temperature swings",
+    "packaged drinking water safety",
+    "medicine MRP vs landing cost"
+  ],
+  "hashtags": [
+    "#Healthcare",
+    "#DigitalHealth",
+    "#OpenSource",
+    "#ClinicalPractice",
+    "#MedicalApps",
+    "#OfflineFirst",
+    "#Nutrition"
+  ],
+  "opening_device": "one BMI value, two conflicting cut-off tables",
+  "status": "pending"
 }
