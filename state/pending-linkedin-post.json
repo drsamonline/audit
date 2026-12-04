@@ -27,5 +27,7 @@
     "#Nutrition"
   ],
   "opening_device": "one BMI value, two conflicting cut-off tables",
-  "status": "pending"
+  "status": "published",
+  "published_urn": "urn:li:share:7534465724157976576",
+  "published_at": "2026-12-04T09:27:00+05:30"
 }
