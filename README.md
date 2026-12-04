@@ -9,7 +9,7 @@
 [![Licence](https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-3f7a52
 
 ![Screenshot](docs/shot.png)
-The change log for the drsamonline fleet — **197 repositories, 383 workflow files, 38 scheduled jobs**.
+The change log for the drsamonline fleet — **198 repositories, 386 workflow files, 40 scheduled jobs**.
 
 Every audit, fix and correction lands here, with the evidence. Nothing in this repo is a plan for
 later; if it says a thing was done, the `log/` entry that claims it carries the before-and-after.
