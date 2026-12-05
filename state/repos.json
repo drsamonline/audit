@@ -1,5 +1,5 @@
 {
- "count": 198,
+ "count": 200,
  "repos": {
   "APEX": {
    "archived": false,
@@ -12,7 +12,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T12:14:16Z",
+   "pushed_at": "2026-12-05T12:29:30Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -538,7 +538,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-04T00:55:48Z",
+   "pushed_at": "2026-12-04T06:49:15Z",
    "readable": true,
    "releases": [
     {
@@ -2004,7 +2004,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T10:52:55Z",
+   "pushed_at": "2026-12-04T18:41:25Z",
    "readable": true,
    "releases": [
     {
@@ -2057,7 +2057,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "GPL-3.0",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:22:39Z",
+   "pushed_at": "2026-12-04T13:57:04Z",
    "readable": true,
    "releases": [
     {
@@ -2370,7 +2370,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T11:47:40Z",
+   "pushed_at": "2026-12-05T03:42:46Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -2478,6 +2478,97 @@
    "workflow_files": [
     "build-apps.yml",
     "test.yml"
+   ]
+  },
+  "Samhati": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "A coding agent whose model is optional and never trusted with execution. 26 languages, a deterministic risk gate before every command, verification that decides what \"done\" means, plus security, performance and reverse-engineering engines. Zero dependencies.",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-05T12:19:00Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "samhati-1.14.0-py3-none-any.whl",
+      "samhati-1.14.0.tar.gz"
+     ],
+     "tag": "v1.14.0"
+    },
+    {
+     "assets": [
+      "samhati-1.13.0-py3-none-any.whl",
+      "samhati-1.13.0.tar.gz"
+     ],
+     "tag": "v1.13.0"
+    },
+    {
+     "assets": [
+      "samhati-1.12.0-py3-none-any.whl",
+      "samhati-1.12.0.tar.gz"
+     ],
+     "tag": "v1.12.0"
+    },
+    {
+     "assets": [
+      "samhati-1.11.0-py3-none-any.whl",
+      "samhati-1.11.0.tar.gz"
+     ],
+     "tag": "v1.11.0"
+    },
+    {
+     "assets": [
+      "samhati-1.10.0-py3-none-any.whl",
+      "samhati-1.10.0.tar.gz"
+     ],
+     "tag": "v1.10.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    ".samhati",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "SECURITY.md",
+    "assets",
+    "bin",
+    "evals",
+    "pyproject.toml",
+    "samhati.example.json",
+    "samhati.schema.json",
+    "samhati",
+    "scripts",
+    "tests"
+   ],
+   "topics": [
+    "coding",
+    "coding-agent",
+    "coding-agents",
+    "coding-assistant",
+    "javascript",
+    "llm",
+    "llm-agents",
+    "llm-tools",
+    "llms",
+    "model",
+    "rust",
+    "vibe-coding",
+    "vibecoding"
+   ],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "publish.yml"
    ]
   },
   "Scrap-and-Gun": {
@@ -2600,7 +2691,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:23:59Z",
+   "pushed_at": "2026-12-05T00:58:23Z",
    "readable": true,
    "releases": [
     {
@@ -2786,7 +2877,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:24:30Z",
+   "pushed_at": "2026-12-04T06:41:49Z",
    "readable": true,
    "releases": [
     {
@@ -3189,10 +3280,11 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-04T04:41:00Z",
+   "pushed_at": "2026-12-05T12:36:04Z",
    "readable": true,
    "releases": [],
    "root_files": [
+    ".github",
     ".gitignore",
     ".nojekyll",
     "LICENSE",
@@ -3201,6 +3293,8 @@
     "assets",
     "docs",
     "index.html",
+    "package-lock.json",
+    "package.json",
     "play",
     "serve.py",
     "tools"
@@ -3214,7 +3308,9 @@
     "town-architecture-and-engineering"
    ],
    "upstream": null,
-   "workflow_files": []
+   "workflow_files": [
+    "test.yml"
+   ]
   },
   "a2z": {
    "archived": false,
@@ -4758,7 +4854,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:17:26Z",
+   "pushed_at": "2026-12-05T00:58:10Z",
    "readable": true,
    "releases": [
     {
@@ -6555,7 +6651,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-04T04:50:20Z",
+   "pushed_at": "2026-12-05T12:39:45Z",
    "readable": true,
    "releases": [
     {
@@ -7674,7 +7770,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:20:36Z",
+   "pushed_at": "2026-12-05T00:50:55Z",
    "readable": true,
    "releases": [
     {
@@ -7744,7 +7840,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-04T04:29:39Z",
+   "pushed_at": "2026-12-05T12:11:18Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -7787,7 +7883,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T19:56:27Z",
+   "pushed_at": "2026-12-05T01:18:23Z",
    "readable": true,
    "releases": [
     {
@@ -8324,7 +8420,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:22Z",
+   "pushed_at": "2026-12-05T05:52:03Z",
    "readable": true,
    "releases": [
     {
@@ -9183,7 +9279,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:48Z",
+   "pushed_at": "2026-12-04T13:07:08Z",
    "readable": true,
    "releases": [
     {
@@ -10040,7 +10136,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:22:38Z",
+   "pushed_at": "2026-12-04T18:35:50Z",
    "readable": true,
    "releases": [
     {
@@ -11408,7 +11504,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T10:04:24Z",
+   "pushed_at": "2026-12-05T06:38:29Z",
    "readable": true,
    "releases": [
     {
@@ -11749,7 +11845,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:23:45Z",
+   "pushed_at": "2026-12-05T10:44:27Z",
    "readable": true,
    "releases": [
     {
@@ -11983,7 +12079,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:24:00Z",
+   "pushed_at": "2026-12-05T09:52:35Z",
    "readable": true,
    "releases": [
     {
@@ -12600,6 +12696,156 @@
     "test.yml"
    ]
   },
+  "trestle": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Twelve Windows system-maintenance tools in one Rust workspace. One shared Win32 layer, two binaries per tool, no runtime, no installer, no telemetry \u2014 and every command labelled with what it actually does.",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/trestle/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-05T12:07:42Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "trestle-frame-1.10.0-x64.zip",
+      "trestle-ignite-1.10.0-x64.zip",
+      "trestle-medix-1.10.0-x64.zip",
+      "trestle-purge-1.10.0-x64.zip",
+      "trestle-servant-1.10.0-x64.zip",
+      "trestle-sonar-1.10.0-x64.zip",
+      "trestle-swift-1.10.0-x64.zip",
+      "trestle-titan-1.10.0-x64.zip",
+      "trestle-trim-1.10.0-x64.zip",
+      "trestle-unveil-1.10.0-x64.zip",
+      "trestle-uproot-1.10.0-x64.zip",
+      "trestle-vanish-1.10.0-x64.zip"
+     ],
+     "tag": "v1.10.0"
+    },
+    {
+     "assets": [
+      "trestle-frame-1.9.0-x64.zip",
+      "trestle-ignite-1.9.0-x64.zip",
+      "trestle-medix-1.9.0-x64.zip",
+      "trestle-purge-1.9.0-x64.zip",
+      "trestle-servant-1.9.0-x64.zip",
+      "trestle-sonar-1.9.0-x64.zip",
+      "trestle-swift-1.9.0-x64.zip",
+      "trestle-titan-1.9.0-x64.zip",
+      "trestle-trim-1.9.0-x64.zip",
+      "trestle-unveil-1.9.0-x64.zip",
+      "trestle-uproot-1.9.0-x64.zip",
+      "trestle-vanish-1.9.0-x64.zip"
+     ],
+     "tag": "v1.9.0"
+    },
+    {
+     "assets": [
+      "trestle-frame-1.8.0-x64.zip",
+      "trestle-ignite-1.8.0-x64.zip",
+      "trestle-medix-1.8.0-x64.zip",
+      "trestle-purge-1.8.0-x64.zip",
+      "trestle-servant-1.8.0-x64.zip",
+      "trestle-sonar-1.8.0-x64.zip",
+      "trestle-swift-1.8.0-x64.zip",
+      "trestle-titan-1.8.0-x64.zip",
+      "trestle-trim-1.8.0-x64.zip",
+      "trestle-unveil-1.8.0-x64.zip",
+      "trestle-uproot-1.8.0-x64.zip",
+      "trestle-vanish-1.8.0-x64.zip"
+     ],
+     "tag": "v1.8.0"
+    },
+    {
+     "assets": [
+      "trestle-frame-1.7.0-x64.zip",
+      "trestle-ignite-1.7.0-x64.zip",
+      "trestle-medix-1.7.0-x64.zip",
+      "trestle-purge-1.7.0-x64.zip",
+      "trestle-servant-1.7.0-x64.zip",
+      "trestle-sonar-1.7.0-x64.zip",
+      "trestle-swift-1.7.0-x64.zip",
+      "trestle-titan-1.7.0-x64.zip",
+      "trestle-trim-1.7.0-x64.zip",
+      "trestle-unveil-1.7.0-x64.zip",
+      "trestle-uproot-1.7.0-x64.zip",
+      "trestle-vanish-1.7.0-x64.zip"
+     ],
+     "tag": "v1.7.0"
+    },
+    {
+     "assets": [
+      "trestle-frame-1.6.1-x64.zip",
+      "trestle-ignite-1.6.1-x64.zip",
+      "trestle-medix-1.6.1-x64.zip",
+      "trestle-purge-1.6.1-x64.zip",
+      "trestle-servant-1.6.1-x64.zip",
+      "trestle-sonar-1.6.1-x64.zip",
+      "trestle-swift-1.6.1-x64.zip",
+      "trestle-titan-1.6.1-x64.zip",
+      "trestle-trim-1.6.1-x64.zip",
+      "trestle-unveil-1.6.1-x64.zip",
+      "trestle-uproot-1.6.1-x64.zip",
+      "trestle-vanish-1.6.1-x64.zip"
+     ],
+     "tag": "v1.6.1"
+    }
+   ],
+   "root_files": [
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "DISCLAIMER.md",
+    "LICENSE",
+    "NOTICE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "common_ui",
+    "databases",
+    "demo",
+    "docs",
+    "frame",
+    "ignite",
+    "index.html",
+    "medix",
+    "purge",
+    "rust-toolchain.toml",
+    "scripts",
+    "servant",
+    "sonar",
+    "swift",
+    "titan",
+    "trestle",
+    "trim",
+    "unveil",
+    "uproot",
+    "vanish"
+   ],
+   "topics": [
+    "rust",
+    "system",
+    "systems",
+    "tools",
+    "toolset",
+    "trestle",
+    "windows"
+   ],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "pages.yml",
+    "release.yml"
+   ]
+  },
   "ui-kit": {
    "archived": false,
    "default_branch": "main",
@@ -12817,7 +13063,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:24:51Z",
+   "pushed_at": "2026-12-04T18:46:41Z",
    "readable": true,
    "releases": [
     {
@@ -13177,7 +13423,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:24:55Z",
+   "pushed_at": "2026-12-04T13:13:30Z",
    "readable": true,
    "releases": [
     {
