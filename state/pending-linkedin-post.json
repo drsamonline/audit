@@ -1,33 +1,30 @@
 {
-  "repo": "bmi-bmr-tdee-macros-fluid-calculator",
-  "category": "lifestyle-wellness",
+  "repo": "gentle-pediatrics-companion",
+  "category": "medical-health",
   "kind": "rotation",
-  "date": "2026-12-04",
-  "commentary": "A BMI of 23.3 is overweight on the Indian cut-off and normal on the WHO one. Both tables are right. One that shows only a single table has quietly chosen for you.\n\nThis one shows both, then prints the arithmetic under every number: BMI = 69 ÷ 1.72², BMR = 10×69 + 6.25×172 − 5×34 + 5, TDEE = 1600 × 1.55. Creatinine clearance, Cockcroft–Gault, comes with its limits in the same panel: adults only, steady state only, not valid in pregnancy or at extremes of body size. Kidney function is in the news this week; a formula you can read is the difference between a number and an argument.\n\nFluids: 30 mL/kg a day, adjusted for climate, exercise, fever and breastfeeding, in millilitres, litres and glasses.\n\nIt is one HTML file. Offline, no accounts, no telemetry. Entries stay on the device, export as a passphrase-encrypted CSV, and each record carries the SHA-256 of the one before it, so an edited log is named at the first break instead of hidden. 74 self-checks ship inside it; the eleven needing the browser's crypto print SKIP rather than pretend they passed.\n\nA decision aid, not a diagnosis, no substitute for your doctor.\n\nhttps://drsamonline.github.io/bmi-bmr-tdee-macros-fluid-calculator/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #MedicalApps #OfflineFirst #Nutrition",
-  "link": "https://drsamonline.github.io/bmi-bmr-tdee-macros-fluid-calculator/",
-  "screenshot": "state/pending/bmi-bmr-tdee-macros-fluid-calculator-shot.png",
+  "date": "2026-12-05",
+  "commentary": "The first version of this app told almost every parent to call an emergency number.\n\nThat was the bug. It opened with a mandatory eight-item checklist, one item \"unusually sleepy\" — which any parent of a sick child at 2 am will tick. Almost everyone was funnelled to emergency, never to the remedy.\n\nRebuilt the other way round: nine situations on the home screen, remedies one tap away. Emergency signs stay in a red strip, but only the two or three that are true emergencies for that situation.\n\nTwo taps to a remedy card: key picture, better and worse, the dose from the book, a reassess box, a \"get help if\" list. The red flags page keeps the glass test, and a baby under 12 weeks with fever goes to emergency first.\n\nThe design brief states the limits as plainly as the features: keynotes condensed from the book, not a general symptom checker, sign-off outstanding. Child health advice a parent acts on at the cot side should say what it cannot do.\n\nOne HTML file, offline, no accounts. Not a diagnosis, no substitute for your doctor.\n\nhttps://drsamonline.github.io/gentle-pediatrics-companion/\n\n#Healthcare #DigitalHealth #OpenSource #Homeopathy #ClinicalPractice #MedicalApps #OfflineFirst",
+  "link": "https://drsamonline.github.io/gentle-pediatrics-companion/",
+  "screenshot": "state/pending/gentle-pediatrics-companion-shot.png",
   "keywords_used": [
-    "creatinine clearance",
-    "kidney function"
+    "child health"
   ],
   "trend_shortlist": [
-    "kidney disease early detection (serum creatinine, UACR)",
-    "creatinine clearance",
-    "'feverless' cough and temperature swings",
-    "packaged drinking water safety",
-    "medicine MRP vs landing cost"
+    "GLP-1 drugs and obesity",
+    "maternal and child oral health (AIIMS Guwahati PRARAMBH)",
+    "TB progression and immune-response genes",
+    "patient referral audit and out-of-pocket costs in Maharashtra",
+    "malaria outbreak in Noamundi, Jharkhand"
   ],
   "hashtags": [
     "#Healthcare",
     "#DigitalHealth",
     "#OpenSource",
+    "#Homeopathy",
     "#ClinicalPractice",
     "#MedicalApps",
-    "#OfflineFirst",
-    "#Nutrition"
+    "#OfflineFirst"
   ],
-  "opening_device": "one BMI value, two conflicting cut-off tables",
-  "status": "published",
-  "published_urn": "urn:li:share:7534465724157976576",
-  "published_at": "2026-12-04T09:27:00+05:30"
+  "opening_device": "the failed first version that sent nearly every parent to emergency",
+  "status": "pending"
 }
