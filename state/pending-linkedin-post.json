@@ -26,5 +26,7 @@
     "#OfflineFirst"
   ],
   "opening_device": "the failed first version that sent nearly every parent to emergency",
-  "status": "pending"
+  "status": "published",
+  "published_urn": "urn:li:share:7534847984291840000",
+  "published_at": "2026-12-05T10:45:00+05:30"
 }
