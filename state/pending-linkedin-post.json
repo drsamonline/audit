@@ -1,11 +1,11 @@
 {
-  "repo": "general",
-  "category": "general-post",
-  "kind": "general",
+  "repo": "hpathy-cml-case",
+  "category": "medical-health",
+  "kind": "article",
   "date": "2026-12-06",
-  "commentary": "I write the materia medica twice: once for the colleague, once for the patient who asks what the medicine is actually for.\n\nOpen Materia Medica is the second version - the classical descriptions rewritten in plain language, published this year. Not simplified. Rewritten, so a sentence about a remedy can be read by the person taking it.\n\nThe same instinct sits behind the 147 free tools at drsamonline.github.io: no account, no server, no network, one file that opens and works.\n\nAnd the same instinct in clinic. Seventeen years in practice in Vadodara, and the question that keeps returning is not which remedy - it is whether the person in front of me understood what I just said. Gujarati, Hindi, English: all three are in service of that one thing.\n\nThirteen clinical cases, two papers, two books so far. The poetry is in the same three languages, because a person in distress does not read in a register we choose for them.\n\nNone of this replaces a doctor. It only takes one step out of the way between a person and what they need.\n\nhttps://drsohil.freebuff.site\n\n#Healthcare #DigitalHealth #OpenSource #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #DrSohilMomin",
-  "link": "https://drsohil.freebuff.site",
-  "screenshot": null,
+  "commentary": "His haemoglobin was around 6 g/dL at the worst, and he needed blood about twice a month.\n\nHe was 66, two years into chronic myeloid leukaemia, on a tyrosine kinase inhibitor under his oncologist. The drug was doing its job. The cost was pancytopenia, and with it an exhaustion so deep he could not hold a glass steady, no appetite, broken sleep, and a fear of dying he raised most visits.\n\nI did not treat his leukaemia. His oncologist did. I took the case properly: the trembling, the heaviness after meals, the sleeplessness, a man worn down to the nerve. Acidum picricum 30C three times a day, Syphilinum 1M intercurrent every fortnight.\n\nThe change was slow. Appetite at one month. Digestion and a little strength by three. Transfusions down to about once a month by six; one every three months by twelve.\n\nOne case, published with his written consent, details changed. Supportive care alongside oncology, never instead of it.\n\nFull case in Hpathy:\nhttps://hpathy.com/clinical-cases/supporting-a-patient-with-chronic-myeloid-leukemia-and-pancytopenia-through-classical-homoeopathy-a-case-from-practice/\n\n#Healthcare #Homeopathy #IntegrativeOncology #ClinicalPractice #PatientCare #MedicalWriting",
+  "link": "https://hpathy.com/clinical-cases/supporting-a-patient-with-chronic-myeloid-leukemia-and-pancytopenia-through-classical-homoeopathy-a-case-from-practice/",
+  "screenshot": "state/pending/hpathy-cml-case-shot.png",
   "keywords_used": [],
   "trend_shortlist": [
     "draft rule letting allopathic wholesalers stock homoeopathic medicines (Schedule K, G.S.R. 1003(E), gazette 25 Nov 2026)",
@@ -16,14 +16,12 @@
   ],
   "hashtags": [
     "#Healthcare",
-    "#DigitalHealth",
-    "#OpenSource",
     "#Homeopathy",
-    "#MateriaMedica",
+    "#IntegrativeOncology",
     "#ClinicalPractice",
-    "#OfflineFirst",
-    "#DrSohilMomin"
+    "#PatientCare",
+    "#MedicalWriting"
   ],
-  "opening_device": "the materia medica written twice - one for the colleague, one for the patient",
+  "opening_device": "the baseline haemoglobin figure and transfusion count, before anything about the man",
   "status": "pending"
 }
