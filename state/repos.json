@@ -12,7 +12,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-05T12:29:30Z",
+   "pushed_at": "2026-12-05T19:32:26Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -203,7 +203,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T12:57:57Z",
+   "pushed_at": "2026-12-06T06:53:34Z",
    "readable": true,
    "releases": [
     {
@@ -2370,7 +2370,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T03:42:46Z",
+   "pushed_at": "2026-12-06T10:43:53Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -2491,43 +2491,43 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T12:19:00Z",
+   "pushed_at": "2026-12-05T19:11:26Z",
    "readable": true,
    "releases": [
     {
      "assets": [
-      "samhati-1.14.0-py3-none-any.whl",
-      "samhati-1.14.0.tar.gz"
+      "samhati-1.19.0-py3-none-any.whl",
+      "samhati-1.19.0.tar.gz"
      ],
-     "tag": "v1.14.0"
+     "tag": "v1.19.0"
     },
     {
      "assets": [
-      "samhati-1.13.0-py3-none-any.whl",
-      "samhati-1.13.0.tar.gz"
+      "samhati-1.18.0-py3-none-any.whl",
+      "samhati-1.18.0.tar.gz"
      ],
-     "tag": "v1.13.0"
+     "tag": "v1.18.0"
     },
     {
      "assets": [
-      "samhati-1.12.0-py3-none-any.whl",
-      "samhati-1.12.0.tar.gz"
+      "samhati-1.17.0-py3-none-any.whl",
+      "samhati-1.17.0.tar.gz"
      ],
-     "tag": "v1.12.0"
+     "tag": "v1.17.0"
     },
     {
      "assets": [
-      "samhati-1.11.0-py3-none-any.whl",
-      "samhati-1.11.0.tar.gz"
+      "samhati-1.16.0-py3-none-any.whl",
+      "samhati-1.16.0.tar.gz"
      ],
-     "tag": "v1.11.0"
+     "tag": "v1.16.0"
     },
     {
      "assets": [
-      "samhati-1.10.0-py3-none-any.whl",
-      "samhati-1.10.0.tar.gz"
+      "samhati-1.15.0-py3-none-any.whl",
+      "samhati-1.15.0.tar.gz"
      ],
-     "tag": "v1.10.0"
+     "tag": "v1.15.0"
     }
    ],
    "root_files": [
@@ -3043,7 +3043,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:24:34Z",
+   "pushed_at": "2026-12-05T18:50:57Z",
    "readable": true,
    "releases": [
     {
@@ -3165,7 +3165,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:24:34Z",
+   "pushed_at": "2026-12-06T00:41:01Z",
    "readable": true,
    "releases": [
     {
@@ -3280,7 +3280,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T12:36:04Z",
+   "pushed_at": "2026-12-06T03:50:11Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -4854,7 +4854,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T00:58:10Z",
+   "pushed_at": "2026-12-06T00:42:36Z",
    "readable": true,
    "releases": [
     {
@@ -6651,7 +6651,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T12:39:45Z",
+   "pushed_at": "2026-12-06T12:40:14Z",
    "readable": true,
    "releases": [
     {
@@ -7405,7 +7405,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:20:14Z",
+   "pushed_at": "2026-12-05T12:40:52Z",
    "readable": true,
    "releases": [
     {
@@ -7770,7 +7770,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T00:50:55Z",
+   "pushed_at": "2026-12-06T06:56:40Z",
    "readable": true,
    "releases": [
     {
@@ -7840,7 +7840,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T12:11:18Z",
+   "pushed_at": "2026-12-05T13:28:43Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -7883,7 +7883,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T01:18:23Z",
+   "pushed_at": "2026-12-06T08:04:38Z",
    "readable": true,
    "releases": [
     {
@@ -7942,13 +7942,14 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T15:09:21Z",
+   "pushed_at": "2026-12-06T04:30:03Z",
    "readable": true,
    "releases": [],
    "root_files": [
     ".github",
     ".gitignore",
     ".nojekyll",
+    "AGENTS.md",
     "ENHANCEMENTS.md",
     "LICENSE",
     "PAGES.json",
@@ -7958,6 +7959,7 @@
     "assets",
     "documentation",
     "editor",
+    "eldervale-itch.zip",
     "game",
     "index.html",
     "package-lock.json",
@@ -8179,7 +8181,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:20:47Z",
+   "pushed_at": "2026-12-06T10:10:51Z",
    "readable": true,
    "releases": [
     {
@@ -8241,6 +8243,7 @@
    "root_files": [
     ".github",
     ".gitignore",
+    "Cargo.lock",
     "Cargo.toml",
     "LICENSE",
     "LICENSE-UNRAR",
@@ -8482,7 +8485,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:21Z",
+   "pushed_at": "2026-12-06T06:54:58Z",
    "readable": true,
    "releases": [
     {
@@ -8723,7 +8726,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:22Z",
+   "pushed_at": "2026-12-05T13:41:45Z",
    "readable": true,
    "releases": [
     {
@@ -12707,93 +12710,93 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T12:07:42Z",
+   "pushed_at": "2026-12-05T19:34:44Z",
    "readable": true,
    "releases": [
     {
      "assets": [
-      "trestle-frame-1.10.0-x64.zip",
-      "trestle-ignite-1.10.0-x64.zip",
-      "trestle-medix-1.10.0-x64.zip",
-      "trestle-purge-1.10.0-x64.zip",
-      "trestle-servant-1.10.0-x64.zip",
-      "trestle-sonar-1.10.0-x64.zip",
-      "trestle-swift-1.10.0-x64.zip",
-      "trestle-titan-1.10.0-x64.zip",
-      "trestle-trim-1.10.0-x64.zip",
-      "trestle-unveil-1.10.0-x64.zip",
-      "trestle-uproot-1.10.0-x64.zip",
-      "trestle-vanish-1.10.0-x64.zip"
+      "trestle-frame-1.16.0-x64.zip",
+      "trestle-ignite-1.16.0-x64.zip",
+      "trestle-medix-1.16.0-x64.zip",
+      "trestle-purge-1.16.0-x64.zip",
+      "trestle-servant-1.16.0-x64.zip",
+      "trestle-sonar-1.16.0-x64.zip",
+      "trestle-swift-1.16.0-x64.zip",
+      "trestle-titan-1.16.0-x64.zip",
+      "trestle-trim-1.16.0-x64.zip",
+      "trestle-unveil-1.16.0-x64.zip",
+      "trestle-uproot-1.16.0-x64.zip",
+      "trestle-vanish-1.16.0-x64.zip"
      ],
-     "tag": "v1.10.0"
+     "tag": "v1.16.0"
     },
     {
      "assets": [
-      "trestle-frame-1.9.0-x64.zip",
-      "trestle-ignite-1.9.0-x64.zip",
-      "trestle-medix-1.9.0-x64.zip",
-      "trestle-purge-1.9.0-x64.zip",
-      "trestle-servant-1.9.0-x64.zip",
-      "trestle-sonar-1.9.0-x64.zip",
-      "trestle-swift-1.9.0-x64.zip",
-      "trestle-titan-1.9.0-x64.zip",
-      "trestle-trim-1.9.0-x64.zip",
-      "trestle-unveil-1.9.0-x64.zip",
-      "trestle-uproot-1.9.0-x64.zip",
-      "trestle-vanish-1.9.0-x64.zip"
+      "trestle-frame-1.15.0-x64.zip",
+      "trestle-ignite-1.15.0-x64.zip",
+      "trestle-medix-1.15.0-x64.zip",
+      "trestle-purge-1.15.0-x64.zip",
+      "trestle-servant-1.15.0-x64.zip",
+      "trestle-sonar-1.15.0-x64.zip",
+      "trestle-swift-1.15.0-x64.zip",
+      "trestle-titan-1.15.0-x64.zip",
+      "trestle-trim-1.15.0-x64.zip",
+      "trestle-unveil-1.15.0-x64.zip",
+      "trestle-uproot-1.15.0-x64.zip",
+      "trestle-vanish-1.15.0-x64.zip"
      ],
-     "tag": "v1.9.0"
+     "tag": "v1.15.0"
     },
     {
      "assets": [
-      "trestle-frame-1.8.0-x64.zip",
-      "trestle-ignite-1.8.0-x64.zip",
-      "trestle-medix-1.8.0-x64.zip",
-      "trestle-purge-1.8.0-x64.zip",
-      "trestle-servant-1.8.0-x64.zip",
-      "trestle-sonar-1.8.0-x64.zip",
-      "trestle-swift-1.8.0-x64.zip",
-      "trestle-titan-1.8.0-x64.zip",
-      "trestle-trim-1.8.0-x64.zip",
-      "trestle-unveil-1.8.0-x64.zip",
-      "trestle-uproot-1.8.0-x64.zip",
-      "trestle-vanish-1.8.0-x64.zip"
+      "trestle-frame-1.14.1-x64.zip",
+      "trestle-ignite-1.14.1-x64.zip",
+      "trestle-medix-1.14.1-x64.zip",
+      "trestle-purge-1.14.1-x64.zip",
+      "trestle-servant-1.14.1-x64.zip",
+      "trestle-sonar-1.14.1-x64.zip",
+      "trestle-swift-1.14.1-x64.zip",
+      "trestle-titan-1.14.1-x64.zip",
+      "trestle-trim-1.14.1-x64.zip",
+      "trestle-unveil-1.14.1-x64.zip",
+      "trestle-uproot-1.14.1-x64.zip",
+      "trestle-vanish-1.14.1-x64.zip"
      ],
-     "tag": "v1.8.0"
+     "tag": "v1.14.1"
     },
     {
      "assets": [
-      "trestle-frame-1.7.0-x64.zip",
-      "trestle-ignite-1.7.0-x64.zip",
-      "trestle-medix-1.7.0-x64.zip",
-      "trestle-purge-1.7.0-x64.zip",
-      "trestle-servant-1.7.0-x64.zip",
-      "trestle-sonar-1.7.0-x64.zip",
-      "trestle-swift-1.7.0-x64.zip",
-      "trestle-titan-1.7.0-x64.zip",
-      "trestle-trim-1.7.0-x64.zip",
-      "trestle-unveil-1.7.0-x64.zip",
-      "trestle-uproot-1.7.0-x64.zip",
-      "trestle-vanish-1.7.0-x64.zip"
+      "trestle-frame-1.14.0-x64.zip",
+      "trestle-ignite-1.14.0-x64.zip",
+      "trestle-medix-1.14.0-x64.zip",
+      "trestle-purge-1.14.0-x64.zip",
+      "trestle-servant-1.14.0-x64.zip",
+      "trestle-sonar-1.14.0-x64.zip",
+      "trestle-swift-1.14.0-x64.zip",
+      "trestle-titan-1.14.0-x64.zip",
+      "trestle-trim-1.14.0-x64.zip",
+      "trestle-unveil-1.14.0-x64.zip",
+      "trestle-uproot-1.14.0-x64.zip",
+      "trestle-vanish-1.14.0-x64.zip"
      ],
-     "tag": "v1.7.0"
+     "tag": "v1.14.0"
     },
     {
      "assets": [
-      "trestle-frame-1.6.1-x64.zip",
-      "trestle-ignite-1.6.1-x64.zip",
-      "trestle-medix-1.6.1-x64.zip",
-      "trestle-purge-1.6.1-x64.zip",
-      "trestle-servant-1.6.1-x64.zip",
-      "trestle-sonar-1.6.1-x64.zip",
-      "trestle-swift-1.6.1-x64.zip",
-      "trestle-titan-1.6.1-x64.zip",
-      "trestle-trim-1.6.1-x64.zip",
-      "trestle-unveil-1.6.1-x64.zip",
-      "trestle-uproot-1.6.1-x64.zip",
-      "trestle-vanish-1.6.1-x64.zip"
+      "trestle-frame-1.13.2-x64.zip",
+      "trestle-ignite-1.13.2-x64.zip",
+      "trestle-medix-1.13.2-x64.zip",
+      "trestle-purge-1.13.2-x64.zip",
+      "trestle-servant-1.13.2-x64.zip",
+      "trestle-sonar-1.13.2-x64.zip",
+      "trestle-swift-1.13.2-x64.zip",
+      "trestle-titan-1.13.2-x64.zip",
+      "trestle-trim-1.13.2-x64.zip",
+      "trestle-unveil-1.13.2-x64.zip",
+      "trestle-uproot-1.13.2-x64.zip",
+      "trestle-vanish-1.13.2-x64.zip"
      ],
-     "tag": "v1.6.1"
+     "tag": "v1.13.2"
     }
    ],
    "root_files": [
@@ -12809,6 +12812,7 @@
     "PRIVACY.md",
     "README.md",
     "SECURITY.md",
+    "assets",
     "common_ui",
     "databases",
     "demo",
@@ -12824,6 +12828,7 @@
     "sonar",
     "swift",
     "titan",
+    "trestle-gui",
     "trestle",
     "trim",
     "unveil",
@@ -13423,7 +13428,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-04T13:13:30Z",
+   "pushed_at": "2026-12-06T06:54:46Z",
    "readable": true,
    "releases": [
     {
