@@ -1,32 +1,29 @@
 {
-  "repo": "gentle-pediatrics-companion",
-  "category": "medical-health",
-  "kind": "rotation",
-  "date": "2026-12-05",
-  "commentary": "The first version of this app told almost every parent to call an emergency number.\n\nThat was the bug. It opened with a mandatory eight-item checklist, one item \"unusually sleepy\" — which any parent of a sick child at 2 am will tick. Almost everyone was funnelled to emergency, never to the remedy.\n\nRebuilt the other way round: nine situations on the home screen, remedies one tap away. Emergency signs stay in a red strip, but only the two or three that are true emergencies for that situation.\n\nTwo taps to a remedy card: key picture, better and worse, the dose from the book, a reassess box, a \"get help if\" list. The red flags page keeps the glass test, and a baby under 12 weeks with fever goes to emergency first.\n\nThe design brief states the limits as plainly as the features: keynotes condensed from the book, not a general symptom checker, sign-off outstanding. Child health advice a parent acts on at the cot side should say what it cannot do.\n\nOne HTML file, offline, no accounts. Not a diagnosis, no substitute for your doctor.\n\nhttps://drsamonline.github.io/gentle-pediatrics-companion/\n\n#Healthcare #DigitalHealth #OpenSource #Homeopathy #ClinicalPractice #MedicalApps #OfflineFirst",
-  "link": "https://drsamonline.github.io/gentle-pediatrics-companion/",
-  "screenshot": "state/pending/gentle-pediatrics-companion-shot.png",
-  "keywords_used": [
-    "child health"
-  ],
+  "repo": "general",
+  "category": "general-post",
+  "kind": "general",
+  "date": "2026-12-06",
+  "commentary": "I write the materia medica twice: once for the colleague, once for the patient who asks what the medicine is actually for.\n\nOpen Materia Medica is the second version - the classical descriptions rewritten in plain language, published this year. Not simplified. Rewritten, so a sentence about a remedy can be read by the person taking it.\n\nThe same instinct sits behind the 147 free tools at drsamonline.github.io: no account, no server, no network, one file that opens and works.\n\nAnd the same instinct in clinic. Seventeen years in practice in Vadodara, and the question that keeps returning is not which remedy - it is whether the person in front of me understood what I just said. Gujarati, Hindi, English: all three are in service of that one thing.\n\nThirteen clinical cases, two papers, two books so far. The poetry is in the same three languages, because a person in distress does not read in a register we choose for them.\n\nNone of this replaces a doctor. It only takes one step out of the way between a person and what they need.\n\nhttps://drsohil.freebuff.site\n\n#Healthcare #DigitalHealth #OpenSource #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #DrSohilMomin",
+  "link": "https://drsohil.freebuff.site",
+  "screenshot": null,
+  "keywords_used": [],
   "trend_shortlist": [
-    "GLP-1 drugs and obesity",
-    "maternal and child oral health (AIIMS Guwahati PRARAMBH)",
-    "TB progression and immune-response genes",
-    "patient referral audit and out-of-pocket costs in Maharashtra",
-    "malaria outbreak in Noamundi, Jharkhand"
+    "draft rule letting allopathic wholesalers stock homoeopathic medicines (Schedule K, G.S.R. 1003(E), gazette 25 Nov 2026)",
+    "national wastewater surveillance for 15 priority pathogen groups, 7-14 day early warning (NCDC guidelines, 2 Dec 2026)",
+    "front-of-pack red warning labels on high sugar/salt/fat foods - Supreme Court gives FSSAI four months (Dec 2026)",
+    "antimicrobial resistance in Indian hospitals - E. coli susceptibility and ICU carbapenem resistance reports (Nov-Dec 2026)",
+    "World AIDS Day 2026 - new HIV infections down 60.6% since 2010, 25.2 lakh living with HIV"
   ],
   "hashtags": [
     "#Healthcare",
     "#DigitalHealth",
     "#OpenSource",
     "#Homeopathy",
+    "#MateriaMedica",
     "#ClinicalPractice",
-    "#MedicalApps",
-    "#OfflineFirst"
+    "#OfflineFirst",
+    "#DrSohilMomin"
   ],
-  "opening_device": "the failed first version that sent nearly every parent to emergency",
-  "status": "published",
-  "published_urn": "urn:li:share:7534847984291840000",
-  "published_at": "2026-12-05T10:45:00+05:30"
+  "opening_device": "the materia medica written twice - one for the colleague, one for the patient",
+  "status": "pending"
 }
