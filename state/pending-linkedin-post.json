@@ -1,30 +1,28 @@
 {
-  "repo": "hpathy-cml-case",
-  "category": "medical-health",
-  "kind": "article",
-  "date": "2026-12-06",
-  "commentary": "His haemoglobin was around 6 g/dL at the worst, and he needed blood about twice a month.\n\nHe was 66, two years into chronic myeloid leukaemia, on a tyrosine kinase inhibitor under his oncologist. The drug was doing its job. The cost was pancytopenia, and with it an exhaustion so deep he could not hold a glass steady, no appetite, broken sleep, and a fear of dying he raised most visits.\n\nI did not treat his leukaemia. His oncologist did. I took the case properly: the trembling, the heaviness after meals, the sleeplessness, a man worn down to the nerve. Acidum picricum 30C three times a day, Syphilinum 1M intercurrent every fortnight.\n\nThe change was slow. Appetite at one month. Digestion and a little strength by three. Transfusions down to about once a month by six; one every three months by twelve.\n\nOne case, published with his written consent, details changed. Supportive care alongside oncology, never instead of it.\n\nFull case in Hpathy:\nhttps://hpathy.com/clinical-cases/supporting-a-patient-with-chronic-myeloid-leukemia-and-pancytopenia-through-classical-homoeopathy-a-case-from-practice/\n\n#Healthcare #Homeopathy #IntegrativeOncology #ClinicalPractice #PatientCare #MedicalWriting",
-  "link": "https://hpathy.com/clinical-cases/supporting-a-patient-with-chronic-myeloid-leukemia-and-pancytopenia-through-classical-homoeopathy-a-case-from-practice/",
-  "screenshot": "state/pending/hpathy-cml-case-shot.png",
+  "repo": "app-voice",
+  "category": "lifestyle-wellness",
+  "kind": "rotation",
+  "date": "2026-12-07",
+  "commentary": "Voice records an elder's answers and deliberately does not transcribe them.\n\nThere is no speech-to-text in this estate, and I would rather say so than guess. The app keeps the audio, plays it beside the question, and asks you to type the words exactly as spoken. The memoir is assembled, never written: every sentence came out of the person's mouth.\n\n24 questions in six chapters, in a fixed order, no key, no network.\n\nA clip too short to hold words is not deleted. It is kept and marked \"no words heard\". A missing transcript is recoverable. A deleted recording is not.\n\nIf storage fills mid-answer, recording stops at once and the app says what length it kept.\n\nThe second mode measures your written voice from samples, and refuses below 60 words across two: a number from less is noise dressed as a measurement.\n\nUntested, and recorded as such: real microphone recording, and how the questions land with an actual elder.\n\nNothing here leaves the device. That is not a feature list; it is why the recording can be trusted with something irreplaceable.\n\nhttps://drsamonline.github.io/app-voice/\n\n#Healthcare #DigitalHealth #OpenSource #ElderCare #HealthyAgeing #OfflineFirst #DrSohilMomin",
+  "link": "https://drsamonline.github.io/app-voice/",
+  "screenshot": null,
   "keywords_used": [],
   "trend_shortlist": [
-    "draft rule letting allopathic wholesalers stock homoeopathic medicines (Schedule K, G.S.R. 1003(E), gazette 25 Nov 2026)",
-    "national wastewater surveillance for 15 priority pathogen groups, 7-14 day early warning (NCDC guidelines, 2 Dec 2026)",
-    "front-of-pack red warning labels on high sugar/salt/fat foods - Supreme Court gives FSSAI four months (Dec 2026)",
-    "antimicrobial resistance in Indian hospitals - E. coli susceptibility and ICU carbapenem resistance reports (Nov-Dec 2026)",
-    "World AIDS Day 2026 - new HIV infections down 60.6% since 2010, 25.2 lakh living with HIV"
+    "older Indians living alone and elder loneliness - Goa old-age-home study (Herald Goa, 6 Dec 2026); LASI: 30% of over-60s with depressive symptoms, 13.4% frequent loneliness (ETV Bharat, 4 Dec 2026)",
+    "Karnataka High Court order on a police register and welfare checks for senior citizens living alone (The Hindu, 1 Dec 2026)",
+    "suspected Nipah cases in Jagtial, Telangana - public advisory against raw palm sap and toddy (The Hindu, 7 Dec 2026)",
+    "antimicrobial resistance in Indian ICUs - ICMR surveillance, carbapenem resistance in Acinetobacter (Firstpost, 7 Dec 2026)",
+    "Haryana meets two of the three 95-95-95 HIV targets, nine districts get 'Surakshit' status (TOI, 7 Dec 2026)"
   ],
   "hashtags": [
     "#Healthcare",
-    "#Homeopathy",
-    "#IntegrativeOncology",
-    "#ClinicalPractice",
-    "#PatientCare",
-    "#MedicalWriting"
+    "#DigitalHealth",
+    "#OpenSource",
+    "#ElderCare",
+    "#HealthyAgeing",
+    "#OfflineFirst",
+    "#DrSohilMomin"
   ],
-  "opening_device": "the baseline haemoglobin figure and transfusion count, before anything about the man",
-  "status": "published",
-  "published_urn": "urn:li:share:7535205221942124544",
-  "published_at": "2026-12-06T10:25:28+05:30",
-  "published_with_image": true
+  "opening_device": "states the one thing the app deliberately does not do - no speech-to-text - before any feature",
+  "status": "pending"
 }
