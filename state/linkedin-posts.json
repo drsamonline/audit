@@ -28,7 +28,8 @@
     "app-thermals",
     "bmi-bmr-tdee-macros-fluid-calculator",
     "gentle-pediatrics-companion",
-    "hpathy-cml-case"
+    "hpathy-cml-case",
+    "app-voice"
   ],
   "_published_records": {
     "hpathy-cml-case": {
