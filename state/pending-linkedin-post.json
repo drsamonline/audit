@@ -3,7 +3,7 @@
   "category": "lifestyle-wellness",
   "kind": "rotation",
   "date": "2026-12-07",
-  "commentary": "Voice records an elder's answers and deliberately does not transcribe them.\n\nThere is no speech-to-text in this estate, and I would rather say so than guess. The app keeps the audio, plays it beside the question, and asks you to type the words exactly as spoken. The memoir is assembled, never written: every sentence came out of the person's mouth.\n\n24 questions in six chapters, in a fixed order, no key, no network.\n\nA clip too short to hold words is not deleted. It is kept and marked \"no words heard\". A missing transcript is recoverable. A deleted recording is not.\n\nIf storage fills mid-answer, recording stops at once and the app says what length it kept.\n\nThe second mode measures your written voice from samples, and refuses below 60 words across two: a number from less is noise dressed as a measurement.\n\nUntested, and recorded as such: real microphone recording, and how the questions land with an actual elder.\n\nNothing here leaves the device. That is not a feature list; it is why the recording can be trusted with something irreplaceable.\n\nhttps://drsamonline.github.io/app-voice/\n\n#Healthcare #DigitalHealth #OpenSource #ElderCare #HealthyAgeing #OfflineFirst #DrSohilMomin",
+  "commentary": "An app that records an elder and will not transcribe sounds half-finished. It is what I built. There is no speech-to-text anywhere in this estate, and I would rather keep the audio than guess at words.\n\nSo Voice records the answer, plays it beside the question, and asks you to type the words as spoken. The memoir it prints is built from those sentences, none of them mine.\n\nTwenty-four questions, six chapters, one fixed order. No key, no network.\n\nA clip too short to hold words is still kept, marked \"no words heard\". I can live with a missing transcript; I cannot get back a deleted recording.\n\nIf storage fills mid-answer, recording stops on the spot and the app says what it saved.\n\nThe second mode measures how you write from samples, and refuses below 60 words across two: under that, the numbers would be noise.\n\nNot tested: real microphone recording, and how the questions land with an actual elder. The bank is plausible, not validated.\n\nThe recording stays on the device, which is why it can be trusted with something irreplaceable.\n\nhttps://drsamonline.github.io/app-voice/\n\n#Healthcare #DigitalHealth #OpenSource #ElderCare #HealthyAgeing #OfflineFirst #DrSohilMomin",
   "link": "https://drsamonline.github.io/app-voice/",
   "screenshot": null,
   "keywords_used": [],
@@ -23,6 +23,6 @@
     "#OfflineFirst",
     "#DrSohilMomin"
   ],
-  "opening_device": "states the one thing the app deliberately does not do - no speech-to-text - before any feature",
+  "opening_device": "opens by naming the thing the app refuses to do - no transcription - and calls the build half-finished",
   "status": "pending"
 }
