@@ -5,14 +5,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "A browser-based open-world superpower simulation built on Three.js (WebGPU + TSL), Rust/WASM and Rapier. Batch 1 of 7 is playable.",
-   "docs_index": false,
+   "docs_index": true,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/APEX/",
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-07T11:28:21Z",
+   "pushed_at": "2026-12-08T06:45:16Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -46,6 +46,7 @@
    ],
    "upstream": null,
    "workflow_files": [
+    "build-apps.yml",
     "ci.yml",
     "deploy.yml"
    ]
@@ -61,7 +62,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-07T00:39:40Z",
+   "pushed_at": "2026-12-07T16:07:23Z",
    "readable": true,
    "releases": [
     {
@@ -135,7 +136,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:19:44Z",
+   "pushed_at": "2026-12-07T17:11:57Z",
    "readable": true,
    "releases": [
     {
@@ -489,7 +490,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-07T11:11:52Z",
+   "pushed_at": "2026-12-08T00:53:24Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -527,6 +528,7 @@
    "upstream": null,
    "workflow_files": [
     "ci.yml",
+    "fuzz.yml",
     "pages.yml",
     "release.yml"
    ]
@@ -591,7 +593,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-06T12:52:36Z",
+   "pushed_at": "2026-12-08T12:43:10Z",
    "readable": true,
    "releases": [
     {
@@ -760,14 +762,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "Twenty-four Indian monuments rebuilt as live 3D miniatures in the browser \u2014 every dome and lattice screen generated in code with three.js. No photographs, no downloaded meshes, no build step.",
-   "docs_index": false,
+   "docs_index": true,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/INDIA/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:41Z",
+   "pushed_at": "2026-12-08T00:36:52Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -804,6 +806,7 @@
    ],
    "upstream": null,
    "workflow_files": [
+    "build-apps.yml",
     "site.yml",
     "sweep.yml"
    ]
@@ -2057,7 +2060,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-04T18:41:25Z",
+   "pushed_at": "2026-12-07T17:12:59Z",
    "readable": true,
    "releases": [
     {
@@ -2358,14 +2361,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "A private record vault. Records, folders, tags and links between them \u2014 offline, in one HTML file, on your disk.",
-   "docs_index": false,
+   "docs_index": true,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/NIDHI/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:58:51Z",
+   "pushed_at": "2026-12-08T06:45:10Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -2409,6 +2412,7 @@
    "upstream": null,
    "workflow_files": [
     "browser.yml",
+    "build-apps.yml",
     "test.yml"
    ]
   },
@@ -2416,14 +2420,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "",
-   "docs_index": false,
+   "docs_index": true,
    "fork": false,
    "has_pages": true,
    "homepage": "",
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-07T09:23:06Z",
+   "pushed_at": "2026-12-08T08:22:59Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -2442,6 +2446,7 @@
     "assets",
     "boot.js",
     "data",
+    "docs",
     "eslint.config.js",
     "fonts",
     "icons",
@@ -2463,6 +2468,7 @@
    "topics": [],
    "upstream": null,
    "workflow_files": [
+    "build-apps.yml",
     "ci.yml",
     "data.yml"
    ]
@@ -2744,7 +2750,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T00:58:23Z",
+   "pushed_at": "2026-12-08T00:35:00Z",
    "readable": true,
    "releases": [
     {
@@ -3218,7 +3224,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-06T00:41:01Z",
+   "pushed_at": "2026-12-08T06:42:42Z",
    "readable": true,
    "releases": [
     {
@@ -3326,14 +3332,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "A town that builds itself. One hero who has to hold it.",
-   "docs_index": false,
+   "docs_index": true,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/Veldra/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-06T03:50:11Z",
+   "pushed_at": "2026-12-08T00:36:48Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -3362,6 +3368,7 @@
    ],
    "upstream": null,
    "workflow_files": [
+    "build-apps.yml",
     "test.yml"
    ]
   },
@@ -3369,14 +3376,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "The CHCE browser front end. Convert, compress, minify, unpack and inspect files on your own device \u2014 no upload, no account, no server, no telemetry, and no CDN.",
-   "docs_index": false,
+   "docs_index": true,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/a2z/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:15:39Z",
+   "pushed_at": "2026-12-08T06:45:05Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -3428,6 +3435,7 @@
    ],
    "upstream": null,
    "workflow_files": [
+    "build-apps.yml",
     "live.yml",
     "test.yml"
    ]
@@ -3582,7 +3590,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:15:38Z",
+   "pushed_at": "2026-12-08T07:05:50Z",
    "readable": true,
    "releases": [
     {
@@ -4066,7 +4074,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:16:38Z",
+   "pushed_at": "2026-12-08T13:54:22Z",
    "readable": true,
    "releases": [
     {
@@ -6651,7 +6659,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:19:16Z",
+   "pushed_at": "2026-12-08T12:42:58Z",
    "readable": true,
    "releases": [
     {
@@ -6704,7 +6712,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-07T14:06:17Z",
+   "pushed_at": "2026-12-08T14:56:42Z",
    "readable": true,
    "releases": [
     {
@@ -6825,7 +6833,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:19:43Z",
+   "pushed_at": "2026-12-08T02:14:12Z",
    "readable": true,
    "releases": [
     {
@@ -7220,7 +7228,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:19:57Z",
+   "pushed_at": "2026-12-08T05:23:45Z",
    "readable": true,
    "releases": [
     {
@@ -7458,7 +7466,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T12:40:52Z",
+   "pushed_at": "2026-12-08T11:06:25Z",
    "readable": true,
    "releases": [
     {
@@ -7722,7 +7730,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:20:25Z",
+   "pushed_at": "2026-12-08T01:53:53Z",
    "readable": true,
    "releases": [
     {
@@ -7766,7 +7774,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:20:32Z",
+   "pushed_at": "2026-12-08T02:24:05Z",
    "readable": true,
    "releases": [
     {
@@ -7823,7 +7831,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-06T18:45:26Z",
+   "pushed_at": "2026-12-08T12:44:16Z",
    "readable": true,
    "releases": [
     {
@@ -7893,7 +7901,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-07T13:44:41Z",
+   "pushed_at": "2026-12-07T15:40:18Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -7936,7 +7944,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-07T08:52:32Z",
+   "pushed_at": "2026-12-08T02:33:01Z",
    "readable": true,
    "releases": [
     {
@@ -7988,14 +7996,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "A third-person low-poly action RPG that runs in a browser tab. Sword, sprint, quest, save \u2014 Three.js r160 + TypeScript + Vite, and every tree, bone and sound effect generated in code.",
-   "docs_index": false,
+   "docs_index": true,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/eldervale/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-06T04:30:03Z",
+   "pushed_at": "2026-12-08T00:36:56Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8010,6 +8018,7 @@
     "README.md",
     "ROADMAP.md",
     "assets",
+    "docs",
     "documentation",
     "editor",
     "eldervale-itch.zip",
@@ -8035,6 +8044,7 @@
    ],
    "upstream": null,
    "workflow_files": [
+    "build-apps.yml",
     "ci.yml"
    ]
   },
@@ -8428,7 +8438,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:20:50Z",
+   "pushed_at": "2026-12-08T12:42:57Z",
    "readable": true,
    "releases": [
     {
@@ -8476,7 +8486,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T05:52:03Z",
+   "pushed_at": "2026-12-08T09:14:31Z",
    "readable": true,
    "releases": [
     {
@@ -8606,7 +8616,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:22Z",
+   "pushed_at": "2026-12-08T11:13:52Z",
    "readable": true,
    "releases": [
     {
@@ -8890,7 +8900,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:59:58Z",
+   "pushed_at": "2026-12-07T18:33:50Z",
    "readable": true,
    "releases": [
     {
@@ -9048,7 +9058,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:47Z",
+   "pushed_at": "2026-12-08T12:43:00Z",
    "readable": true,
    "releases": [
     {
@@ -9288,7 +9298,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:48Z",
+   "pushed_at": "2026-12-08T01:13:53Z",
    "readable": true,
    "releases": [
     {
@@ -11215,7 +11225,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T10:03:20Z",
+   "pushed_at": "2026-12-08T05:12:07Z",
    "readable": true,
    "releases": [
     {
@@ -11470,7 +11480,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:23:32Z",
+   "pushed_at": "2026-12-08T05:43:45Z",
    "readable": true,
    "releases": [
     {
@@ -12128,14 +12138,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "Pack, compress and unpack files in the browser. No upload, no account, no CDN.",
-   "docs_index": false,
+   "docs_index": true,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/smlz/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T09:52:35Z",
+   "pushed_at": "2026-12-07T16:52:13Z",
    "readable": true,
    "releases": [
     {
@@ -12210,6 +12220,7 @@
    ],
    "upstream": null,
    "workflow_files": [
+    "build-apps.yml",
     "codeql.yml",
     "licence.yml",
     "links.yml",
@@ -12756,14 +12767,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "Twelve Windows system-maintenance tools in one Rust workspace. One shared Win32 layer, two binaries per tool, no runtime, no installer, no telemetry \u2014 and every command labelled with what it actually does.",
-   "docs_index": false,
+   "docs_index": true,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/trestle/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T19:34:44Z",
+   "pushed_at": "2026-12-08T00:36:43Z",
    "readable": true,
    "releases": [
     {
@@ -12899,6 +12910,7 @@
    ],
    "upstream": null,
    "workflow_files": [
+    "build-apps.yml",
     "ci.yml",
     "pages.yml",
     "release.yml"
