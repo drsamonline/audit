@@ -1,31 +1,28 @@
 {
-  "repo": "app-voice",
-  "category": "lifestyle-wellness",
-  "kind": "rotation",
-  "date": "2026-12-07",
-  "commentary": "An app that records an elder and will not transcribe sounds half-finished. It is what I built. There is no speech-to-text anywhere in this estate, and I would rather keep the audio than guess at words.\n\nSo Voice records the answer, plays it beside the question, and asks you to type the words as spoken. The memoir it prints is built from those sentences, none of them mine.\n\nTwenty-four questions, six chapters, one fixed order. No key, no network.\n\nA clip too short to hold words is still kept, marked \"no words heard\". I can live with a missing transcript; I cannot get back a deleted recording.\n\nIf storage fills mid-answer, recording stops on the spot and the app says what it saved.\n\nThe second mode measures how you write from samples, and refuses below 60 words across two: under that, the numbers would be noise.\n\nNot tested: real microphone recording, and how the questions land with an actual elder. The bank is plausible, not validated.\n\nThe recording stays on the device, which is why it can be trusted with something irreplaceable.\n\nhttps://drsamonline.github.io/app-voice/\n\n#Healthcare #DigitalHealth #OpenSource #ElderCare #HealthyAgeing #OfflineFirst #DrSohilMomin",
-  "link": "https://drsamonline.github.io/app-voice/",
-  "screenshot": null,
-  "keywords_used": [],
-  "trend_shortlist": [
-    "older Indians living alone and elder loneliness - Goa old-age-home study (Herald Goa, 6 Dec 2026); LASI: 30% of over-60s with depressive symptoms, 13.4% frequent loneliness (ETV Bharat, 4 Dec 2026)",
-    "Karnataka High Court order on a police register and welfare checks for senior citizens living alone (The Hindu, 1 Dec 2026)",
-    "suspected Nipah cases in Jagtial, Telangana - public advisory against raw palm sap and toddy (The Hindu, 7 Dec 2026)",
-    "antimicrobial resistance in Indian ICUs - ICMR surveillance, carbapenem resistance in Acinetobacter (Firstpost, 7 Dec 2026)",
-    "Haryana meets two of the three 95-95-95 HIV targets, nine districts get 'Surakshit' status (TOI, 7 Dec 2026)"
-  ],
-  "hashtags": [
-    "#Healthcare",
-    "#DigitalHealth",
-    "#OpenSource",
-    "#ElderCare",
-    "#HealthyAgeing",
-    "#OfflineFirst",
-    "#DrSohilMomin"
-  ],
-  "opening_device": "opens by naming the thing the app refuses to do - no transcription - and calls the build half-finished",
-  "status": "published",
-  "published_urn": "urn:li:share:7535652532195553280",
-  "published_at": "2026-12-07T16:02:56+05:30",
-  "published_with_image": false
+ "repo": "app-mind-kit",
+ "category": "mind-mental-health",
+ "kind": "update",
+ "date": "2026-12-08",
+ "commentary": "Mind Kit was updated yesterday, and the fix was small: the offline shell now carries the app's own name and survives one missing file. Before it, one miss could leave you on a blank page with no idea which app you had opened.\n\nMind Kit does two things. It holds a worry until the time you set for it, and it keeps the arithmetic of your nights.\n\nA worry cannot be parked without a time. Opening it early is refused, and the refusal names the hour it opens.\n\nA night is never called good or bad. Nine hours in bed with six asleep reads 67%. A night with no sleep at all is refused rather than scored.\n\nThe pattern line stays silent until four nights exist, and then it shows its counts — two nights and two nights — and calls itself an association, not a cause.\n\nIf the saved file is unreadable, it reports that and offers the raw text. It never resets to empty, because an empty list would read as \"there is nothing to worry about\".\n\nThere is no advice in it. No sleep schedule, no recommended bedtime, no restriction protocol. That decision belongs to a clinician, not to an app I wrote.\n\nhttps://drsamonline.github.io/app-mind-kit/\n\n#Healthcare #DigitalHealth #OpenSource #MentalHealth #SleepHealth #OfflineFirst #DrSohilMomin",
+ "link": "https://drsamonline.github.io/app-mind-kit/",
+ "screenshot": null,
+ "keywords_used": [],
+ "trend_shortlist": [
+  "suspected Nipah outbreak in Jagtial, Telangana - two deaths, contact tracing of ~50, toddy sales suspended, lab confirmation awaited (India Today, ABP Live, The Week, 8 Dec 2026)",
+  "LocalCircles survey: 73% of urban Indians take nutraceuticals regularly, 61% without a doctor's prescription, 24% reported a side effect in the past year (New Indian Express, 8 Dec 2026)",
+  "hair fall / baal jhadna in Google Trends India health queries, 1,000+ (48HrsTrends India health, 7 Dec 2026)",
+  "neonatal unit fire at RIMS Adilabad, three infants died, fire-safety review of hospitals demanded (8 Dec 2026)",
+  "Nipah public advisory: avoid raw date palm sap and toddy, wash fruit, do not climb trees bats frequent (The Week, 8 Dec 2026)"
+ ],
+ "hashtags": [
+  "#Healthcare",
+  "#DigitalHealth",
+  "#OpenSource",
+  "#MentalHealth",
+  "#SleepHealth",
+  "#OfflineFirst",
+  "#DrSohilMomin"
+ ],
+ "opening_device": "opens on the small offline-shell fix made yesterday, then names the two jobs the app does",
+ "status": "pending"
 }
