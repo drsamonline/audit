@@ -1,45 +1,54 @@
 {
-  "_note": "Repos already posted to LinkedIn, per Asia/Kolkata month. Read and updated by the daily LinkedIn cron so the same app is never posted twice in one month.",
-  "2026-11": [
-    "app-opd-register",
-    "lexora",
-    "NEO",
-    "HMS",
-    "The_Browser",
-    "boericke-repertory",
-    "app-panchang",
-    "conqueror-os",
-    "SmartNotes",
-    "idle-city-ages-of-growth",
-    "open-materia-medica",
-    "app-organon-reader",
-    "Repertorium-Publicum",
-    "the-symphony-companion",
-    "app-attention",
-    "app-memory-palace",
-    "app-memory",
-    "remedy-relationship-explorer",
-    "unstoppable-mind-companion"
-  ],
-  "_scope": "HARD-BOUND SCOPE. Posts cover medical/health, mind/mental-health and lifestyle/wellness apps only. No games, no dev tooling, no kits or engines, no infrastructure, no data dumps, no astrology/numerology, no finance, no general office utilities. The authoritative, machine-readable rule is state/linkedin-scope.json in this repo - read it and obey it on every run; it overrides the job prompt. Confirmed by Dr Momin on 2026-11-24, hard-bound 2026-11-26. If a repo's category is unclear, skip it. Repos outside that scope are never chosen.",
-  "2026-12": [
-    "abhilekh",
-    "open-materia-medica",
-    "app-thermals",
-    "bmi-bmr-tdee-macros-fluid-calculator",
-    "gentle-pediatrics-companion",
-    "hpathy-cml-case",
-    "app-voice"
-  ],
-  "_published_records": {
-    "hpathy-cml-case": {
-      "repo": "hpathy-cml-case",
-      "kind": "article",
-      "date": "2026-12-06",
-      "published_urn": "urn:li:share:7535205221942124544",
-      "published_at": "2026-12-06T10:25:28+05:30",
-      "published_with_image": true,
-      "link": "https://hpathy.com/clinical-cases/supporting-a-patient-with-chronic-myeloid-leukemia-and-pancytopenia-through-classical-homoeopathy-a-case-from-practice/"
-    }
+ "_note": "Repos already posted to LinkedIn, per Asia/Kolkata month. Read and updated by the daily LinkedIn cron so the same app is never posted twice in one month.",
+ "2026-11": [
+  "app-opd-register",
+  "lexora",
+  "NEO",
+  "HMS",
+  "The_Browser",
+  "boericke-repertory",
+  "app-panchang",
+  "conqueror-os",
+  "SmartNotes",
+  "idle-city-ages-of-growth",
+  "open-materia-medica",
+  "app-organon-reader",
+  "Repertorium-Publicum",
+  "the-symphony-companion",
+  "app-attention",
+  "app-memory-palace",
+  "app-memory",
+  "remedy-relationship-explorer",
+  "unstoppable-mind-companion"
+ ],
+ "_scope": "HARD-BOUND SCOPE. Posts cover medical/health, mind/mental-health and lifestyle/wellness apps only. No games, no dev tooling, no kits or engines, no infrastructure, no data dumps, no astrology/numerology, no finance, no general office utilities. The authoritative, machine-readable rule is state/linkedin-scope.json in this repo - read it and obey it on every run; it overrides the job prompt. Confirmed by Dr Momin on 2026-11-24, hard-bound 2026-11-26. If a repo's category is unclear, skip it. Repos outside that scope are never chosen.",
+ "2026-12": [
+  "abhilekh",
+  "open-materia-medica",
+  "app-thermals",
+  "bmi-bmr-tdee-macros-fluid-calculator",
+  "gentle-pediatrics-companion",
+  "hpathy-cml-case",
+  "app-voice"
+ ],
+ "_published_records": {
+  "hpathy-cml-case": {
+   "repo": "hpathy-cml-case",
+   "kind": "article",
+   "date": "2026-12-06",
+   "published_urn": "urn:li:share:7535205221942124544",
+   "published_at": "2026-12-06T10:25:28+05:30",
+   "published_with_image": true,
+   "link": "https://hpathy.com/clinical-cases/supporting-a-patient-with-chronic-myeloid-leukemia-and-pancytopenia-through-classical-homoeopathy-a-case-from-practice/"
+  },
+  "app-voice": {
+   "repo": "app-voice",
+   "kind": "rotation",
+   "date": "2026-12-07",
+   "published_urn": "urn:li:share:7535652532195553280",
+   "published_at": "2026-12-07T16:02:56+05:30",
+   "published_with_image": false,
+   "link": "https://drsamonline.github.io/app-voice/"
   }
+ }
 }
