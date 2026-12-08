@@ -29,7 +29,8 @@
   "bmi-bmr-tdee-macros-fluid-calculator",
   "gentle-pediatrics-companion",
   "hpathy-cml-case",
-  "app-voice"
+  "app-voice",
+  "app-mind-kit"
  ],
  "_published_records": {
   "hpathy-cml-case": {
@@ -49,6 +50,15 @@
    "published_at": "2026-12-07T16:02:56+05:30",
    "published_with_image": false,
    "link": "https://drsamonline.github.io/app-voice/"
+  },
+  "app-mind-kit": {
+   "repo": "app-mind-kit",
+   "kind": "update",
+   "date": "2026-12-09",
+   "published_urn": "urn:li:share:7536136309858504705",
+   "published_at": "2026-12-09T00:05:16+05:30",
+   "published_with_image": true,
+   "link": "https://drsamonline.github.io/app-mind-kit/"
   }
  }
 }
