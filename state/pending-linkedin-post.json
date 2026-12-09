@@ -1,31 +1,28 @@
 {
- "repo": "app-mind-kit",
- "category": "mind-mental-health",
+ "repo": "mnemosyne-companion",
+ "category": "medical-health",
  "kind": "update",
  "date": "2026-12-09",
- "commentary": "Mind Kit was updated on Monday, and the fix was small: the offline shell now carries the app's own name and survives one missing file. Before it, one miss could leave you on a blank page with no idea which app you had opened.\n\nMind Kit does two things. It holds a worry until the time you set for it, and it keeps the arithmetic of your nights.\n\nA worry cannot be parked without a time. Opening it early is refused, and the refusal names the hour it opens.\n\nA night is never called good or bad. Nine hours in bed with six asleep reads 67%. A night with no sleep at all is refused rather than scored.\n\nThe pattern line stays silent until four nights exist, and then it shows its counts — two nights and two nights — and calls itself an association, not a cause.\n\nIf the saved file is unreadable, it reports that and offers the raw text. It never resets to empty, because an empty list would read as \"there is nothing to worry about\".\n\nThere is no advice in it. No sleep schedule, no recommended bedtime, no restriction protocol. That decision belongs to a clinician, not to an app I wrote.\n\nhttps://drsamonline.github.io/app-mind-kit/\n\n#Healthcare #DigitalHealth #OpenSource #MentalHealth #SleepHealth #OfflineFirst #DrSohilMomin",
- "link": "https://drsamonline.github.io/app-mind-kit/",
- "screenshot": "state/pending/app-mind-kit-shot.png",
+ "commentary": "The README has said this app works offline since I wrote it. This morning I made it true: until today there was no worker behind it, so a browser with no network got nothing.\n\nThe update adds a 64-line offline shell to the web version. Two rules, both learned from getting it wrong: the page itself is fetched fresh first, so a new build never hides behind the cache; the app's own files come from your device. Each file is cached on its own, so one bad file cannot take the whole shell down.\n\nBehind it: all 100 polycrest remedies, eight keynotes each, a four-line pearl per remedy. Three drill modes, graded Again, Hard, Good or Easy, resurfacing on a 1, 3, 7, 21, 45-day schedule.\n\nIt is deliberately not the book. Case histories stay in the text; this is the bench you practise on. A study aid, not a diagnosis.\n\nI also fixed the licence. It said \"all rights reserved\" while the README promised free use for personal study. PolyForm Noncommercial says what the page already said.\n\nNo account, no telemetry, no network call of its own.\n\nhttps://drsamonline.github.io/mnemosyne-companion/\n\n#Healthcare #OpenSource #Homeopathy #MateriaMedica #MedicalEducation #OfflineFirst #ClinicalPractice\n",
+ "link": "https://drsamonline.github.io/mnemosyne-companion/",
+ "screenshot": "state/pending/mnemosyne-companion-shot.png",
  "keywords_used": [],
  "trend_shortlist": [
-  "suspected Nipah outbreak in Jagtial, Telangana - two deaths, contact tracing of ~50, toddy sales suspended, lab confirmation awaited (India Today, ABP Live, The Week, 8 Dec 2026)",
-  "LocalCircles survey: 73% of urban Indians take nutraceuticals regularly, 61% without a doctor's prescription, 24% reported a side effect in the past year (New Indian Express, 8 Dec 2026)",
-  "hair fall / baal jhadna in Google Trends India health queries, 1,000+ (48HrsTrends India health, 7 Dec 2026)",
-  "neonatal unit fire at RIMS Adilabad, three infants died, fire-safety review of hospitals demanded (8 Dec 2026)",
-  "Nipah public advisory: avoid raw date palm sap and toddy, wash fruit, do not climb trees bats frequent (The Week, 8 Dec 2026)"
+  "Nipah virus outbreak in Jagtial, Telangana - toll at 4 deaths, 6 confirmed cases, 588 contacts traced, toddy sale banned, ICMR-NIV confirmation (Times of India, News18, 9 Dec 2026)",
+  "ICMR-NIV bat survey: 533 Indian flying foxes across 21 roosts in 8 states, Nipah antibodies in 31 of 67 bats in Uttar Pradesh (46.2%), viral RNA in one UP bat (Journal of Infection and Public Health 2026, via Times of India, 9 Dec 2026)",
+  "India at WHO-ICMR summit on next-generation TB vaccines; TB incidence down ~21% and mortality ~38% between 2015 and 2024 (Akashvani/News On AIR, 9 Dec 2026)",
+  "Kimchi bacteria and microplastics - 20,000+ Google Trends India searches on 7 Dec 2026 (48HrsTrends India health)",
+  "baal jhadna / hair fall - 1,000+ Google Trends India health searches (48HrsTrends India health, 7 Dec 2026)"
  ],
  "hashtags": [
   "#Healthcare",
-  "#DigitalHealth",
   "#OpenSource",
-  "#MentalHealth",
-  "#SleepHealth",
+  "#Homeopathy",
+  "#MateriaMedica",
+  "#MedicalEducation",
   "#OfflineFirst",
-  "#DrSohilMomin"
+  "#ClinicalPractice"
  ],
- "opening_device": "opens on the small offline-shell fix made yesterday, then names the two jobs the app does",
- "status": "published",
- "published_urn": "urn:li:share:7536136309858504705",
- "published_at": "2026-12-09T00:05:16+05:30",
- "published_with_image": true
+ "opening_device": "opens on the README's offline promise having been untrue until this morning's worker, then names the two caching rules",
+ "status": "pending"
 }
