@@ -62,7 +62,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-07T16:07:23Z",
+   "pushed_at": "2026-12-10T12:40:24Z",
    "readable": true,
    "releases": [
     {
@@ -592,7 +592,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-09T12:53:41Z",
+   "pushed_at": "2026-12-10T06:53:06Z",
    "readable": true,
    "releases": [
     {
@@ -2426,7 +2426,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-09T05:13:44Z",
+   "pushed_at": "2026-12-10T08:26:43Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -6711,7 +6711,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-09T17:24:59Z",
+   "pushed_at": "2026-12-10T18:58:16Z",
    "readable": true,
    "releases": [
     {
@@ -7465,7 +7465,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-08T11:06:25Z",
+   "pushed_at": "2026-12-09T18:38:49Z",
    "readable": true,
    "releases": [
     {
@@ -7830,7 +7830,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-08T18:35:06Z",
+   "pushed_at": "2026-12-10T06:53:14Z",
    "readable": true,
    "releases": [
     {
@@ -7900,7 +7900,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-09T16:57:27Z",
+   "pushed_at": "2026-12-09T18:00:15Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -7943,7 +7943,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-09T11:56:39Z",
+   "pushed_at": "2026-12-10T03:38:16Z",
    "readable": true,
    "releases": [
     {
@@ -9344,7 +9344,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-09T06:41:10Z",
+   "pushed_at": "2026-12-10T18:40:04Z",
    "readable": true,
    "releases": [
     {
@@ -9414,7 +9414,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:22:05Z",
+   "pushed_at": "2026-12-10T15:18:13Z",
    "readable": true,
    "releases": [
     {
@@ -9445,6 +9445,7 @@
     "docs",
     "kernel",
     "models",
+    "notebooks",
     "templates",
     "tests",
     "tools"
