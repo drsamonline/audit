@@ -3,7 +3,7 @@
  "category": "mind-mental-health",
  "kind": "rotation",
  "date": "2026-12-10",
- "commentary": "India came second of 35 countries in a sleep survey reported this week: six hours and 26 minutes a night, and only four minutes more at the weekend than on a weekday. That is not recovery, it is a rounding error.\n\nI cannot fix that with software. I can make the thing people reach for at 11 pm work when the wifi does not.\n\nAmbient Sound Studio has 25 layers - rain, thunder, a train, cafe murmur, fire, wind chimes, a cat purr - and not one of them is an audio file. Every layer is generated in the browser while you listen.\n\nThe only request it can ever make is one it stops and asks about first: a 230 KB encoder for Opus export. Decline, or be offline, and it falls back to WAV. I would rather lose a feature than ship an app that phones home while you are trying to sleep.\n\n36 presets across sleep, focus, relax, nature and urban. A breathing pacer with box 4-4-4-4 and 4-7-8. A sleep timer that ramps down instead of cutting out. English, Hindi and Gujarati. One file, 137 KB, no account, no telemetry.\n\nSleeplessness that lasts weeks is a conversation with a doctor, not an app.\n\nhttps://drsamonline.github.io/ambient-sound-studio/\n\n#Healthcare #MentalHealth #DigitalHealth #Sleep #OfflineFirst #Wellness #DrSohilMomin\n",
+ "commentary": "India came second of 35 countries in a sleep survey out this week. Six hours and 26 minutes a night, and on weekends people slept four minutes longer than on weekdays. Four minutes is the whole recovery.\n\nSoftware won't fix that. But the thing I reach for at 11 pm is a browser tab, and it should not need a signal to work.\n\nAmbient Sound Studio has 25 layers. Rain, thunder, a train, cafe murmur, fire, wind chimes, a cat purr. None of them is an audio file. Every one is synthesised in the browser while you listen, so the page opens with the wifi off and sounds exactly the same.\n\nOne thing in it can reach the network: the Opus encoder for export, about 230 KB, and the app asks before it fetches anything. Say no, or be offline, and export falls back to WAV. I would rather lose a feature than have an app quietly call home while you are trying to sleep.\n\n36 presets, a breathing pacer with 4-7-8 and box 4-4-4-4, a sleep timer, and the whole interface in English, Hindi or Gujarati. One HTML file, 137 KB, and no account to create.\n\nIf sleep has been bad for weeks, see a doctor. An app won't find out why.\n\nhttps://drsamonline.github.io/ambient-sound-studio/\n\n#Healthcare #MentalHealth #DigitalHealth #Sleep #OfflineFirst #Wellness #DrSohilMomin\n",
  "link": "https://drsamonline.github.io/ambient-sound-studio/",
  "screenshot": "state/pending/ambient-sound-studio-shot.png",
  "keywords_used": [
@@ -26,6 +26,6 @@
   "#Wellness",
   "#DrSohilMomin"
  ],
- "opening_device": "opens on a survey number reported today and the four-minute weekend recovery, then turns to the app's rule that its only network request is one it asks about first",
+ "opening_device": "opens on this week's sleep survey and the four-minute weekend margin, then the app's one network request, which it asks for",
  "status": "pending"
 }
