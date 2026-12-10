@@ -1,28 +1,31 @@
 {
- "repo": "mnemosyne-companion",
- "category": "medical-health",
- "kind": "update",
- "date": "2026-12-09",
- "commentary": "The README has said this app works offline since I wrote it. This morning I made it true: until today there was no worker behind it, so a browser with no network got nothing.\n\nThe update adds a 64-line offline shell to the web version. Two rules, both learned from getting it wrong: the page itself is fetched fresh first, so a new build never hides behind the cache; the app's own files come from your device. Each file is cached on its own, so one bad file cannot take the whole shell down.\n\nBehind it: all 100 polycrest remedies, eight keynotes each, a four-line pearl per remedy. Three drill modes, graded Again, Hard, Good or Easy, resurfacing on a 1, 3, 7, 21, 45-day schedule.\n\nIt is deliberately not the book. Case histories stay in the text; this is the bench you practise on. A study aid, not a diagnosis.\n\nI also fixed the licence. It said \"all rights reserved\" while the README promised free use for personal study. PolyForm Noncommercial says what the page already said.\n\nNo account, no telemetry, no network call of its own.\n\nhttps://drsamonline.github.io/mnemosyne-companion/\n\n#Healthcare #OpenSource #Homeopathy #MateriaMedica #MedicalEducation #OfflineFirst #ClinicalPractice\n",
- "link": "https://drsamonline.github.io/mnemosyne-companion/",
- "screenshot": "state/pending/mnemosyne-companion-shot.png",
- "keywords_used": [],
+ "repo": "ambient-sound-studio",
+ "category": "mind-mental-health",
+ "kind": "rotation",
+ "date": "2026-12-10",
+ "commentary": "India came second of 35 countries in a sleep survey reported this week: six hours and 26 minutes a night, and only four minutes more at the weekend than on a weekday. That is not recovery, it is a rounding error.\n\nI cannot fix that with software. I can make the thing people reach for at 11 pm work when the wifi does not.\n\nAmbient Sound Studio has 25 layers - rain, thunder, a train, cafe murmur, fire, wind chimes, a cat purr - and not one of them is an audio file. Every layer is generated in the browser while you listen.\n\nThe only request it can ever make is one it stops and asks about first: a 230 KB encoder for Opus export. Decline, or be offline, and it falls back to WAV. I would rather lose a feature than ship an app that phones home while you are trying to sleep.\n\n36 presets across sleep, focus, relax, nature and urban. A breathing pacer with box 4-4-4-4 and 4-7-8. A sleep timer that ramps down instead of cutting out. English, Hindi and Gujarati. One file, 137 KB, no account, no telemetry.\n\nSleeplessness that lasts weeks is a conversation with a doctor, not an app.\n\nhttps://drsamonline.github.io/ambient-sound-studio/\n\n#Healthcare #MentalHealth #DigitalHealth #Sleep #OfflineFirst #Wellness #DrSohilMomin\n",
+ "link": "https://drsamonline.github.io/ambient-sound-studio/",
+ "screenshot": "state/pending/ambient-sound-studio-shot.png",
+ "keywords_used": [
+  "four minutes more at the weekend"
+ ],
  "trend_shortlist": [
-  "Nipah virus outbreak in Jagtial, Telangana - toll at 4 deaths, 6 confirmed cases, 588 contacts traced, toddy sale banned, ICMR-NIV confirmation (Times of India, News18, 9 Dec 2026)",
-  "ICMR-NIV bat survey: 533 Indian flying foxes across 21 roosts in 8 states, Nipah antibodies in 31 of 67 bats in Uttar Pradesh (46.2%), viral RNA in one UP bat (Journal of Infection and Public Health 2026, via Times of India, 9 Dec 2026)",
-  "India at WHO-ICMR summit on next-generation TB vaccines; TB incidence down ~21% and mortality ~38% between 2015 and 2024 (Akashvani/News On AIR, 9 Dec 2026)",
-  "Kimchi bacteria and microplastics - 20,000+ Google Trends India searches on 7 Dec 2026 (48HrsTrends India health)",
-  "baal jhadna / hair fall - 1,000+ Google Trends India health searches (48HrsTrends India health, 7 Dec 2026)"
+  "Sleep survey of 35 countries reported 10 Dec 2026: India second most sleep-deprived, 6h26m a night, only 4 minutes more sleep at weekends than weekdays, the smallest recovery margin in the study (India Today, 10 Dec 2026)",
+  "Tele-MANAS helpline has taken 49.5 lakh calls since Oct 2022; UGC asks colleges to display 14416 and promote the service (Indian Express / Free Press Journal, 10 Dec 2026)",
+  "Supreme Court flags unapproved stem cell therapy for autism; Centre asks states to register clinics and preserve records; NMC guidance cautions against false claims (Times of India / Indian Express, 10 Dec 2026)",
+  "Nipah outbreak in Jagtial and Karimnagar, Telangana - five deaths, six confirmed cases, 398 under home quarantine; Karnataka issues advisory (ABP Live / ETHealthworld, 10 Dec 2026)",
+  "India's first dengue vaccine to be rolled out in January 2027; Tamil Nadu runs a statewide mosquito-control campaign (New Indian Express, 10 Dec 2026)",
+  "CCRH signs MoUs on drug proving with Govt Homoeopathic Medical College Kozhikode and on heavy-metal analysis with NFSU; Datura metel clinical verification published from 14 CCRH OPDs (homeobook 8 Dec / PubMed 2 Dec 2026)"
  ],
  "hashtags": [
   "#Healthcare",
-  "#OpenSource",
-  "#Homeopathy",
-  "#MateriaMedica",
-  "#MedicalEducation",
+  "#MentalHealth",
+  "#DigitalHealth",
+  "#Sleep",
   "#OfflineFirst",
-  "#ClinicalPractice"
+  "#Wellness",
+  "#DrSohilMomin"
  ],
- "opening_device": "opens on the README's offline promise having been untrue until this morning's worker, then names the two caching rules",
+ "opening_device": "opens on a survey number reported today and the four-minute weekend recovery, then turns to the app's rule that its only network request is one it asks about first",
  "status": "pending"
 }
