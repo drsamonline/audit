@@ -30,7 +30,8 @@
   "gentle-pediatrics-companion",
   "hpathy-cml-case",
   "app-voice",
-  "app-mind-kit"
+  "app-mind-kit",
+  "app-encrypted-case-log"
  ],
  "_published_records": {
   "hpathy-cml-case": {
