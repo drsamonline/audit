@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-10T18:58:11.376556+00:00",
+ "checked_at": "2026-12-11T20:10:33.852906+00:00",
  "verdict": "attention",
  "schedules": [],
  "generated": [
@@ -7,35 +7,35 @@
    "repo": "dashboard",
    "path": "data.json",
    "state": "stale",
-   "age_hours": 193.9,
+   "age_hours": 219.1,
    "max_age_hours": 192
   },
   {
    "repo": "control-panel",
    "path": "docs/inventory.json",
    "state": "ok",
-   "age_hours": 46.1,
+   "age_hours": 71.3,
    "max_age_hours": 192
   },
   {
    "repo": "drsamonline.github.io",
    "path": "repos.json",
    "state": "ok",
-   "age_hours": 15.3,
+   "age_hours": 4.5,
    "max_age_hours": 408
   },
   {
    "repo": "Matneo",
    "path": "docs/data/posts.json",
    "state": "ok",
-   "age_hours": 51.6,
+   "age_hours": 76.8,
    "max_age_hours": 192
   },
   {
    "repo": "drsamonline.github.io",
    "path": "kits/index.html",
    "state": "ok",
-   "age_hours": 722.4,
+   "age_hours": 747.6,
    "max_age_hours": 1440
   }
  ],
