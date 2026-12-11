@@ -1,5 +1,5 @@
 {
- "count": 201,
+ "count": 203,
  "repos": {
   "APEX": {
    "archived": false,
@@ -62,7 +62,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-10T12:40:24Z",
+   "pushed_at": "2026-12-11T10:41:52Z",
    "readable": true,
    "releases": [
     {
@@ -81,6 +81,7 @@
    "root_files": [
     ".github",
     ".gitignore",
+    ".ruff-baseline",
     "AUTHORS.md",
     "BUILDING.md",
     "CHANGELOG.md",
@@ -103,6 +104,7 @@
     "pyproject.toml",
     "requirements-build.txt",
     "requirements-optional.txt",
+    "ruff.toml",
     "scripts",
     "smoke_ui.py",
     "tests",
@@ -122,6 +124,7 @@
     "build-windows.yml",
     "ci.yml",
     "pages.yml",
+    "python-lint.yml",
     "regenerate-docs.yml"
    ]
   },
@@ -490,12 +493,13 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-08T18:58:11Z",
+   "pushed_at": "2026-12-11T10:41:29Z",
    "readable": true,
    "releases": [],
    "root_files": [
     ".github",
     ".gitignore",
+    ".ruff-baseline",
     "CHANGELOG.md",
     "CODE_OF_CONDUCT.md",
     "CONTRIBUTING.md",
@@ -510,6 +514,7 @@
     "index.html",
     "profiles",
     "pyproject.toml",
+    "ruff.toml",
     "schemas",
     "src",
     "tests",
@@ -529,6 +534,7 @@
     "ci.yml",
     "fuzz.yml",
     "pages.yml",
+    "python-lint.yml",
     "release.yml"
    ]
   },
@@ -581,6 +587,71 @@
     "vendor-check.yml"
    ]
   },
+  "HHMSPHARMA": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Combined Offline LAN Hospital Management + Pharmacy Management System",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/HHMSPHARMA/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-11T12:06:08Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "HHMSPHARMA-v1.0.0-b3-ad7c828-win64.zip",
+      "hms-pharmacy-client.exe",
+      "hms-pharmacy-server.exe"
+     ],
+     "tag": "v1.0.0-b3-ad7c828"
+    },
+    {
+     "assets": [
+      "HHMSPHARMA-v1.0.0-b2-4e108f2-win64.zip",
+      "hms-pharmacy-client.exe",
+      "hms-pharmacy-server.exe"
+     ],
+     "tag": "v1.0.0-b2-4e108f2"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ADMIN_MANUAL.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "DISCLAIMER.md",
+    "LICENSE",
+    "LICENSES.md",
+    "NOTICE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "TECH_DOCS.md",
+    "TERMS.md",
+    "V2_BACKLOG.md",
+    "client",
+    "docs",
+    "hms-pharmacy-client.spec",
+    "hms-pharmacy-server.spec",
+    "make_zip.py",
+    "pyproject.toml",
+    "server",
+    "shared",
+    "tests",
+    "upgrade_and_rollback.ps1",
+    "uv.lock"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "release.yml"
+   ]
+  },
   "HMS": {
    "archived": false,
    "default_branch": "main",
@@ -592,7 +663,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-10T06:53:06Z",
+   "pushed_at": "2026-12-11T19:00:15Z",
    "readable": true,
    "releases": [
     {
@@ -646,6 +717,7 @@
     ".editorconfig",
     ".github",
     ".gitignore",
+    ".ruff-baseline",
     "CHANGELOG.md",
     "CONTRIBUTING.md",
     "DISCLAIMER.md",
@@ -666,6 +738,7 @@
     "data",
     "docs",
     "frontend",
+    "ruff.toml",
     "scripts",
     "tools"
    ],
@@ -678,6 +751,7 @@
    ],
    "upstream": null,
    "workflow_files": [
+    "python-lint.yml",
     "release.yml"
    ]
   },
@@ -2216,7 +2290,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T19:37:10Z",
+   "pushed_at": "2026-12-11T09:20:27Z",
    "readable": true,
    "releases": [
     {
@@ -2426,7 +2500,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-10T08:26:43Z",
+   "pushed_at": "2026-12-11T17:21:42Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -2549,7 +2623,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-05T19:11:26Z",
+   "pushed_at": "2026-12-11T06:24:30Z",
    "readable": true,
    "releases": [
     {
@@ -3014,7 +3088,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:23:59Z",
+   "pushed_at": "2026-12-11T07:11:23Z",
    "readable": true,
    "releases": [
     {
@@ -3732,7 +3806,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-08T15:52:10Z",
+   "pushed_at": "2026-12-11T09:09:36Z",
    "readable": true,
    "releases": [
     {
@@ -4073,7 +4147,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-08T13:54:22Z",
+   "pushed_at": "2026-12-11T18:54:31Z",
    "readable": true,
    "releases": [
     {
@@ -4084,6 +4158,7 @@
    "root_files": [
     ".github",
     ".gitignore",
+    ".ruff-baseline",
     "CHANGELOG.md",
     "LICENSE",
     "PRIVACY.md",
@@ -4098,6 +4173,7 @@
     "examples",
     "exe",
     "keystore",
+    "ruff.toml",
     "tests",
     "tools"
    ],
@@ -4112,6 +4188,7 @@
     "build.yml",
     "kit-tests.yml",
     "pages.yml",
+    "python-lint.yml",
     "tests.yml"
    ]
   },
@@ -4469,7 +4546,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:17:00Z",
+   "pushed_at": "2026-12-11T07:11:18Z",
    "readable": true,
    "releases": [
     {
@@ -6711,7 +6788,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-10T18:58:16Z",
+   "pushed_at": "2026-12-11T20:10:38Z",
    "readable": true,
    "releases": [
     {
@@ -6722,6 +6799,7 @@
    "root_files": [
     ".github",
     ".gitignore",
+    ".ruff-baseline",
     "LICENSE",
     "PRIVACY.md",
     "README.md",
@@ -6731,6 +6809,7 @@
     "docs",
     "log",
     "reports",
+    "ruff.toml",
     "scripts",
     "state",
     "tools"
@@ -6745,7 +6824,8 @@
    "workflow_files": [
     "contrast.yml",
     "health.yml",
-    "licence-check.yml"
+    "licence-check.yml",
+    "python-lint.yml"
    ]
   },
   "awesome-singlefile-tools": {
@@ -7368,6 +7448,87 @@
     "test.yml"
    ]
   },
+  "collection1": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "",
+   "licence_spdx": null,
+   "pages_status": null,
+   "pushed_at": "2026-12-11T18:09:42Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".gitignore",
+    "Astur",
+    "INDEX.md",
+    "PLAN-INTEGRATION.md",
+    "PROGRESS.md",
+    "REPO-SWEEP.md",
+    "RustWTM",
+    "VoidTweaker",
+    "alacritty",
+    "andromeda",
+    "app-uninstaller",
+    "async-graphql",
+    "awawausb",
+    "bat",
+    "bottom",
+    "broot",
+    "cowork-forge",
+    "dbx",
+    "delta",
+    "dust",
+    "eva",
+    "exa",
+    "fd",
+    "firecracker",
+    "flowgger",
+    "fractalide",
+    "graphicle",
+    "helix",
+    "itsukiManager",
+    "kdash",
+    "kwant",
+    "lini",
+    "localix-cli",
+    "lsd",
+    "mdbook-i18n-helpers",
+    "monolith",
+    "nfm",
+    "nushell",
+    "polars",
+    "portr",
+    "procs",
+    "rip",
+    "ripgrep",
+    "ripsecrets",
+    "ruff",
+    "rust-fire",
+    "rustregistry",
+    "sd",
+    "starship",
+    "tasklet",
+    "tokei",
+    "tools-forge",
+    "topgrade",
+    "typst",
+    "webclaw",
+    "wezterm",
+    "xcp",
+    "xh",
+    "yal-file-listing",
+    "zellij",
+    "zoxide"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": []
+  },
   "compfactory": {
    "archived": false,
    "default_branch": "main",
@@ -7830,7 +7991,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-10T06:53:14Z",
+   "pushed_at": "2026-12-11T07:26:48Z",
    "readable": true,
    "releases": [
     {
@@ -7885,6 +8046,7 @@
    ],
    "upstream": null,
    "workflow_files": [
+    "loc.yml",
     "refresh.yml",
     "test.yml"
    ]
@@ -7900,7 +8062,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-09T18:00:15Z",
+   "pushed_at": "2026-12-11T19:47:01Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -7943,7 +8105,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-10T03:38:16Z",
+   "pushed_at": "2026-12-11T15:42:56Z",
    "readable": true,
    "releases": [
     {
@@ -8201,7 +8363,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:20:44Z",
+   "pushed_at": "2026-12-11T18:09:29Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8243,7 +8405,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-06T10:10:51Z",
+   "pushed_at": "2026-12-11T07:46:40Z",
    "readable": true,
    "releases": [
     {
@@ -9242,7 +9404,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:48Z",
+   "pushed_at": "2026-12-11T10:41:33Z",
    "readable": true,
    "releases": [
     {
@@ -9256,6 +9418,7 @@
    "root_files": [
     ".github",
     ".gitignore",
+    ".ruff-baseline",
     "CHANGELOG.md",
     "LICENSE",
     "NOTICE",
@@ -9264,11 +9427,13 @@
     "README.md",
     "SECURITY.md",
     "assets",
+    "bench",
     "docs",
     "examples",
     "index.html",
     "kosh",
     "pyproject.toml",
+    "ruff.toml",
     "tests",
     "tools"
    ],
@@ -9283,6 +9448,7 @@
    "workflow_files": [
     "ci.yml",
     "fuzz.yml",
+    "python-lint.yml",
     "release.yml"
    ]
   },
@@ -9344,7 +9510,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-10T18:40:04Z",
+   "pushed_at": "2026-12-11T12:39:50Z",
    "readable": true,
    "releases": [
     {
@@ -9374,6 +9540,7 @@
     ".gitattributes",
     ".github",
     ".gitignore",
+    ".ruff-baseline",
     "CHANGELOG.md",
     "CONTRIBUTING.md",
     "LEXORA_Full_Blueprint_Design_Master_Prompt.md",
@@ -9388,6 +9555,7 @@
     "packages",
     "packaging",
     "pyproject.toml",
+    "ruff.toml",
     "scripts",
     "src",
     "tests"
@@ -9400,7 +9568,8 @@
    ],
    "upstream": null,
    "workflow_files": [
-    "ci.yml"
+    "ci.yml",
+    "python-lint.yml"
    ]
   },
   "lm-kit": {
@@ -10912,7 +11081,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:23:05Z",
+   "pushed_at": "2026-12-11T10:41:36Z",
    "readable": true,
    "releases": [
     {
@@ -10965,6 +11134,7 @@
     ".gitattributes",
     ".github",
     ".gitignore",
+    ".ruff-baseline",
     "CHANGELOG.md",
     "LICENSE",
     "PRIVACY.md",
@@ -10981,6 +11151,7 @@
     "pico.py",
     "pico.spec",
     "pico",
+    "ruff.toml",
     "templates",
     "tests",
     "tools",
@@ -11004,6 +11175,7 @@
    "upstream": null,
    "workflow_files": [
     "ci.yml",
+    "python-lint.yml",
     "release.yml"
    ]
   },
@@ -11125,7 +11297,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:23:08Z",
+   "pushed_at": "2026-12-11T10:41:44Z",
    "readable": true,
    "releases": [
     {
@@ -11135,6 +11307,7 @@
    ],
    "root_files": [
     ".github",
+    ".ruff-baseline",
     "LICENSE",
     "PRIVACY.md",
     "README.md",
@@ -11143,7 +11316,9 @@
     "assets",
     "docs",
     "metrics.yml",
-    "profile-generator"
+    "profile-generator",
+    "ruff.toml",
+    "tools"
    ],
    "topics": [
     "github-profile",
@@ -11151,7 +11326,9 @@
     "zero-dependency"
    ],
    "upstream": null,
-   "workflow_files": []
+   "workflow_files": [
+    "python-lint.yml"
+   ]
   },
   "raylib-starter": {
    "archived": false,
@@ -13133,7 +13310,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-04T18:46:41Z",
+   "pushed_at": "2026-12-11T10:00:24Z",
    "readable": true,
    "releases": [
     {
@@ -13155,9 +13332,11 @@
     "assets",
     "design.css",
     "docs",
+    "i18n",
     "icons.js",
     "naughty-inputs.js",
     "naughty",
+    "test-i18n.mjs",
     "test-naughty.js",
     "test-node.js",
     "test",
