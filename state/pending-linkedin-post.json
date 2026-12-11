@@ -1,31 +1,29 @@
 {
- "repo": "ambient-sound-studio",
- "category": "mind-mental-health",
+ "repo": "app-encrypted-case-log",
+ "category": "medical-health",
  "kind": "rotation",
- "date": "2026-12-10",
- "commentary": "India came second of 35 countries in a sleep survey out this week. Six hours and 26 minutes a night, and on weekends people slept four minutes longer than on weekdays. Four minutes is the whole recovery.\n\nSoftware won't fix that. But the thing I reach for at 11 pm is a browser tab, and it should not need a signal to work.\n\nAmbient Sound Studio has 25 layers. Rain, thunder, a train, cafe murmur, fire, wind chimes, a cat purr. None of them is an audio file. Every one is synthesised in the browser while you listen, so the page opens with the wifi off and sounds exactly the same.\n\nOne thing in it can reach the network: the Opus encoder for export, about 230 KB, and the app asks before it fetches anything. Say no, or be offline, and export falls back to WAV. I would rather lose a feature than have an app quietly call home while you are trying to sleep.\n\n36 presets, a breathing pacer with 4-7-8 and box 4-4-4-4, a sleep timer, and the whole interface in English, Hindi or Gujarati. One HTML file, 137 KB, and no account to create.\n\nIf sleep has been bad for weeks, see a doctor. An app won't find out why.\n\nhttps://drsamonline.github.io/ambient-sound-studio/\n\n#Healthcare #MentalHealth #DigitalHealth #Sleep #OfflineFirst #Wellness #DrSohilMomin\n",
- "link": "https://drsamonline.github.io/ambient-sound-studio/",
- "screenshot": "state/pending/ambient-sound-studio-shot.png",
+ "date": "2026-12-11",
+ "commentary": "Patient data stopped being only a clinical question. Under the DPDP Act it is a compliance one too, and a small clinic cannot hand that responsibility to whoever built its software.\n\nSo I started from a constraint: you cannot search ciphertext.\n\nNothing is indexed on disk. On unlock every record is decrypted into memory, a search index is built for that session, and it is thrown away when the vault locks. A plaintext index would leak exactly what the encryption protects. The honest ceiling is about 50,000 records, because decrypting on unlock is linear, and I would rather print that number than imply there isn't one.\n\nThree other decisions:\n\nA patient carries initials or a code, not a full name. Phones get shared, and the label is the field most likely to be seen.\n\nEach note is sealed with a fresh 96-bit IV and the record id as additional authenticated data, so a record cannot be swapped or replayed. The 21 self-tests check that a swapped record fails to decrypt.\n\nA 24-word recovery code wraps the same key and is shown once. Without the passphrase or that code the data is unrecoverable, and there is no server here to reset it.\n\nhttps://drsamonline.github.io/app-encrypted-case-log/\n\n#Healthcare #DigitalHealth #PatientPrivacy #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
+ "link": "https://drsamonline.github.io/app-encrypted-case-log/",
+ "screenshot": "state/pending/app-encrypted-case-log-shot.png",
  "keywords_used": [
-  "four minutes more at the weekend"
+  "patient data privacy / DPDP Act for small clinics"
  ],
  "trend_shortlist": [
-  "Sleep survey of 35 countries reported 10 Dec 2026: India second most sleep-deprived, 6h26m a night, only 4 minutes more sleep at weekends than weekdays, the smallest recovery margin in the study (India Today, 10 Dec 2026)",
-  "Tele-MANAS helpline has taken 49.5 lakh calls since Oct 2022; UGC asks colleges to display 14416 and promote the service (Indian Express / Free Press Journal, 10 Dec 2026)",
-  "Supreme Court flags unapproved stem cell therapy for autism; Centre asks states to register clinics and preserve records; NMC guidance cautions against false claims (Times of India / Indian Express, 10 Dec 2026)",
-  "Nipah outbreak in Jagtial and Karimnagar, Telangana - five deaths, six confirmed cases, 398 under home quarantine; Karnataka issues advisory (ABP Live / ETHealthworld, 10 Dec 2026)",
-  "India's first dengue vaccine to be rolled out in January 2027; Tamil Nadu runs a statewide mosquito-control campaign (New Indian Express, 10 Dec 2026)",
-  "CCRH signs MoUs on drug proving with Govt Homoeopathic Medical College Kozhikode and on heavy-metal analysis with NFSU; Datura metel clinical verification published from 14 CCRH OPDs (homeobook 8 Dec / PubMed 2 Dec 2026)"
+  "Nipah virus outbreak in Telangana and surveillance across states",
+  "patient data privacy and the DPDP Act for small clinics",
+  "dengue and malaria resurgence in Madhya Pradesh in winter",
+  "ABHA-linked electronic health records roll-out (Sanjeevani, Andhra Pradesh)"
  ],
  "hashtags": [
   "#Healthcare",
-  "#MentalHealth",
   "#DigitalHealth",
-  "#Sleep",
+  "#PatientPrivacy",
+  "#ClinicalPractice",
   "#OfflineFirst",
-  "#Wellness",
+  "#MedicalApps",
   "#DrSohilMomin"
  ],
- "opening_device": "opens on this week's sleep survey and the four-minute weekend margin, then the app's one network request, which it asks for",
+ "opening_device": "hard constraint stated flatly - 'you cannot search ciphertext'",
  "status": "pending"
 }
