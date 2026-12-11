@@ -3,7 +3,7 @@
  "category": "medical-health",
  "kind": "rotation",
  "date": "2026-12-11",
- "commentary": "Patient data stopped being only a clinical question. Under the DPDP Act it is a compliance one too, and a small clinic cannot hand that responsibility to whoever built its software.\n\nSo I started from a constraint: you cannot search ciphertext.\n\nNothing is indexed on disk. On unlock every record is decrypted into memory, a search index is built for that session, and it is thrown away when the vault locks. A plaintext index would leak exactly what the encryption protects. The honest ceiling is about 50,000 records, because decrypting on unlock is linear, and I would rather print that number than imply there isn't one.\n\nThree other decisions:\n\nA patient carries initials or a code, not a full name. Phones get shared, and the label is the field most likely to be seen.\n\nEach note is sealed with a fresh 96-bit IV and the record id as additional authenticated data, so a record cannot be swapped or replayed. The 21 self-tests check that a swapped record fails to decrypt.\n\nA 24-word recovery code wraps the same key and is shown once. Without the passphrase or that code the data is unrecoverable, and there is no server here to reset it.\n\nhttps://drsamonline.github.io/app-encrypted-case-log/\n\n#Healthcare #DigitalHealth #PatientPrivacy #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
+ "commentary": "Patient data is no longer only a clinical question. Under the DPDP Act it is also a compliance one, and a small clinic cannot hand that duty to its software vendor.\n\nEncrypted Case Log starts from an awkward fact. You cannot search ciphertext.\n\nNothing is indexed on disk. When you unlock, every record is decrypted into memory, an index is built for that session and thrown away when the vault locks. A plaintext index would leak exactly what the encryption is protecting. The ceiling is around 50,000 records, because decrypting on unlock is linear. Past that a phone gets slow. I would rather print the number than pretend there isn't one.\n\nA patient carries initials or a code, never a full name. Phones get passed around, and the label is the field most likely to be seen.\n\nEach note is sealed with a fresh 96-bit IV and the record id as additional authenticated data, so a record cannot be swapped or replayed. Twenty-one self-tests check that a swapped record refuses to decrypt.\n\nA 24-word recovery code wraps the same key and is shown once. Lose the passphrase and the code, and the data is gone. No server can reset it.\n\nhttps://drsamonline.github.io/app-encrypted-case-log/\n\n#Healthcare #DigitalHealth #PatientPrivacy #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
  "link": "https://drsamonline.github.io/app-encrypted-case-log/",
  "screenshot": "state/pending/app-encrypted-case-log-shot.png",
  "keywords_used": [
@@ -25,5 +25,8 @@
   "#DrSohilMomin"
  ],
  "opening_device": "hard constraint stated flatly - 'you cannot search ciphertext'",
- "status": "pending"
+ "status": "published",
+ "published_urn": "urn:li:share:7537096661521563649",
+ "published_at": "2026-12-11T10:15:00+05:30",
+ "published_with_image": true
 }
