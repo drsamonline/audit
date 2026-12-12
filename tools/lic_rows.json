@@ -1,0 +1,1072 @@
+[
+ {
+  "repo": "HMS",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "forge",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "app-builder",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "collection1",
+  "spdx": null,
+  "readme": ""
+ },
+ {
+  "repo": "faztest-fast-file-forge",
+  "spdx": "MIT",
+  "readme": ""
+ },
+ {
+  "repo": "Nived",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "drsamonline.github.io",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "lexora",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0\" src=\"docs/assets/badge-licence.svg\"></a>"
+ },
+ {
+  "repo": "HHMSPHARMA",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "audit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-3f7a52"
+ },
+ {
+  "repo": "All4ONE",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial-blue?style=flat-square"
+ },
+ {
+  "repo": "profile-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "registry",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "pico",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0\" src=\"docs/assets/badge-licence.svg\">"
+ },
+ {
+  "repo": "kosh",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "knowledge",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "GENTOOL",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-BB8AF7?style=flat-square"
+ },
+ {
+  "repo": "web-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "NEO",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "ai-bridge",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-3f7a52?style=flat-square"
+ },
+ {
+  "repo": "feather",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "dashboard",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "TaskMeet",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-176b55\">"
+ },
+ {
+  "repo": "app-doc-diff",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "Samhati",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-blue"
+ },
+ {
+  "repo": "drsamonline",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-3E6C9E?style=flat-square\" alt=\"Licence: PolyForm Noncommercial 1.0.0\"></a>"
+ },
+ {
+  "repo": "lm-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-2e7d32"
+ },
+ {
+  "repo": "conqueror-os",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0\" src=\"https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32\"></a>"
+ },
+ {
+  "repo": "mood-mixer",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "mnemosyne-companion",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "unstoppable-mind-companion",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "app-organon-reader",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm NC\">"
+ },
+ {
+  "repo": "TTB",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial"
+ },
+ {
+  "repo": "control-panel",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "canteen-lan",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "MATERIA-MEDICA-BUILDER",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Perimeter%201.0.1-important"
+ },
+ {
+  "repo": "skills",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "The_Browser",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "Matneo",
+  "spdx": "NOASSERTION",
+  "readme": "MIT"
+ },
+ {
+  "repo": "aethelgard-rpg-engine",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "book-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "BLINKTRANSFER",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial"
+ },
+ {
+  "repo": "idle-city-ages-of-growth",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "retro-strike",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "kinemotif",
+  "spdx": "MIT",
+  "readme": ""
+ },
+ {
+  "repo": "audio-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "game-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "helioprism",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial"
+ },
+ {
+  "repo": "gentle-pediatrics-companion",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "aethelgard-games",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "APEX",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "NIDHI",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-7a2e2e?style=flat-square"
+ },
+ {
+  "repo": "a2z",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm NC 1.0.0\" src=\"docs/assets/badge-licence.svg\"></a>"
+ },
+ {
+  "repo": "ULTIMATE-WINDOWS-OPTIMIZER",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "repertory-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "case-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "read-live-transform-app",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "dance-fight",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-2e7d32?style=flat-square\" alt=\"License: PolyForm Noncommercial 1.0.0\" onerror=\"this.style.display='none'\"></a>"
+ },
+ {
+  "repo": "base-bench",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "crypto-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "lan-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "eldervale",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "INDIA",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "Veldra",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "trestle",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20NC%201.0.0-ffb340"
+ },
+ {
+  "repo": "SmartNotes",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "smlz",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm NC 1.0.0\" src=\"docs/assets/badge-licence.svg\">"
+ },
+ {
+  "repo": "corpus-extendum",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "dumps-5",
+  "spdx": null,
+  "readme": ""
+ },
+ {
+  "repo": "dumps-4",
+  "spdx": null,
+  "readme": ""
+ },
+ {
+  "repo": "app-voice",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-study",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-repair",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-mind-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-memory-palace",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-memory",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-decay",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-calm-room",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-attention",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "Hellgate",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "Sorta",
+  "spdx": "MIT",
+  "readme": ""
+ },
+ {
+  "repo": "heavenzip",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "widgets-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "CLDR",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "app-lantern",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-f0b429?style=flat-square&labelColor=0b0e12"
+ },
+ {
+  "repo": "homoeopathic-materia-medica-repertory-json",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "neon-engine",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "MyChrome",
+  "spdx": "GPL-3.0",
+  "readme": ""
+ },
+ {
+  "repo": "GAMEASSETS",
+  "spdx": null,
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "abhilekh",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "today-card",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "boericke-repertory",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "savehorse",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20NC%201.0.0-ffb340"
+ },
+ {
+  "repo": "the-symphony-companion",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "smartbill-app",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "eon-commando",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial licensed.**"
+ },
+ {
+  "repo": "app-carrier",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-claim",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-belief",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-babel",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-argue",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "ambient-sound-studio",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "ziptastic",
+  "spdx": "MIT",
+  "readme": ""
+ },
+ {
+  "repo": "whispering-body-first-aid",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "weft8-classroom",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-9fe0a8?style=flat-square&labelColor=1c2b24"
+ },
+ {
+  "repo": "weft8-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-8c3b2e?style=flat-square&labelColor=22261d"
+ },
+ {
+  "repo": "weft8-hardware",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-c98b4b?style=flat-square&labelColor=0b1f14"
+ },
+ {
+  "repo": "weft8-compare",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-8c4a3b?style=flat-square&labelColor=1e1f1c"
+ },
+ {
+  "repo": "volumen",
+  "spdx": "NOASSERTION",
+  "readme": "GPL-2.0"
+ },
+ {
+  "repo": "UniRep",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "ui-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "TOOLWORKS",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "tessera",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0, commercial by agreement &mdash;"
+ },
+ {
+  "repo": "tokens-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "tessera-app",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-8A6416\">"
+ },
+ {
+  "repo": "sorex",
+  "spdx": "GPL-3.0",
+  "readme": ""
+ },
+ {
+  "repo": "sui",
+  "spdx": "MIT",
+  "readme": ""
+ },
+ {
+  "repo": "srs-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "skin-case-tracker",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "search-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "seance",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "repertory-reader",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "Scrap-and-Gun",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial-blueviolet?style=for-the-badge"
+ },
+ {
+  "repo": "saga-vn-engine",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-2e7d32?style=for-the-badge&labelColor=1a1035\" alt=\"License: PolyForm Noncommercial 1.0.0\"></a>"
+ },
+ {
+  "repo": "Repertorium-Publicum",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "remedy-relationship-explorer",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "raylib-starter",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "planner-pro",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-22D3EE\">"
+ },
+ {
+  "repo": "remedy-finder",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-a8701a?style=flat-square"
+ },
+ {
+  "repo": "offline-pdf-toolkit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "open-materia-medica",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "nodus",
+  "spdx": "NOASSERTION",
+  "readme": "MIT"
+ },
+ {
+  "repo": "neonboom",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "neon-velocity",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "neon-runner",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial licensed.**"
+ },
+ {
+  "repo": "neon-games",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "musicgen",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial"
+ },
+ {
+  "repo": "music",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "markdown-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "ml-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "lofi-studio-pro",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-4c6ef5"
+ },
+ {
+  "repo": "lumen",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "lockhtml",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "LARGE_GLOBE",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "kitbox",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0\"></a>"
+ },
+ {
+  "repo": "kinemorph",
+  "spdx": "MIT",
+  "readme": ""
+ },
+ {
+  "repo": "KILN",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-blue"
+ },
+ {
+  "repo": "holistic",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm_Noncommercial_1.0.0-f59e0b?style=flat-square"
+ },
+ {
+  "repo": "GAMEASSETS2",
+  "spdx": null,
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "HCS",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "form-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "frame-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "export-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "DayDoc",
+  "spdx": "MIT",
+  "readme": ""
+ },
+ {
+  "repo": "corpus-extendum-vault-01",
+  "spdx": null,
+  "readme": ""
+ },
+ {
+  "repo": "corefit-md",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "compfactory",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "Cobble",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "code-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "bmi-bmr-tdee-macros-fluid-calculator",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "chalk-lan",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "blinkcode-ai",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial"
+ },
+ {
+  "repo": "backup",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "astro-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-semaphore",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "art-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-stethoscope",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-thermals",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-weft-puzzles",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-5ee0a0?style=flat-square&labelColor=0a2342"
+ },
+ {
+  "repo": "app-sundial",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-rota",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-story-engine",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-informational"
+ },
+ {
+  "repo": "app-symbiote",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-quorum",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-rally",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-poets-studio",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "app-panchang",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-paperwork",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-pantry",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-palimpsest",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-oracle",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-open-when-bad",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-opd-register",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "app-nest",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-minutes",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-monitor",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-nearby",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-ledger",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-mail-merge",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-jacquard",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-3f7a52?style=flat-square&labelColor=1a1610"
+ },
+ {
+  "repo": "app-hearth",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-field-kit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-image-toolkit",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-daily-doodle",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-esoteric",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-endpoints",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-informational"
+ },
+ {
+  "repo": "app-encrypted-case-log",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "app-companion-forge",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm Noncommercial 1.0.0"
+ },
+ {
+  "repo": "app-clip-loom",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm%20Noncommercial%201.0.0-4f7a5c?style=flat-square&labelColor=231d16"
+ },
+ {
+  "repo": "accent-oracle",
+  "spdx": "NOASSERTION",
+  "readme": "PolyForm NC 1.0.0\" src=\"docs/assets/badge-licence.svg\"></a>"
+ },
+ {
+  "repo": "smartnote-scheduler",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "iamsingle-sfwa-directory",
+  "spdx": null,
+  "readme": ""
+ },
+ {
+  "repo": "awesome-singlefile-tools",
+  "spdx": "MIT",
+  "readme": ""
+ },
+ {
+  "repo": "Single-File-Web-Apps",
+  "spdx": null,
+  "readme": ""
+ },
+ {
+  "repo": "local-first-tools",
+  "spdx": "MIT",
+  "readme": "MIT"
+ },
+ {
+  "repo": "dumps-3",
+  "spdx": null,
+  "readme": ""
+ },
+ {
+  "repo": "dumps",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "ntet-homoeopathy-cbt",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "ntet-course-source",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "motion-kit",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "compress-kit",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "optical-kit",
+  "spdx": "NOASSERTION",
+  "readme": ""
+ },
+ {
+  "repo": "dumps-6",
+  "spdx": null,
+  "readme": ""
+ },
+ {
+  "repo": "dumps-2",
+  "spdx": null,
+  "readme": ""
+ }
+]
