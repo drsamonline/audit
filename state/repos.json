@@ -1,5 +1,5 @@
 {
- "count": 203,
+ "count": 205,
  "repos": {
   "APEX": {
    "archived": false,
@@ -62,7 +62,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T10:41:52Z",
+   "pushed_at": "2026-12-12T12:57:04Z",
    "readable": true,
    "releases": [
     {
@@ -493,7 +493,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T10:41:29Z",
+   "pushed_at": "2026-12-12T04:31:50Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -598,24 +598,48 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T12:06:08Z",
+   "pushed_at": "2026-12-12T04:28:44Z",
    "readable": true,
    "releases": [
     {
      "assets": [
-      "HHMSPHARMA-v1.0.0-b3-ad7c828-win64.zip",
+      "HHMSPHARMA-v1.0.0-b9-6157221-win64.zip",
       "hms-pharmacy-client.exe",
       "hms-pharmacy-server.exe"
      ],
-     "tag": "v1.0.0-b3-ad7c828"
+     "tag": "v1.0.0-b9-6157221"
     },
     {
      "assets": [
-      "HHMSPHARMA-v1.0.0-b2-4e108f2-win64.zip",
+      "HHMSPHARMA-v1.0.0-b8-3c4fd4a-win64.zip",
       "hms-pharmacy-client.exe",
       "hms-pharmacy-server.exe"
      ],
-     "tag": "v1.0.0-b2-4e108f2"
+     "tag": "v1.0.0-b8-3c4fd4a"
+    },
+    {
+     "assets": [
+      "HHMSPHARMA-v1.0.0-b7-4fc3844-win64.zip",
+      "hms-pharmacy-client.exe",
+      "hms-pharmacy-server.exe"
+     ],
+     "tag": "v1.0.0-b7-4fc3844"
+    },
+    {
+     "assets": [
+      "HHMSPHARMA-v1.0.0-b6-db609f2-win64.zip",
+      "hms-pharmacy-client.exe",
+      "hms-pharmacy-server.exe"
+     ],
+     "tag": "v1.0.0-b6-db609f2"
+    },
+    {
+     "assets": [
+      "HHMSPHARMA-v1.0.0-b5-127eb31-win64.zip",
+      "hms-pharmacy-client.exe",
+      "hms-pharmacy-server.exe"
+     ],
+     "tag": "v1.0.0-b5-127eb31"
     }
    ],
    "root_files": [
@@ -627,6 +651,7 @@
     "DISCLAIMER.md",
     "LICENSE",
     "LICENSES.md",
+    "LICENSING.md",
     "NOTICE",
     "PRIVACY.md",
     "README.md",
@@ -634,6 +659,7 @@
     "TECH_DOCS.md",
     "TERMS.md",
     "V2_BACKLOG.md",
+    "assets",
     "client",
     "docs",
     "hms-pharmacy-client.spec",
@@ -663,7 +689,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T19:00:15Z",
+   "pushed_at": "2026-12-12T18:55:44Z",
    "readable": true,
    "releases": [
     {
@@ -895,7 +921,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:21:48Z",
+   "pushed_at": "2026-12-12T04:13:32Z",
    "readable": true,
    "releases": [
     {
@@ -2441,7 +2467,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-08T06:45:10Z",
+   "pushed_at": "2026-12-12T07:04:18Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -2500,7 +2526,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T17:21:42Z",
+   "pushed_at": "2026-12-12T08:53:38Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -2544,6 +2570,35 @@
     "build-apps.yml",
     "ci.yml",
     "data.yml"
+   ]
+  },
+  "Print-kit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-12T16:27:19Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "VERSION",
+    "print-kit.js",
+    "test-node.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
    ]
   },
   "Repertorium-Publicum": {
@@ -3009,7 +3064,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-09T00:35:26Z",
+   "pushed_at": "2026-12-12T04:34:08Z",
    "readable": true,
    "releases": [
     {
@@ -3060,6 +3115,7 @@
     "popup.html",
     "screenshots.mjs",
     "sidebar.html",
+    "test-fixtures",
     "test.mjs",
     "tool-audit.json",
     "tools",
@@ -3088,7 +3144,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T07:11:23Z",
+   "pushed_at": "2026-12-12T04:07:15Z",
    "readable": true,
    "releases": [
     {
@@ -3362,7 +3418,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:24:40Z",
+   "pushed_at": "2026-12-12T04:37:47Z",
    "readable": true,
    "releases": [
     {
@@ -3456,7 +3512,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-08T06:45:05Z",
+   "pushed_at": "2026-12-12T12:54:04Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -6788,7 +6844,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T20:10:38Z",
+   "pushed_at": "2026-12-12T04:28:41Z",
    "readable": true,
    "releases": [
     {
@@ -7410,7 +7466,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:20:07Z",
+   "pushed_at": "2026-12-12T18:51:45Z",
    "readable": true,
    "releases": [
     {
@@ -7459,7 +7515,7 @@
    "licence_file": "",
    "licence_spdx": null,
    "pages_status": null,
-   "pushed_at": "2026-12-11T18:09:42Z",
+   "pushed_at": "2026-12-12T17:30:03Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -7470,6 +7526,7 @@
     "PROGRESS.md",
     "REPO-SWEEP.md",
     "RustWTM",
+    "SESSION-STATE.md",
     "VoidTweaker",
     "alacritty",
     "andromeda",
@@ -7923,6 +7980,56 @@
     "test.yml"
    ]
   },
+  "dailyforge": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "DailyForge \u2014 one tiny, science-backed action per day. Offline-first PWA.",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/dailyforge/",
+   "licence_file": "LICENSE.md",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-12T07:17:08Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".eslintrc.cjs",
+    ".github",
+    ".gitignore",
+    "ADR.MD",
+    "AGENTS.md",
+    "ARCHITECTURE.MD",
+    "AUDIT.MD",
+    "CLA.md",
+    "COMMERCIAL.md",
+    "ENHANCEMENTS.md",
+    "FAQ.md",
+    "LICENSE.md",
+    "MASSTER_PROMPT.md",
+    "PLAN.MD",
+    "PLAN_DIAGRAM.HTML",
+    "README.md",
+    "SECURITY.md",
+    "TRADEMARK.md",
+    "apps",
+    "e2e",
+    "package.json",
+    "packages",
+    "playwright.config.ts",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "scripts",
+    "tsconfig.base.json",
+    "vitest.config.ts"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "dance-fight": {
    "archived": false,
    "default_branch": "main",
@@ -7991,7 +8098,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T07:26:48Z",
+   "pushed_at": "2026-12-11T21:20:47Z",
    "readable": true,
    "releases": [
     {
@@ -8062,7 +8169,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T19:47:01Z",
+   "pushed_at": "2026-12-12T18:28:42Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8105,7 +8212,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T15:42:56Z",
+   "pushed_at": "2026-12-12T09:55:08Z",
    "readable": true,
    "releases": [
     {
@@ -9463,7 +9570,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-08T01:13:53Z",
+   "pushed_at": "2026-12-12T05:28:37Z",
    "readable": true,
    "releases": [
     {
@@ -9510,7 +9617,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T12:39:50Z",
+   "pushed_at": "2026-12-12T06:40:12Z",
    "readable": true,
    "releases": [
     {
@@ -9958,7 +10065,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-03T09:22:14Z",
+   "pushed_at": "2026-12-12T17:29:32Z",
    "readable": true,
    "releases": [
     {
@@ -13310,7 +13417,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-11T10:00:24Z",
+   "pushed_at": "2026-12-12T04:06:01Z",
    "readable": true,
    "releases": [
     {
