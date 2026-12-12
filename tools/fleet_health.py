@@ -42,7 +42,7 @@ GENERATED = [
 LAST_ERR = ""
 
 
-def gh(path):
+def gh(path, accept=None):
     """One authenticated GET. Returns parsed JSON, or None, recording WHY it failed.
 
     "unknown" on its own is useless: it cannot tell a missing permission from a
@@ -50,8 +50,11 @@ def gh(path):
     """
     global LAST_ERR
     LAST_ERR = ""
+    cmd = ["gh", "api", path]
+    if accept:
+        cmd += ["-H", "Accept: " + accept]
     try:
-        out = subprocess.run(["gh", "api", path], capture_output=True, text=True, timeout=45)
+        out = subprocess.run(cmd, capture_output=True, text=True, timeout=45)
         if out.returncode != 0:
             err = (out.stderr or "").strip().splitlines()
             LAST_ERR = err[0][:160] if err else "gh exited %d" % out.returncode
@@ -77,14 +80,10 @@ def age_hours(iso):
 
 def scheduled_workflows():
     """Every scheduled workflow, taken from the control panel's own inventory."""
-    inv = gh(f"/repos/{OWNER}/control-panel/contents/docs/inventory.json")
-    if not inv or "content" not in inv:
-        return [], "inventory.json unreadable - cannot enumerate schedules"
-    import base64
-    try:
-        data = json.loads(base64.b64decode(inv["content"]).decode("utf-8", "replace"))
-    except Exception:
-        return [], "inventory.json unparseable"
+    data = contents_json("control-panel", "docs/inventory.json")
+    if data is None:
+        return [], ("inventory.json unreadable - cannot enumerate schedules (%s)"
+                    % (LAST_ERR or "no content and no raw form"))
 
     found = []
     for repo in data.get("repos", []):
@@ -172,15 +171,60 @@ def check_schedules(pairs):
     return rows
 
 
+def contents_text(repo, path):
+    """A file from the contents API, whether or not GitHub inlined it.
+
+    The contents API inlines a file only up to 1 MB. Past that it answers with the
+    envelope and NONE of the file:
+
+        {"size": 1197832, "encoding": "none", "content": ""}
+
+    `control-panel/docs/inventory.json` crossed that line, and decoding "" raised, so
+    the health page said "inventory.json unparseable" and published
+    `"schedules": []` - the nightly gate then had nothing to say about the 66
+    scheduled workflows it exists to watch, and the one job whose whole purpose is to
+    notice a dead schedule was itself blind (2026-12-12: size 1,197,832, encoding
+    "none", content length 0; the same path with `Accept: application/vnd.github.raw`
+    returns the file and 66 schedules).
+
+    Returns the text, or None when it genuinely could not be read.
+    """
+    d = gh(f"/repos/{OWNER}/{repo}/contents/{path}")
+    if not d:
+        return None
+    if (d.get("encoding") or "").lower() != "none" and d.get("content"):
+        import base64
+        try:
+            return base64.b64decode(d["content"]).decode("utf-8", "replace")
+        except Exception:
+            return None
+    raw = gh(f"/repos/{OWNER}/{repo}/contents/{path}",
+             accept="application/vnd.github.raw")
+    if isinstance(raw, str):
+        return raw
+    # gh api parses JSON when it can, so a raw JSON file may arrive already parsed.
+    if raw is not None:
+        return json.dumps(raw)
+    return None
+
+
+def contents_json(repo, path):
+    text = contents_text(repo, path)
+    if text is None:
+        return None
+    try:
+        return json.loads(text)
+    except Exception:
+        return None
+
+
 def check_generated():
     rows = []
     for repo, path, max_age, field in GENERATED:
-        d = gh(f"/repos/{OWNER}/{repo}/contents/{path}")
-        if not d or "content" not in d:
+        text = contents_text(repo, path)
+        if text is None:
             rows.append({"repo": repo, "path": path, "state": "missing", "age_hours": None})
             continue
-        import base64
-        text = base64.b64decode(d["content"]).decode("utf-8", "replace")
         age = None
         if field:
             try:
@@ -221,7 +265,11 @@ def render(schedules, generated, notes):
         dot = {"ok": "#16a34a", "failing": "#dc2626", "stale": "#d97706",
                "running": "#2563eb"}.get(state, "#64748b")
         age = ("%.1f h ago" % r["age_hours"]) if r.get("age_hours") is not None else "-"
-        link = ('<a href="%s">%s</a>' % (r["run_url"], r["workflow"])) if r.get("run_url") else r["workflow"]
+        # Every row on this page must render, whatever kind it is: a row type that
+        # cannot be drawn takes the whole health page down, and this page is the only
+        # thing that notices a dead schedule.
+        label = r.get("workflow") or r.get("path") or "unknown"
+        link = ('<a href="%s">%s</a>' % (r["run_url"], label)) if r.get("run_url") else label
         detail = (" <span style='color:#9aa3b2;font-size:11.5px'>%s</span>"
                   % r["detail"][:70]) if r.get("detail") else ""
         return ("<tr><td><span style='color:%s'>●</span> %s</td><td>%s</td><td>%s%s</td><td>%s</td></tr>"
@@ -293,13 +341,8 @@ def check_release_assets():
     would have caught it.
     """
     out = []
-    inv = gh(f"/repos/{OWNER}/control-panel/contents/docs/inventory.json")
-    if not inv or "content" not in inv:
-        return []
-    import base64
-    try:
-        data = json.loads(base64.b64decode(inv["content"]).decode("utf-8", "replace"))
-    except Exception:
+    data = contents_json("control-panel", "docs/inventory.json")
+    if data is None:
         return []
     for r in data.get("repos", []):
         n = r.get("repo") if isinstance(r, dict) else r
@@ -311,8 +354,16 @@ def check_release_assets():
             continue
         donor = next((x for x in rel if x.get("assets")), None)
         if donor:
-            out.append({"repo": n, "latest": latest["tag_name"],
+            # `workflow` is what the page renders as the link text, and these rows never
+            # had one: they were appended to the same list as the scheduled-workflow rows,
+            # so the first release finding crashed the renderer with KeyError 'workflow'.
+            # That could not happen while the inventory read was broken and the list was
+            # always empty (found 2026-12-12, immediately after the 1 MB fix).
+            out.append({"repo": n, "workflow": "releases/latest/download",
+                        "latest": latest["tag_name"],
                         "assets_live_on": donor["tag_name"],
+                        "detail": "the latest release carries no files; the binaries are on "
+                                  "%s, so every /releases/latest/download link 404s" % donor["tag_name"],
                         "conclusion": "the latest release carries no files; the binaries are on "
                                       "%s, so every /releases/latest/download link 404s" % donor["tag_name"],
                         "state": "failing"})
