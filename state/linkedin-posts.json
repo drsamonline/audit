@@ -31,7 +31,8 @@
   "hpathy-cml-case",
   "app-voice",
   "app-mind-kit",
-  "app-encrypted-case-log"
+  "app-encrypted-case-log",
+  "HHMSPHARMA"
  ],
  "_published_records": {
   "hpathy-cml-case": {
@@ -69,6 +70,15 @@
    "published_at": "2026-12-11T10:15:00+05:30",
    "published_with_image": true,
    "link": "https://drsamonline.github.io/app-encrypted-case-log/"
+  },
+  "HHMSPHARMA": {
+   "repo": "HHMSPHARMA",
+   "kind": "update",
+   "date": "2026-12-12",
+   "published_urn": "urn:li:share:7537365547760500736",
+   "published_at": "2026-12-12T09:29:48+05:30",
+   "published_with_image": true,
+   "link": "https://drsamonline.github.io/HHMSPHARMA/"
   }
  }
 }
