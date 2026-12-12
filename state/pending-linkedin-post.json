@@ -3,7 +3,7 @@
  "category": "medical-health",
  "kind": "update",
  "date": "2026-12-12",
- "commentary": "HHMSPHARMA was updated overnight, and most of it is paperwork: a README with screenshots, an admin manual, a technical doc, privacy and security notes, a landing page, and a pipeline that runs the 43 tests and builds both Windows executables on every commit.\n\nThe decision I keep coming back to is in the audit trail: the audit database has triggers that refuse UPDATE and DELETE. Not a permission you grant yourself later. Whoever installed it cannot quietly edit yesterday's entry either.\n\nThat matters this month. Uttar Pradesh now asks hospital pharmacies to publish what they paid and what they charge, and the Maharashtra FDA survey found a paracetamol infusion procured at Rs 24.19 with an MRP of Rs 810.79. One ledger holding the purchase cost and the patient invoice shows that gap without anyone having to volunteer it.\n\nStock moves on FIFO batches, GST worked out at goods receipt. A workstation keeps no database of its own; up to 25 share one LAN server, no cloud calls. The licence is a proprietary EULA, not open source, and I would rather write that than let a badge imply otherwise. It records and bills. It does not diagnose or prescribe.\n\nhttps://drsamonline.github.io/HHMSPHARMA/\n\n#Healthcare #DigitalHealth #HospitalManagement #PharmacyBilling #OfflineFirst #ClinicalPractice #DrSohilMomin",
+ "commentary": "HHMSPHARMA got its paperwork last night. Until yesterday it was code and little else. Now there is a README with screenshots, an admin manual, a technical doc, privacy notes, a landing page, and a pipeline that runs the 43 tests and builds both Windows executables on every commit.\n\nThe part I like best is dull. The audit database refuses to be edited: SQLite triggers reject UPDATE and DELETE, so whoever installed it cannot quietly change yesterday's entry either.\n\nThe timing is luck, not foresight. Uttar Pradesh has just told hospital pharmacies to publish what they pay and what they charge, and the Maharashtra FDA survey found a paracetamol infusion bought at Rs 24.19 and sold at an MRP of Rs 810.79. When the purchase cost and the patient's invoice sit in one ledger, that gap shows itself.\n\nStock moves on FIFO batches and GST is worked out at goods receipt. A workstation keeps no database of its own; 25 can share one server on the LAN, and nothing leaves the building. The licence is a proprietary EULA, not open source, and I would rather say so than let a badge imply otherwise. It records and bills. It does not diagnose or prescribe.\n\nhttps://drsamonline.github.io/HHMSPHARMA/\n\n#Healthcare #DigitalHealth #HospitalManagement #PharmacyBilling #OfflineFirst #ClinicalPractice #DrSohilMomin",
  "link": "https://drsamonline.github.io/HHMSPHARMA/",
  "screenshot": null,
  "keywords_used": [
@@ -25,6 +25,6 @@
   "#ClinicalPractice",
   "#DrSohilMomin"
  ],
- "opening_device": "update notice - 'most of it is paperwork', then a single design decision from the audit trail",
+ "opening_device": "update notice in plain speech - 'got its paperwork last night'",
  "status": "pending"
 }
