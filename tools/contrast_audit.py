@@ -1,5 +1,11 @@
 """Render each app page in light and dark and report text that cannot be read."""
-import json, os, subprocess, sys, socket, time, glob, re
+import json
+import os
+import re
+import socket
+import subprocess
+import sys
+import time
 
 MEASURE = r"""
 <script>

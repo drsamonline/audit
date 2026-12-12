@@ -7,7 +7,14 @@ the MEDIAN colour of that crop as the background (glyph pixels are a minority in
 box, so the median is the paper, not the ink) and compares it with the element's own
 colour.
 """
-import json, os, re, socket, subprocess, sys, tempfile, time
+import json
+import os
+import re
+import socket
+import subprocess
+import sys
+import tempfile
+import time
 
 COLLECT = r"""
 <script>

@@ -9,7 +9,6 @@ rather than framed, because keys go to whichever document has focus.
 """
 import os
 import re
-import shutil
 import subprocess
 import sys
 

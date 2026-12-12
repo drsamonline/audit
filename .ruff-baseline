@@ -1,3 +1,5 @@
 # Findings at the introduction of this gate. Lower it when you fix something;
 # never raise it to get a green run.
-248
+# 248 -> 236 on 2026-12-12: 22 auto-fixable findings cleared (unused imports,
+# unsorted imports, a datetime.timezone.utc), so the gate is green again.
+236

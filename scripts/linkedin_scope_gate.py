@@ -8,7 +8,10 @@ repo's own README. Fails closed: anything it cannot place confidently is DENIED.
 
 Exit 0 = ALLOW (category on stdout), 1 = DENY, 2 = scope file unreadable/invalid.
 """
-import json, os, re, sys, urllib.request
+import json
+import re
+import sys
+import urllib.request
 
 SCOPE_URL = "https://raw.githubusercontent.com/drsamonline/audit/main/state/linkedin-scope.json"
 

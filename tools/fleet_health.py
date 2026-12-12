@@ -18,13 +18,12 @@ Writes docs/health.json and docs/index.html so the answer is a URL, not a log.
 """
 import json
 import os
-import re
 import subprocess
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime
 
 OWNER = "drsamonline"
-NOW = datetime.now(timezone.utc)
+NOW = datetime.now(UTC)
 
 # generated file -> (repo, path, max age in hours, where the timestamp lives)
 # max age is the job's own cadence plus a day of grace. The fleet moved from
@@ -82,8 +81,8 @@ def scheduled_workflows():
     """Every scheduled workflow, taken from the control panel's own inventory."""
     data = contents_json("control-panel", "docs/inventory.json")
     if data is None:
-        return [], ("inventory.json unreadable - cannot enumerate schedules (%s)"
-                    % (LAST_ERR or "no content and no raw form"))
+        return [], (f"inventory.json unreadable - cannot enumerate schedules "
+                    f"({LAST_ERR or 'no content and no raw form'})")
 
     found = []
     for repo in data.get("repos", []):

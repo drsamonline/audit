@@ -28,8 +28,5 @@ each one, page by page, with a render check each. Do not run this tool on them a
 call it done; it will produce a page that looks broken, which is what happened the
 first two times.
 """
-import os
-import re
-import sys
 
 PAPER, CARD, INK, MUTED, LINE = "#f7f6f2", "#ffffff", "#14161a", "#5c6470", "#e2ddd2"

@@ -11,8 +11,7 @@ import html
 import json
 import os
 import re
-import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 
 STATE = os.environ.get("STATE_DIR", "state")
 OUT = os.environ.get("REPORT_OUT", "docs/report.html")
@@ -142,7 +141,7 @@ def main():
         rows.append((name, rec, g))
     total = len(repos)
     clean = sum(1 for _, _, g in rows if not g)
-    now = datetime.now(timezone.utc).strftime("%d %B %Y")
+    now = datetime.now(UTC).strftime("%d %B %Y")
 
     body = []
     for name, rec, g in sorted(rows, key=lambda x: (-len(x[2]), x[0])):
