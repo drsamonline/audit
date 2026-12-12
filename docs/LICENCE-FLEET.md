@@ -45,3 +45,27 @@ python3 tools/licence-scan.py > /tmp/lic_rows.json
 ```
 
 The script needs `gh` authenticated and a local copy of each README (`repodocs/<repo>.md`) for the claim column; without the READMEs it still reports the GitHub half.
+
+## Measurement stability — the endpoint is not deterministic
+
+The same scan run twice on 2026-12-11 disagreed on **8 of 214** repositories:
+
+| repo | run 1 | run 2 |
+|---|---|---|
+| dashboard | MIT | undetected |
+| faztest-fast-file-forge | MIT | undetected |
+| registry | undetected | MIT |
+| HHMSPHARMA | undetected | no file |
+| collection1 | no file | undetected |
+| + 3 more | | |
+
+So GitHub's licence detection caches and expires: a repo can report MIT on one call and
+nothing on the next. Two consequences for this report:
+
+1. **A single row is not evidence.** The 146 "PolyForm, undetected" figure is stable because
+   that is structural (licensee has no PolyForm matcher); the individual MIT rows are not.
+2. **A verdict on any single repo needs a second reading.** `tools/licence-scan.py` run twice
+   and diffed is the honest way to call one repo unlicensed — not one call.
+
+The defects named above were each confirmed against a second source (the repository's own
+file list), not taken from a single endpoint response.
