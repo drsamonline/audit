@@ -1,32 +1,30 @@
 {
- "repo": "app-encrypted-case-log",
+ "repo": "HHMSPHARMA",
  "category": "medical-health",
- "kind": "rotation",
- "date": "2026-12-11",
- "commentary": "Patient data is no longer only a clinical question. Under the DPDP Act it is also a compliance one, and a small clinic cannot hand that duty to its software vendor.\n\nEncrypted Case Log starts from an awkward fact. You cannot search ciphertext.\n\nNothing is indexed on disk. When you unlock, every record is decrypted into memory, an index is built for that session and thrown away when the vault locks. A plaintext index would leak exactly what the encryption is protecting. The ceiling is around 50,000 records, because decrypting on unlock is linear. Past that a phone gets slow. I would rather print the number than pretend there isn't one.\n\nA patient carries initials or a code, never a full name. Phones get passed around, and the label is the field most likely to be seen.\n\nEach note is sealed with a fresh 96-bit IV and the record id as additional authenticated data, so a record cannot be swapped or replayed. Twenty-one self-tests check that a swapped record refuses to decrypt.\n\nA 24-word recovery code wraps the same key and is shown once. Lose the passphrase and the code, and the data is gone. No server can reset it.\n\nhttps://drsamonline.github.io/app-encrypted-case-log/\n\n#Healthcare #DigitalHealth #PatientPrivacy #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
- "link": "https://drsamonline.github.io/app-encrypted-case-log/",
- "screenshot": "state/pending/app-encrypted-case-log-shot.png",
+ "kind": "update",
+ "date": "2026-12-12",
+ "commentary": "HHMSPHARMA was updated overnight, and most of it is paperwork: a README with screenshots, an admin manual, a technical doc, privacy and security notes, a landing page, and a pipeline that runs the 43 tests and builds both Windows executables on every commit.\n\nThe decision I keep coming back to is in the audit trail: the audit database has triggers that refuse UPDATE and DELETE. Not a permission you grant yourself later. Whoever installed it cannot quietly edit yesterday's entry either.\n\nThat matters this month. Uttar Pradesh now asks hospital pharmacies to publish what they paid and what they charge, and the Maharashtra FDA survey found a paracetamol infusion procured at Rs 24.19 with an MRP of Rs 810.79. One ledger holding the purchase cost and the patient invoice shows that gap without anyone having to volunteer it.\n\nStock moves on FIFO batches, GST worked out at goods receipt. A workstation keeps no database of its own; up to 25 share one LAN server, no cloud calls. The licence is a proprietary EULA, not open source, and I would rather write that than let a badge imply otherwise. It records and bills. It does not diagnose or prescribe.\n\nhttps://drsamonline.github.io/HHMSPHARMA/\n\n#Healthcare #DigitalHealth #HospitalManagement #PharmacyBilling #OfflineFirst #ClinicalPractice #DrSohilMomin",
+ "link": "https://drsamonline.github.io/HHMSPHARMA/",
+ "screenshot": null,
  "keywords_used": [
-  "patient data privacy / DPDP Act for small clinics"
+  "medicine price transparency for hospital pharmacies (UP disclosure order, Maharashtra FDA survey)"
  ],
  "trend_shortlist": [
-  "Nipah virus outbreak in Telangana and surveillance across states",
-  "patient data privacy and the DPDP Act for small clinics",
-  "dengue and malaria resurgence in Madhya Pradesh in winter",
-  "ABHA-linked electronic health records roll-out (Sanjeevani, Andhra Pradesh)"
+  "Nipah virus outbreak in Telangana: 6 confirmed, 699 contacts under surveillance, possible hospital-linked transmission",
+  "Haryana and Karnataka issue Nipah advisories and set up isolation wards",
+  "Uttar Pradesh asks hospital pharmacies to publish purchase and selling prices (149 hospitals compliant)",
+  "Maharashtra FDA survey flags medicine trade margins, paracetamol infusion procured at Rs 24.19 sold at MRP Rs 810.79",
+  "30% trade-margin cap on 137 non-scheduled anti-cancer drugs; hospital chains seek more time"
  ],
  "hashtags": [
   "#Healthcare",
   "#DigitalHealth",
-  "#PatientPrivacy",
-  "#ClinicalPractice",
+  "#HospitalManagement",
+  "#PharmacyBilling",
   "#OfflineFirst",
-  "#MedicalApps",
+  "#ClinicalPractice",
   "#DrSohilMomin"
  ],
- "opening_device": "hard constraint stated flatly - 'you cannot search ciphertext'",
- "status": "published",
- "published_urn": "urn:li:share:7537096661521563649",
- "published_at": "2026-12-11T10:15:00+05:30",
- "published_with_image": true
+ "opening_device": "update notice - 'most of it is paperwork', then a single design decision from the audit trail",
+ "status": "pending"
 }
