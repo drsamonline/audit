@@ -5,7 +5,7 @@
  "date": "2026-12-13",
  "commentary": "I keep one rule when I build a tool for a physician — mine is homoeopathic practice, but the rule travels: show the working.\n\nEvery result the calculator gives prints its formula with the reader's own numbers substituted in. BMI 23.3, weight ÷ height², 69 ÷ 1.72². Not because a doctor cannot divide. Because a number you can check is a number you can disagree with, and disagreement is how a clinical judgement gets better.\n\nThree things I refuse to leave out, all of them dull:\n\nThe record, not the form. Printing produces a clinical note — patient, age, measurements, the working in small type, a signature line. A dashboard is not a medical record.\n\nTwo cut-offs, not one. Indian and Asia-Pacific BMI limits sit beside the WHO ones, because one line drawn for one population is a quiet error for another.\n\nThe limit, named. The tamper check reports the first entry that no longer matches, and says in the same breath that it catches an edit, not someone who rewrites the whole file.\n\nRoutine care here is largely paid out of pocket, so the bill decides whether a consultation happens at all. That is why none of this asks for a subscription, a login or a signal.\n\nhttps://drsohil.freebuff.site\n\n#Healthcare #DigitalHealth #ClinicalPractice #Homeopathy #MedicalApps #OfflineFirst #HealthTech",
  "link": "https://drsohil.freebuff.site",
- "screenshot": null,
+ "screenshot": "state/pending/general-2026-12-13-shot.png",
  "keywords_used": [
   "out of pocket",
   "medical record"
@@ -26,6 +26,10 @@
   "#HealthTech"
  ],
  "opening_device": "stated rule carried from clinic to software - 'show the working'",
- "status": "pending",
- "note": "Sunday general post; app scope gate not applied because no app is posted. STEP 6.5."
+ "status": "published",
+ "note": "Sunday general post; app scope gate not applied because no app is posted. STEP 6.5.",
+ "published_urn": "urn:li:share:7537732100754411520",
+ "published_at": "2026-12-13T09:46:22+05:30",
+ "published_with_image": true,
+ "approved_in_live_turn": "2026-12-13, Dr Momin: \"post with a abstract image\""
 }
