@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="audit — The change log for the drsamonline fleet: what was measured, what was fixed, and the evidence." width="100%">
+  <img src="assets/readme/card.svg" alt="audit: The change log for the drsamonline fleet: what was measured, what was fixed, and the evidence." width="100%">
 </p>
 <!-- visual:end -->
 
