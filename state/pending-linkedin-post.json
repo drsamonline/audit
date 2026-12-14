@@ -26,5 +26,9 @@
   "#OfflineFirst"
  ],
  "opening_device": "admission - the README promised offline before the code delivered it",
- "status": "pending"
+ "status": "published",
+ "published_urn": "urn:li:share:7538257142957367297",
+ "published_at": "2026-12-14T20:32:39+05:30",
+ "published_with_image": true,
+ "approved_in_live_turn": "2026-12-14, Dr Momin: \"post with ss\""
 }
