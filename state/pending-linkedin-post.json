@@ -1,35 +1,30 @@
 {
- "repo": null,
- "category": "general",
- "kind": "general",
- "date": "2026-12-13",
- "commentary": "I keep one rule when I build a tool for a physician — mine is homoeopathic practice, but the rule travels: show the working.\n\nEvery result the calculator gives prints its formula with the reader's own numbers substituted in. BMI 23.3, weight ÷ height², 69 ÷ 1.72². Not because a doctor cannot divide. Because a number you can check is a number you can disagree with, and disagreement is how a clinical judgement gets better.\n\nThree things I refuse to leave out, all of them dull:\n\nThe record, not the form. Printing produces a clinical note — patient, age, measurements, the working in small type, a signature line. A dashboard is not a medical record.\n\nTwo cut-offs, not one. Indian and Asia-Pacific BMI limits sit beside the WHO ones, because one line drawn for one population is a quiet error for another.\n\nThe limit, named. The tamper check reports the first entry that no longer matches, and says in the same breath that it catches an edit, not someone who rewrites the whole file.\n\nRoutine care here is largely paid out of pocket, so the bill decides whether a consultation happens at all. That is why none of this asks for a subscription, a login or a signal.\n\nhttps://drsohil.freebuff.site\n\n#Healthcare #DigitalHealth #ClinicalPractice #Homeopathy #MedicalApps #OfflineFirst #HealthTech",
- "link": "https://drsohil.freebuff.site",
- "screenshot": "state/pending/general-2026-12-13-shot.png",
+ "repo": "mnemosyne-companion",
+ "category": "medical-health",
+ "kind": "update",
+ "date": "2026-12-14",
+ "commentary": "This one needed a correction before it needed a feature.\n\nMnemosyne Companion's README has said from the first release that it works offline. It did not. Nothing registered a service worker, so a browser with no network got a blank page, which is exactly the clinic with no signal I built it for. Fixed now: it caches itself on first visit and opens offline after that.\n\nWhat it is, plainly: a practice bench for 100 polycrest remedies. Eight keynotes each, one four-line pearl apiece, drilled three ways.\n\nTwo things I kept dull on purpose:\n\nReviews land at 1, 3, 7, 21 and 45 days. Five touches per card, whether or not I feel like it.\n\nMiasm tags appear only for the 51 remedies the book's Appendix B actually classifies. The other 49 show nothing rather than a guess.\n\nOne HTML file, no account, no telemetry, no server call.\n\nA trial I read this week: repeated dietary advice from nurses moved HbA1c in type 2 diabetes, but only between months nine and twelve. Reinforcement, not information. That is the argument for spacing a drill out.\n\nhttps://drsamonline.github.io/mnemosyne-companion/\n\n#Healthcare #DigitalHealth #MedicalApps #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst",
+ "link": "https://drsamonline.github.io/mnemosyne-companion/",
+ "screenshot": "state/pending/mnemosyne-companion-shot.png",
  "keywords_used": [
-  "out of pocket",
-  "medical record"
+  "reinforcement over months"
  ],
  "trend_shortlist": [
-  "Routine healthcare stays unaffordable: consultation, investigation and medicine costs push households into under-diagnosis and treatment without records (The Hindu, 13 Dec 2026)",
-  "Diabetic retinopathy screening gap: 45% of diabetic patients already had vision loss at first eye visit, 11-city India study (India Today, 13 Dec 2026)",
-  "Nipah outbreak in Telangana: seventh case confirmed, 579 under quarantine, surveillance widened to Karimnagar (ET/TOI, 13 Dec 2026)",
-  "FSSAI notices to Nestle India and Hindustan Unilever over misleading nutrition-supplement claims (13 Dec 2026)"
+  "ICMR SAMPADA anaemia survey: 46.3% of adolescent girls, 55.9% of non-pregnant women 15-49 anaemic; B12 deficiency in 65.4% of adolescent girls (Indian Express, 14 Dec 2026)",
+  "Nurse-led dietary counselling trial (ICMR-NIE, Chennai): HbA1c 9.1% vs 8.5% at 12 months, benefit emerging between months 9 and 12 (The Hindu, 13 Dec 2026)",
+  "Nipah in Telangana: seventh case confirmed, 579 under quarantine, isolation wards in Gurugram and Faridabad (TOI/HT, 14 Dec 2026)",
+  "Government tells Supreme Court stem cell therapy for autism is not an approved treatment, allowed only in trials (TOI, 14 Dec 2026)",
+  "Pune reports near four-fold rise in respiratory complaints as winter, viral infections and PM2.5 combine (TOI, 14 Dec 2026)"
  ],
  "hashtags": [
   "#Healthcare",
   "#DigitalHealth",
-  "#ClinicalPractice",
-  "#Homeopathy",
   "#MedicalApps",
-  "#OfflineFirst",
-  "#HealthTech"
+  "#Homeopathy",
+  "#MateriaMedica",
+  "#ClinicalPractice",
+  "#OfflineFirst"
  ],
- "opening_device": "stated rule carried from clinic to software - 'show the working'",
- "status": "published",
- "note": "Sunday general post; app scope gate not applied because no app is posted. STEP 6.5.",
- "published_urn": "urn:li:share:7537732100754411520",
- "published_at": "2026-12-13T09:46:22+05:30",
- "published_with_image": true,
- "approved_in_live_turn": "2026-12-13, Dr Momin: \"post with a abstract image\""
+ "opening_device": "admission - the README promised offline before the code delivered it",
+ "status": "pending"
 }
