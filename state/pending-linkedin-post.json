@@ -2,8 +2,8 @@
  "repo": "MATERIA-MEDICA-BUILDER",
  "category": "medical-health",
  "kind": "update",
- "date": "2026-12-15",
- "commentary": "A repertory is an index of symptoms. Mine could not search a symptom.\n\nThe Materia Medica tab filtered remedy names and stopped there; nothing searched a rubric. Updated yesterday: one ranked index over remedies, symptoms and rubrics.\n\nEvery word you type must now be present. An older repertory I looked at required the words to sit adjacent, so burning pain returned nothing at all. Requiring each word separately is duller and finds more.\n\nA dropped word is reported. Type \"fear of death\" and \"of\" is ignored - and the app says so, because a rubric filed as \"Fear, death\" should not quietly defeat your search. A short list you can check beats one you have to trust. Maharashtra will soon require QR codes outside clinics, for the same reason.\n\nA one-character query is refused with a reason; \"no matches\" would be a false statement about the content.\n\n27 assertions guard it in CI; I broke it three ways to be sure they fail.\n\nOne HTML file, no account, no telemetry, no signal needed. Exports to PDF, XLSX, CSV, JSON, HTML, SQL and SQLite.\n\nhttps://drsamonline.github.io/MATERIA-MEDICA-BUILDER/\n\n#Healthcare #DigitalHealth #ClinicalPractice #Homeopathy #MateriaMedica #OfflineFirst #MedicalApps",
+ "date": "2026-12-16",
+ "commentary": "A repertory is an index of symptoms. Mine could not search a symptom.\n\nThe Materia Medica tab filtered remedy names and stopped there; nothing searched a rubric. Updated two days ago: one ranked index over remedies, symptoms and rubrics.\n\nEvery word you type must now be present. An older repertory I looked at required the words to sit adjacent, so burning pain returned nothing at all. Requiring each word separately is duller and finds more.\n\nA dropped word is reported. Type \"fear of death\" and \"of\" is ignored - and the app says so, because a rubric filed as \"Fear, death\" should not quietly defeat your search. A short list you can check beats one you have to trust. Maharashtra will soon require QR codes outside clinics, for the same reason.\n\nA one-character query is refused with a reason; \"no matches\" would be a false statement about the content.\n\n27 assertions guard it in CI; I broke it three ways to be sure they fail.\n\nOne HTML file, no account, no telemetry, no signal needed. Exports to PDF, XLSX, CSV, JSON, HTML, SQL and SQLite.\n\nhttps://drsamonline.github.io/MATERIA-MEDICA-BUILDER/\n\n#Healthcare #DigitalHealth #ClinicalPractice #Homeopathy #MateriaMedica #OfflineFirst #MedicalApps",
  "link": "https://drsamonline.github.io/MATERIA-MEDICA-BUILDER/",
  "screenshot": "state/pending/MATERIA-MEDICA-BUILDER-shot.png",
  "keywords_used": [
@@ -28,5 +28,9 @@
   "#MedicalApps"
  ],
  "opening_device": "flat admission of a gap - a repertory that could not search a symptom",
- "status": "pending"
+ "status": "published",
+ "published_urn": "urn:li:share:7538675452345946112",
+ "published_at": "2026-12-16T00:14:30+05:30",
+ "published_with_image": true,
+ "approved_in_live_turn": "2026-12-16, Dr Momin: \"post\""
 }
