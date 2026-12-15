@@ -33,7 +33,8 @@
   "app-mind-kit",
   "app-encrypted-case-log",
   "HHMSPHARMA",
-  "mnemosyne-companion"
+  "mnemosyne-companion",
+  "MATERIA-MEDICA-BUILDER"
  ],
  "_published_records": {
   "hpathy-cml-case": {
@@ -124,6 +125,15 @@
    "published_at": "2026-12-14T20:32:39+05:30",
    "published_with_image": true,
    "link": "https://drsamonline.github.io/mnemosyne-companion/"
+  },
+  "MATERIA-MEDICA-BUILDER": {
+   "repo": "MATERIA-MEDICA-BUILDER",
+   "kind": "update",
+   "date": "2026-12-16",
+   "published_urn": "urn:li:share:7538675452345946112",
+   "published_at": "2026-12-16T00:14:30+05:30",
+   "published_with_image": true,
+   "link": "https://drsamonline.github.io/MATERIA-MEDICA-BUILDER/"
   }
  }
 }
