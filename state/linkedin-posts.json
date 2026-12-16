@@ -34,7 +34,8 @@
   "app-encrypted-case-log",
   "HHMSPHARMA",
   "mnemosyne-companion",
-  "MATERIA-MEDICA-BUILDER"
+  "MATERIA-MEDICA-BUILDER",
+  "repertory-reader"
  ],
  "_published_records": {
   "hpathy-cml-case": {
