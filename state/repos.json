@@ -1,5 +1,5 @@
 {
- "count": 205,
+ "count": 212,
  "repos": {
   "APEX": {
    "archived": false,
@@ -62,7 +62,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-15T00:40:33Z",
+   "pushed_at": "2026-12-16T05:16:13Z",
    "readable": true,
    "releases": [
     {
@@ -206,7 +206,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:10Z",
+   "pushed_at": "2026-12-16T05:26:38Z",
    "readable": true,
    "releases": [
     {
@@ -691,7 +691,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-15T10:05:56Z",
+   "pushed_at": "2026-12-16T12:47:29Z",
    "readable": true,
    "releases": [
     {
@@ -923,7 +923,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-14T21:06:52Z",
+   "pushed_at": "2026-12-16T00:30:56Z",
    "readable": true,
    "releases": [
     {
@@ -2161,7 +2161,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:47Z",
+   "pushed_at": "2026-12-16T13:54:11Z",
    "readable": true,
    "releases": [
     {
@@ -2528,7 +2528,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-15T15:52:15Z",
+   "pushed_at": "2026-12-16T07:34:21Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -3237,7 +3237,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:24Z",
+   "pushed_at": "2026-12-16T05:17:03Z",
    "readable": true,
    "releases": [
     {
@@ -6850,7 +6850,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-15T18:44:58Z",
+   "pushed_at": "2026-12-16T04:21:07Z",
    "readable": true,
    "releases": [
     {
@@ -6961,6 +6961,40 @@
    "upstream": null,
    "workflow_files": [
     "backup.yml"
+   ]
+  },
+  "badge-kit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-16T04:37:55Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "VERSION",
+    "badge-kit.js",
+    "docs",
+    "test-kit.js",
+    "test-node.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
    ]
   },
   "base-bench": {
@@ -7522,7 +7556,7 @@
    "licence_file": "",
    "licence_spdx": null,
    "pages_status": null,
-   "pushed_at": "2026-12-14T15:17:52Z",
+   "pushed_at": "2026-12-16T05:27:37Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -7579,6 +7613,7 @@
     "tasklet",
     "tokei",
     "tools-forge",
+    "tools",
     "topgrade",
     "typst",
     "webclaw",
@@ -7779,7 +7814,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:13Z",
+   "pushed_at": "2026-12-16T03:57:48Z",
    "readable": true,
    "releases": [
     {
@@ -8166,6 +8201,40 @@
     "test.yml"
    ]
   },
+  "diagram-kit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-16T04:48:31Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "assets",
+    "cli.js",
+    "diagram-kit.js",
+    "examples",
+    "test-cli.js",
+    "test-node.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
+   ]
+  },
   "drsamonline": {
    "archived": false,
    "default_branch": "main",
@@ -8177,7 +8246,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-15T23:22:37Z",
+   "pushed_at": "2026-12-16T14:33:12Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8220,7 +8289,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-15T14:23:19Z",
+   "pushed_at": "2026-12-16T08:54:47Z",
    "readable": true,
    "releases": [
     {
@@ -8751,6 +8820,40 @@
     "test.yml"
    ]
   },
+  "gate-kit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-16T04:37:54Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "VERSION",
+    "docs",
+    "gate-kit.js",
+    "test-kit.js",
+    "test-node.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
+   ]
+  },
   "gentle-pediatrics-companion": {
    "archived": false,
    "default_branch": "main",
@@ -9065,7 +9168,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:33Z",
+   "pushed_at": "2026-12-16T00:41:56Z",
    "readable": true,
    "releases": [
     {
@@ -9107,6 +9210,40 @@
    ],
    "upstream": null,
    "workflow_files": []
+  },
+  "i18n-kit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-16T04:46:26Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "VERSION",
+    "assets",
+    "cli.js",
+    "i18n-kit.js",
+    "test-cli.js",
+    "test-node.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
+   ]
   },
   "iamsingle-sfwa-directory": {
    "archived": false,
@@ -10486,7 +10623,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:53Z",
+   "pushed_at": "2026-12-16T06:47:17Z",
    "readable": true,
    "releases": [
     {
@@ -10938,7 +11075,7 @@
    "licence_file": "COPYING",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:58Z",
+   "pushed_at": "2026-12-16T05:27:19Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -11196,7 +11333,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:00Z",
+   "pushed_at": "2026-12-16T12:50:00Z",
    "readable": true,
    "releases": [
     {
@@ -11814,7 +11951,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:09Z",
+   "pushed_at": "2026-12-16T00:42:08Z",
    "readable": true,
    "releases": [
     {
@@ -11975,6 +12112,40 @@
    "workflow_files": [
     "links.yml",
     "meta.yml"
+   ]
+  },
+  "sandbox-kit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-16T04:51:13Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "VERSION",
+    "assets",
+    "cli.js",
+    "sandbox-kit.js",
+    "test-cli.js",
+    "test-node.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
    ]
   },
   "savehorse": {
@@ -12533,7 +12704,7 @@
    "licence_file": "COPYING",
    "licence_spdx": "GPL-3.0",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:18Z",
+   "pushed_at": "2026-12-16T05:27:20Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -12718,6 +12889,40 @@
     "publish.yml"
    ]
   },
+  "sw-kit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-16T04:37:55Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "VERSION",
+    "docs",
+    "sw-kit.js",
+    "test-kit.js",
+    "test-node.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
+   ]
+  },
   "tessera": {
    "archived": false,
    "default_branch": "main",
@@ -12879,6 +13084,41 @@
    "upstream": null,
    "workflow_files": [
     "ci.yml"
+   ]
+  },
+  "test-kit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-16T04:37:52Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "VERSION",
+    "docs",
+    "test-kit.js",
+    "test-node.js",
+    "tests"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
    ]
   },
   "the-symphony-companion": {
@@ -13332,7 +13572,7 @@
    "licence_file": "COPYING",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:32Z",
+   "pushed_at": "2026-12-16T05:26:23Z",
    "readable": true,
    "releases": [],
    "root_files": [
