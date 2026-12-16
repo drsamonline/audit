@@ -28,5 +28,9 @@
   "#MedicalApps"
  ],
  "opening_device": "flat note that only the front card changed, because the app refuses a build step",
- "status": "pending"
+ "status": "published",
+ "published_urn": "urn:li:share:7538820447950413824",
+ "published_at": "2026-12-16T09:51:04+05:30",
+ "published_with_image": false,
+ "approved_in_live_turn": "2026-12-16, Dr Momin: \"post\""
 }
