@@ -135,5 +135,16 @@
    "published_with_image": true,
    "link": "https://drsamonline.github.io/MATERIA-MEDICA-BUILDER/"
   }
+ },
+ "_published_detail": {
+  "MATERIA-MEDICA-BUILDER": {
+   "date": "2026-12-16",
+   "kind": "update",
+   "category": "medical-health",
+   "published_urn": "urn:li:share:7538675452345946112",
+   "published_at": "2026-12-16T00:14:30+05:30",
+   "published_with_image": true,
+   "approved_in_live_turn": "2026-12-16, Dr Momin: \"post\""
+  }
  }
 }
