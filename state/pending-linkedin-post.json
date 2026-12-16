@@ -1,36 +1,32 @@
 {
- "repo": "MATERIA-MEDICA-BUILDER",
+ "repo": "repertory-reader",
  "category": "medical-health",
  "kind": "update",
  "date": "2026-12-16",
- "commentary": "A repertory is an index of symptoms. Mine could not search a symptom.\n\nThe Materia Medica tab filtered remedy names and stopped there; nothing searched a rubric. Updated two days ago: one ranked index over remedies, symptoms and rubrics.\n\nEvery word you type must now be present. An older repertory I looked at required the words to sit adjacent, so burning pain returned nothing at all. Requiring each word separately is duller and finds more.\n\nA dropped word is reported. Type \"fear of death\" and \"of\" is ignored - and the app says so, because a rubric filed as \"Fear, death\" should not quietly defeat your search. A short list you can check beats one you have to trust. Maharashtra will soon require QR codes outside clinics, for the same reason.\n\nA one-character query is refused with a reason; \"no matches\" would be a false statement about the content.\n\n27 assertions guard it in CI; I broke it three ways to be sure they fail.\n\nOne HTML file, no account, no telemetry, no signal needed. Exports to PDF, XLSX, CSV, JSON, HTML, SQL and SQLite.\n\nhttps://drsamonline.github.io/MATERIA-MEDICA-BUILDER/\n\n#Healthcare #DigitalHealth #ClinicalPractice #Homeopathy #MateriaMedica #OfflineFirst #MedicalApps",
- "link": "https://drsamonline.github.io/MATERIA-MEDICA-BUILDER/",
- "screenshot": "state/pending/MATERIA-MEDICA-BUILDER-shot.png",
+ "commentary": "I redrew the Repertory Desk's front card this morning. Nothing else changed: the reader has no build step, and a change that needs one is a change I refuse.\n\nThe Desk holds both Organons, the fifth and the sixth, as separate books. Seventy-four paragraphs are worded differently, and §292 to §294 exist only in the fifth. Most of us were handed the sixth as the finished text. The app will not settle that for you; it shows the two pages.\n\nEach paragraph carries its source and the share of its 12-letter sequences found verbatim in OCR scans of that same edition. Not a verdict on accuracy, a number you can check.\n\nTwo repertory studies came out this month, one on Kent's Repertory, one on Synthesis 9.1. Both are single-arm, and the Kent paper says in its own limitations that the design cannot separate the repertory from the wider act of prescribing. So this app does not repertorise, score, rank or complete anything. 352,063 rubrics and 751,907 graded remedy links.\n\nA 13,000-rubric chapter paints sixty rows at a time, so it opens on an ordinary phone, offline.\n\nhttps://drsamonline.github.io/repertory-reader/\n\n#Healthcare #ClinicalPractice #Homeopathy #MateriaMedica #OfflineFirst #OpenSource #MedicalApps",
+ "link": "https://drsamonline.github.io/repertory-reader/",
+ "screenshot": "state/pending/repertory-reader-shot.png",
  "keywords_used": [
-  "a short list you can check",
-  "QR code"
+  "repertory studies published this month, single-arm",
+  "Kent's Repertory"
  ],
  "trend_shortlist": [
-  "Nipah outbreak in Telangana: seven confirmed cases, five deaths across Jagtial and Karimnagar, 766 quarantined; no patient zero declared because the earliest suspected case died and was cremated before testing (Indian Express/HT, 15 Dec 2026)",
-  "Maharashtra issues statewide Nipah advisory; hospitals told to step up surveillance of encephalitis and AES cases (HT, 15 Dec 2026)",
-  "Maharashtra mandates 'Know Your Doctor' QR code plates for all registered doctors from next month, to check fake practitioners and pathology fraud (HT, 15 Dec 2026)",
-  "Health ministry: full immunisation coverage at 98% for FY 2026-27; over 10 million adolescent girls given HPV vaccine as of 1 December (HT, 15 Dec 2026)",
-  "CCMP registration: around 800 homoeopathy practitioners registered with Maharashtra Medical Council to practise modern medicine; Bombay HC judgment reserved (Indian Express, 2 Dec 2026)",
-  "NCH approves four initiatives including up to 100 free homoeopathic health check-up camps in 2026-27 (PIB via The Week, 9 Dec 2026)"
+  "Nipah outbreak in Telangana (Jagtial and Karimnagar): seventh case reported 12 Dec, about 700 contacts under quarantine, one probable hospital-acquired infection; Punjab and Haryana step up isolation wards and rapid response teams (Indian Express, HT, 16 Dec 2026)",
+  "India launches Zaynich (cefepime + zidebactam), a home-grown antibiotic for drug-resistant infections; AMR concern, and only 7.8% of Indian patients with carbapenem-resistant Gram-negative infections receive an appropriate antibiotic (TOI, 16 Dec 2026)",
+  "Two Indian homoeopathy studies in the December 2026 issue of the International Journal of Homoeopathic Sciences test Kent's Repertory and Synthesis 9.1 in clinical use; both single-arm, no control group, and the Kent paper's own limitations say the design cannot isolate the repertory from the wider act of prescribing",
+  "CCRH signs MoU with Govt Homoeopathic Medical College Kozhikode on drug proving and collaborative research (8 Dec 2026)",
+  "Delhi announces 64 new Disha adolescent health centres, Anaemia Mukt Bharat and SUMAN Roadmap 2030 (HT, 16 Dec 2026)",
+  "Gurugram hospitals report a rise in respiratory, eye and skin complaints as winter air quality worsens (HT, 16 Dec 2026)"
  ],
  "hashtags": [
   "#Healthcare",
-  "#DigitalHealth",
   "#ClinicalPractice",
   "#Homeopathy",
   "#MateriaMedica",
   "#OfflineFirst",
+  "#OpenSource",
   "#MedicalApps"
  ],
- "opening_device": "flat admission of a gap - a repertory that could not search a symptom",
- "status": "published",
- "published_urn": "urn:li:share:7538675452345946112",
- "published_at": "2026-12-16T00:14:30+05:30",
- "published_with_image": true,
- "approved_in_live_turn": "2026-12-16, Dr Momin: \"post\""
+ "opening_device": "flat note that only the front card changed, because the app refuses a build step",
+ "status": "pending"
 }
