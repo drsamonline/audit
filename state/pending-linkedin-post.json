@@ -24,5 +24,9 @@
   "#MedicalApps"
  ],
  "opening_device": "admission that the app had mislabelled its own source data, then the correction",
- "status": "pending"
+ "status": "published",
+ "published_urn": "urn:li:share:7539201876022611968",
+ "published_at": "2026-12-17T05:40:00+05:30",
+ "published_with_image": true,
+ "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\""
 }
