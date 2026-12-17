@@ -142,11 +142,13 @@
    "kind": "rotation",
    "category": "medical-health",
    "date": "2026-12-17",
-   "published_urn": "urn:li:share:7539201876022611968",
-   "published_at": "2026-12-17T05:40:00+05:30",
+   "published_urn": "urn:li:share:7539202134442012672",
+   "published_at": "2026-12-17T05:52:00+05:30",
    "published_with_image": true,
-   "link": "https://drsamonline.github.io/kent-repertory-explorer/",
-   "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\""
+   "link": "https://drsamonline.github.io/Repertorium-Publicum/",
+   "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\"",
+   "replaced_urn": "urn:li:share:7539201876022611968",
+   "fix": "first share carried the pre-rename Pages URL (kent-repertory-explorer), which 404s; reposted with the live Pages URL and the same screenshot"
   }
  },
  "_published_detail": {
@@ -163,10 +165,11 @@
    "date": "2026-12-17",
    "kind": "rotation",
    "category": "medical-health",
-   "published_urn": "urn:li:share:7539201876022611968",
-   "published_at": "2026-12-17T05:40:00+05:30",
+   "published_urn": "urn:li:share:7539202134442012672",
+   "published_at": "2026-12-17T05:52:00+05:30",
    "published_with_image": true,
-   "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\""
+   "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\"",
+   "link": "https://drsamonline.github.io/Repertorium-Publicum/"
   }
  }
 }
