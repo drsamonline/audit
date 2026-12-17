@@ -1,36 +1,28 @@
 {
- "repo": "repertory-reader",
+ "repo": "Repertorium-Publicum",
  "category": "medical-health",
- "kind": "update",
- "date": "2026-12-16",
- "commentary": "I redrew the Repertory Desk's front card this morning. Nothing else changed: the reader has no build step, and a change that needs one is a change I refuse.\n\nThe Desk holds both Organons, the fifth and the sixth, as separate books. Seventy-four paragraphs are worded differently, and §292 to §294 exist only in the fifth. Most of us were handed the sixth as the finished text. The app will not settle that for you; it shows the two pages.\n\nEach paragraph carries its source and the share of its 12-letter sequences found verbatim in OCR scans of that same edition. Not a verdict on accuracy, a number you can check.\n\nTwo repertory studies came out this month, one on Kent's Repertory, one on Synthesis 9.1. Both are single-arm, and the Kent paper says in its own limitations that the design cannot separate the repertory from the wider act of prescribing. So this app does not repertorise, score, rank or complete anything. 352,063 rubrics and 751,907 graded remedy links.\n\nA 13,000-rubric chapter paints sixty rows at a time, so it opens on an ordinary phone, offline.\n\nhttps://drsamonline.github.io/repertory-reader/\n\n#Healthcare #ClinicalPractice #Homeopathy #MateriaMedica #OfflineFirst #OpenSource #MedicalApps",
- "link": "https://drsamonline.github.io/repertory-reader/",
- "screenshot": "state/pending/repertory-reader-shot.png",
- "keywords_used": [
-  "repertory studies published this month, single-arm",
-  "Kent's Repertory"
- ],
+ "kind": "rotation",
+ "date": "2026-12-17",
+ "commentary": "For a while this app called its own data Kent's Repertory, 1897. It isn't.\n\nThe source is Repertorium Publicum, compiled by Vladimir Polony in 2008 and published under GPL v3 with the OpenRep code. It carries separate Clinical, Appetite, Blood and Heart & Circulation chapters that Kent does not have. The wrong label sat in the README, the landing page, the app footer and both manifests; all four now say 2008.\n\nThat correction is the part worth keeping: a label repeated often enough stops being checked.\n\nInside: 74,480 rubrics, 735,460 graded remedy links, 669 remedies, 41 chapters, one 1.9 MB HTML file — no server, no account, no network. The grades are the printed typography: 71,582 at 3, 198,591 at 2, 465,287 at 1, and search ranks narrowest first, because a rubric carrying 250 remedies tells you little and one carrying three is where a case turns.\n\nThree weightings sit under the control, the formula prints beside it, and every export names the one that made the numbers. Click a remedy and it lists each rubric of your case it covers, at which grade, and which it misses.\n\nThe repertory narrows; the materia medica decides.\n\nhttps://drsamonline.github.io/kent-repertory-explorer/\n\n#Healthcare #OpenSource #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #MedicalApps",
+ "link": "https://drsamonline.github.io/kent-repertory-explorer/",
+ "screenshot": "state/pending/Repertorium-Publicum-shot.png",
+ "keywords_used": [],
  "trend_shortlist": [
-  "Nipah outbreak in Telangana (Jagtial and Karimnagar): seventh case reported 12 Dec, about 700 contacts under quarantine, one probable hospital-acquired infection; Punjab and Haryana step up isolation wards and rapid response teams (Indian Express, HT, 16 Dec 2026)",
-  "India launches Zaynich (cefepime + zidebactam), a home-grown antibiotic for drug-resistant infections; AMR concern, and only 7.8% of Indian patients with carbapenem-resistant Gram-negative infections receive an appropriate antibiotic (TOI, 16 Dec 2026)",
-  "Two Indian homoeopathy studies in the December 2026 issue of the International Journal of Homoeopathic Sciences test Kent's Repertory and Synthesis 9.1 in clinical use; both single-arm, no control group, and the Kent paper's own limitations say the design cannot isolate the repertory from the wider act of prescribing",
-  "CCRH signs MoU with Govt Homoeopathic Medical College Kozhikode on drug proving and collaborative research (8 Dec 2026)",
-  "Delhi announces 64 new Disha adolescent health centres, Anaemia Mukt Bharat and SUMAN Roadmap 2030 (HT, 16 Dec 2026)",
-  "Gurugram hospitals report a rise in respiratory, eye and skin complaints as winter air quality worsens (HT, 16 Dec 2026)"
+  "Maharashtra Clinical Establishments (Registration and Regulation) Bill 2026 passed 16 Dec: covers homoeopathy among recognised systems, mandates displayed rates, itemised bills, and patients' right to access medical records and case papers (TOI, 17 Dec 2026)",
+  "REMAP-CAP oseltamivir trial in The Lancet: no survival benefit in critically ill influenza, about 5 more deaths per 100 treated, association not causation (India Today, 17 Dec 2026)",
+  "Ayush proposes QR codes on every herbal medicine packet for origin, testing and certification transparency (ABP Live, 17 Dec 2026)",
+  "Sirsa death tested malaria, not Nipah; Nipah surveillance continues across Telangana, Karnataka and Andhra Pradesh (TOI, The Hindu, 17 Dec 2026)",
+  "CCRH signs MoUs on drug proving (Govt Homoeopathic Medical College Kozhikode, 8 Dec) and on heavy-metal profiling of potentised preparations with NFSU (7 Dec 2026)"
  ],
  "hashtags": [
   "#Healthcare",
-  "#ClinicalPractice",
+  "#OpenSource",
   "#Homeopathy",
   "#MateriaMedica",
+  "#ClinicalPractice",
   "#OfflineFirst",
-  "#OpenSource",
   "#MedicalApps"
  ],
- "opening_device": "flat note that only the front card changed, because the app refuses a build step",
- "status": "published",
- "published_urn": "urn:li:share:7538820447950413824",
- "published_at": "2026-12-16T09:51:04+05:30",
- "published_with_image": false,
- "approved_in_live_turn": "2026-12-16, Dr Momin: \"post\""
+ "opening_device": "admission that the app had mislabelled its own source data, then the correction",
+ "status": "pending"
 }
