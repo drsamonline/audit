@@ -691,7 +691,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T12:47:29Z",
+   "pushed_at": "2026-12-17T01:02:35Z",
    "readable": true,
    "releases": [
     {
@@ -923,7 +923,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T00:30:56Z",
+   "pushed_at": "2026-12-16T15:29:40Z",
    "readable": true,
    "releases": [
     {
@@ -2528,7 +2528,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T07:34:21Z",
+   "pushed_at": "2026-12-17T06:47:16Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -2616,7 +2616,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:07Z",
+   "pushed_at": "2026-12-17T06:00:29Z",
    "readable": true,
    "releases": [
     {
@@ -6850,7 +6850,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T04:21:07Z",
+   "pushed_at": "2026-12-17T05:41:01Z",
    "readable": true,
    "releases": [
     {
@@ -7548,7 +7548,7 @@
   "collection1": {
    "archived": false,
    "default_branch": "main",
-   "description": "",
+   "description": "56 projects \u00b7 27,543 files \u00b7 341.9 MB. Each folder is one upstream repository with the reading-useful parts kept: documentation, build manifests and the core source tree.",
    "docs_index": false,
    "fork": false,
    "has_pages": false,
@@ -8141,7 +8141,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-15T23:52:59Z",
+   "pushed_at": "2026-12-16T15:30:18Z",
    "readable": true,
    "releases": [
     {
@@ -8176,6 +8176,7 @@
     "generate.py",
     "history.json",
     "icon.svg",
+    "loc.json",
     "manifest.webmanifest",
     "package-lock.json",
     "package.json",
@@ -8246,7 +8247,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T14:33:12Z",
+   "pushed_at": "2026-12-17T10:00:22Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8289,7 +8290,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T08:54:47Z",
+   "pushed_at": "2026-12-17T06:30:35Z",
    "readable": true,
    "releases": [
     {
@@ -9762,7 +9763,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-15T04:33:52Z",
+   "pushed_at": "2026-12-17T06:38:30Z",
    "readable": true,
    "releases": [
     {
@@ -10623,7 +10624,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T06:47:17Z",
+   "pushed_at": "2026-12-16T18:38:42Z",
    "readable": true,
    "releases": [
     {
@@ -12125,7 +12126,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T04:51:13Z",
+   "pushed_at": "2026-12-16T18:47:21Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -13097,7 +13098,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T04:37:52Z",
+   "pushed_at": "2026-12-17T06:43:57Z",
    "readable": true,
    "releases": [],
    "root_files": [
