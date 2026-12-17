@@ -35,7 +35,8 @@
   "HHMSPHARMA",
   "mnemosyne-companion",
   "MATERIA-MEDICA-BUILDER",
-  "repertory-reader"
+  "repertory-reader",
+  "Repertorium-Publicum"
  ],
  "_published_records": {
   "hpathy-cml-case": {
@@ -135,6 +136,17 @@
    "published_at": "2026-12-16T00:14:30+05:30",
    "published_with_image": true,
    "link": "https://drsamonline.github.io/MATERIA-MEDICA-BUILDER/"
+  },
+  "Repertorium-Publicum": {
+   "repo": "Repertorium-Publicum",
+   "kind": "rotation",
+   "category": "medical-health",
+   "date": "2026-12-17",
+   "published_urn": "urn:li:share:7539201876022611968",
+   "published_at": "2026-12-17T05:40:00+05:30",
+   "published_with_image": true,
+   "link": "https://drsamonline.github.io/kent-repertory-explorer/",
+   "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\""
   }
  },
  "_published_detail": {
@@ -146,6 +158,15 @@
    "published_at": "2026-12-16T00:14:30+05:30",
    "published_with_image": true,
    "approved_in_live_turn": "2026-12-16, Dr Momin: \"post\""
+  },
+  "Repertorium-Publicum": {
+   "date": "2026-12-17",
+   "kind": "rotation",
+   "category": "medical-health",
+   "published_urn": "urn:li:share:7539201876022611968",
+   "published_at": "2026-12-17T05:40:00+05:30",
+   "published_with_image": true,
+   "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\""
   }
  }
 }
