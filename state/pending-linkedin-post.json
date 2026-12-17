@@ -3,7 +3,7 @@
  "category": "medical-health",
  "kind": "rotation",
  "date": "2026-12-17",
- "commentary": "For a while this app called its own data Kent's Repertory, 1897. It isn't.\n\nThe source is Repertorium Publicum, compiled by Vladimir Polony in 2008 and published under GPL v3 with the OpenRep code. It carries separate Clinical, Appetite, Blood and Heart & Circulation chapters that Kent does not have. The wrong label sat in the README, the landing page, the app footer and both manifests; all four now say 2008.\n\nThat correction is the part worth keeping: a label repeated often enough stops being checked.\n\nInside: 74,480 rubrics, 735,460 graded remedy links, 669 remedies, 41 chapters, one 1.9 MB HTML file — no server, no account, no network. The grades are the printed typography: 71,582 at 3, 198,591 at 2, 465,287 at 1, and search ranks narrowest first, because a rubric carrying 250 remedies tells you little and one carrying three is where a case turns.\n\nThree weightings sit under the control, the formula prints beside it, and every export names the one that made the numbers. Click a remedy and it lists each rubric of your case it covers, at which grade, and which it misses.\n\nThe repertory narrows; the materia medica decides.\n\nhttps://drsamonline.github.io/kent-repertory-explorer/\n\n#Healthcare #OpenSource #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #MedicalApps",
+ "commentary": "For a while this app told everyone its data was Kent's Repertory, 1897. It wasn't.\n\nThe data is Repertorium Publicum, which Vladimir Polony compiled in 2008 and released under GPL v3 with the OpenRep code. It even has chapters Kent never wrote: Clinical, Appetite, Blood, Heart & Circulation. The wrong label was in the README, the landing page, the app footer and both manifests. All four now say 2008.\n\nWhat's actually in there: 74,480 rubrics, 735,460 graded remedy links, 669 remedies, 41 chapters, in one 1.9 MB HTML file that runs with no server, no account and no network.\n\nThe grades come from the printed typography. 71,582 links are grade 3, 198,591 are grade 2 and 465,287 are grade 1, so most of what a repertory hands you is weak association. That is why search puts the narrowest rubrics first. A rubric listing 250 remedies tells you almost nothing; one listing three is often where a case turns.\n\nThree weightings sit under the control, the formula prints beside it, and every export names the one that made the numbers. Click a remedy to see every rubric of your case it covers, at what grade, and which it misses.\n\nhttps://drsamonline.github.io/kent-repertory-explorer/\n\n#Healthcare #OpenSource #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #MedicalApps",
  "link": "https://drsamonline.github.io/kent-repertory-explorer/",
  "screenshot": "state/pending/Repertorium-Publicum-shot.png",
  "keywords_used": [],
@@ -28,5 +28,6 @@
  "published_urn": "urn:li:share:7539201876022611968",
  "published_at": "2026-12-17T05:40:00+05:30",
  "published_with_image": true,
- "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\""
+ "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\"",
+ "note": "humanised in a live turn at Dr Momin's request, then published with the docs/shot.png screenshot"
 }
