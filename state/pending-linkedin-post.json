@@ -1,34 +1,30 @@
 {
- "repo": "Repertorium-Publicum",
+ "repo": "whispering-body-first-aid",
  "category": "medical-health",
  "kind": "rotation",
- "date": "2026-12-17",
- "commentary": "For a while this app told everyone its data was Kent's Repertory, 1897. It wasn't.\n\nThe data is Repertorium Publicum, which Vladimir Polony compiled in 2008 and released under GPL v3 with the OpenRep code. It even has chapters Kent never wrote: Clinical, Appetite, Blood, Heart & Circulation. The wrong label was in the README, the landing page, the app footer and both manifests. All four now say 2008.\n\nWhat's actually in there: 74,480 rubrics, 735,460 graded remedy links, 669 remedies, 41 chapters, in one 1.9 MB HTML file that runs with no server, no account and no network.\n\nThe grades come from the printed typography. 71,582 links are grade 3, 198,591 are grade 2 and 465,287 are grade 1, so most of what a repertory hands you is weak association. That is why search puts the narrowest rubrics first. A rubric listing 250 remedies tells you almost nothing; one listing three is often where a case turns.\n\nThree weightings sit under the control, the formula prints beside it, and every export names the one that made the numbers. Click a remedy to see every rubric of your case it covers, at what grade, and which it misses.\n\nhttps://drsamonline.github.io/Repertorium-Publicum/\n\n#Healthcare #OpenSource #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #MedicalApps",
- "link": "https://drsamonline.github.io/Repertorium-Publicum/",
- "screenshot": "state/pending/Repertorium-Publicum-shot.png",
- "keywords_used": [],
+ "date": "2026-12-18",
+ "commentary": "Two characters do most of the work in this first-aid box: > and <.\n\nRhus toxicodendron reads \"> continued motion\" — the sprain that eases as you keep walking. Ruta graveolens reads \"< rest after use\" — the tendon worse after the work, not during it. Both are sprains. One sign decides which bottle comes out.\n\nThe method, written as small as it goes: one remedy at a time, for the whole picture.\n\nThirty remedies in six groups, each with a keynote like that, and twenty-six complaints in plain language — \"a burn or a scald\", \"a knock, fall or bruise\" — so the finder speaks a household's words. With a cold wave over north India this week, the colds-and-fever group is the one being reached for: Aconite for the first sign of a chill, Belladonna for a sudden fever with a hot face.\n\nThe part I will not leave out: a red Emergency panel, eight signs — a deep burn, bleeding that will not stop, a fever in an infant — and a one-tap call. A home box adds to medical care; it never replaces it.\n\nEnglish, Hindi and Gujarati. Offline, no account, free.\n\nhttps://drsamonline.github.io/whispering-body-first-aid/\n\n#Healthcare #PublicHealth #DigitalHealth #Homeopathy #FirstAid #OfflineFirst #MedicalApps",
+ "link": "https://drsamonline.github.io/whispering-body-first-aid/",
+ "screenshot": "state/pending/whispering-body-first-aid-shot.png",
+ "keywords_used": [
+  "cold wave"
+ ],
  "trend_shortlist": [
-  "Maharashtra Clinical Establishments (Registration and Regulation) Bill 2026 passed 16 Dec: covers homoeopathy among recognised systems, mandates displayed rates, itemised bills, and patients' right to access medical records and case papers (TOI, 17 Dec 2026)",
-  "REMAP-CAP oseltamivir trial in The Lancet: no survival benefit in critically ill influenza, about 5 more deaths per 100 treated, association not causation (India Today, 17 Dec 2026)",
-  "Ayush proposes QR codes on every herbal medicine packet for origin, testing and certification transparency (ABP Live, 17 Dec 2026)",
-  "Sirsa death tested malaria, not Nipah; Nipah surveillance continues across Telangana, Karnataka and Andhra Pradesh (TOI, The Hindu, 17 Dec 2026)",
-  "CCRH signs MoUs on drug proving (Govt Homoeopathic Medical College Kozhikode, 8 Dec) and on heavy-metal profiling of potentised preparations with NFSU (7 Dec 2026)"
+  "Nipah in Telangana: no fresh cases on 18 Dec, confirmed cases stay at seven, 549 samples tested so far, five deaths (The Week/PTI, 18 Dec 2026)",
+  "Tamil Nadu dengue passes 40,000 cases this year; state moves to fast-track a field study of a vaccine's efficacy (DT Next, 18 Dec 2026)",
+  "Cold wave and dense fog across north India: cold-day alerts in UP and Bihar, -5C in Kashmir (AajTak, India TV, 18 Dec 2026)",
+  "Maharashtra Medical Council warns hospitals and doctors over forged medical reports, a day after the new Clinical Establishments Act with an 11-point patient rights charter was passed (Hindustan Times, 18 Dec 2026)",
+  "India's first QALY study puts willingness to pay at about Rs 2.12 lakh per quality-adjusted life year (India Today, 18 Dec 2026)"
  ],
  "hashtags": [
   "#Healthcare",
-  "#OpenSource",
+  "#PublicHealth",
+  "#DigitalHealth",
   "#Homeopathy",
-  "#MateriaMedica",
-  "#ClinicalPractice",
+  "#FirstAid",
   "#OfflineFirst",
   "#MedicalApps"
  ],
- "opening_device": "admission that the app had mislabelled its own source data, then the correction",
- "status": "published",
- "published_urn": "urn:li:share:7539202920446222337",
- "published_at": "2026-12-17T06:05:00+05:30",
- "published_with_image": true,
- "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\"",
- "note": "humanised in a live turn at Dr Momin's request, then published with the docs/shot.png screenshot",
- "replaced_urn": "urn:li:share:7539202134442012672"
+ "opening_device": "the two-character keynote signs > and < as the hook, then one sprain example each way",
+ "status": "pending"
 }
