@@ -36,7 +36,8 @@
   "mnemosyne-companion",
   "MATERIA-MEDICA-BUILDER",
   "repertory-reader",
-  "Repertorium-Publicum"
+  "Repertorium-Publicum",
+  "whispering-body-first-aid"
  ],
  "_published_records": {
   "hpathy-cml-case": {
@@ -149,6 +150,17 @@
    "approved_in_live_turn": "2026-12-17, Dr Momin: \"humanise and post with screenshot\"",
    "replaced_urn": "urn:li:share:7539202134442012672",
    "fix": "docs/shot.png in the repo was itself a capture of a GitHub 404 page; repo screenshot replaced with a real app render, and the post reposted with it"
+  },
+  "whispering-body-first-aid": {
+   "repo": "whispering-body-first-aid",
+   "kind": "rotation",
+   "category": "medical-health",
+   "date": "2026-12-18",
+   "published_urn": "urn:li:share:7539578848082817024",
+   "published_at": "2026-12-18T12:05:00+05:30",
+   "published_with_image": true,
+   "link": "https://drsamonline.github.io/whispering-body-first-aid/",
+   "approved_in_live_turn": "2026-12-18, Dr Momin: \"post with ss\""
   }
  },
  "_published_detail": {
