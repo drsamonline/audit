@@ -37,7 +37,8 @@
   "MATERIA-MEDICA-BUILDER",
   "repertory-reader",
   "Repertorium-Publicum",
-  "whispering-body-first-aid"
+  "whispering-body-first-aid",
+  "app-attention"
  ],
  "_published_records": {
   "hpathy-cml-case": {
@@ -161,6 +162,17 @@
    "published_with_image": true,
    "link": "https://drsamonline.github.io/whispering-body-first-aid/",
    "approved_in_live_turn": "2026-12-18, Dr Momin: \"post with ss\""
+  },
+  "app-attention": {
+   "repo": "app-attention",
+   "kind": "rotation",
+   "category": "mind-mental-health",
+   "date": "2026-12-19",
+   "published_urn": "urn:li:share:7539954291617230848",
+   "published_at": "2026-12-19T12:56:41+05:30",
+   "published_with_image": true,
+   "link": "https://drsamonline.github.io/app-attention/",
+   "approved_in_live_turn": "2026-12-19, Dr Momin: \"post with screenshot\""
   }
  },
  "_published_detail": {
