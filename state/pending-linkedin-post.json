@@ -5,7 +5,7 @@
  "date": "2026-12-19",
  "commentary": "There is no score in this app. No grade, no rating, no streak — the field does not exist in the engine.\n\nIt runs a focus session and asks you to log each interruption in one tap: phone, thought, someone came, and three others. Then it shows where the drift happens, by hour of the day — the one thing you cannot see from inside a session.\n\nTwo rules do the work.\n\nThe clock never pauses when you log. An interruption is a timestamp and a label, no modal, no confirm. A timer that stops when you tap it punishes you for using it.\n\nThe worst hour is the one with the most interruptions, and a tie goes to the earlier hour. In the test fixture a session starts at 19:40. One interruption at minute 3 is 19:43; two at minute 20 are 20:00. The worst hour is 20:00, not 19:43.\n\nA corrupt ledger is reported and offered for export, never quietly replaced with an empty one.\n\nWhat the README admits: whether knowing your worst hour changes anything is untested. It records; the judging is yours.\n\nOffline, no account, no notifications, nothing blocked. Windows, Android, Linux.\n\nhttps://drsamonline.github.io/app-attention/\n\n#DigitalHealth #Wellbeing #MentalHealth #Focus #Attention #OfflineFirst #DrSohilMomin",
  "link": "https://drsamonline.github.io/app-attention/",
- "screenshot": null,
+ "screenshot": "state/pending/app-attention-shot.png",
  "keywords_used": [],
  "trend_shortlist": [
   "Cancer diagnosis gap by wealth and state: 2.33x odds of diagnosis in the richest households vs poorest, Himachal 2.4% vs national 0.6% - access, not burden (Times of India, 19 Dec 2026)",
@@ -25,6 +25,10 @@
   "#DrSohilMomin"
  ],
  "opening_device": "hard fact of absence - 'there is no score in this app', then two rules with one worked fixture example",
- "status": "pending",
- "note": "Rotation index 0 on the eligible list was ambient-sound-studio, skipped because a pending draft for it already sat in state/pending-linkedin-post.json on 2026-12-10 this month (never published); next eligible app taken. No screenshot: docs/shot.png and docs/assets/app-desktop.png both 404. No trend keyword woven - none of the day's in-scope signals fits a focus/attention app."
+ "status": "published",
+ "note": "Screenshot captured from the app itself (docs/play/index.html rendered at 1280x900 with a four-session demo ledger), because docs/shot.png and docs/assets/app-desktop.png are both 404 in the repo.",
+ "published_urn": "urn:li:share:7539954291617230848",
+ "published_at": "2026-12-19T12:56:41+05:30",
+ "published_with_image": true,
+ "approved_in_live_turn": "2026-12-19, Dr Momin: \"post with screenshot\""
 }
