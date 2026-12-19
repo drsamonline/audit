@@ -1,5 +1,5 @@
 {
- "count": 212,
+ "count": 222,
  "repos": {
   "APEX": {
    "archived": false,
@@ -62,7 +62,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-16T05:16:13Z",
+   "pushed_at": "2026-12-19T00:45:51Z",
    "readable": true,
    "releases": [
     {
@@ -277,6 +277,43 @@
     "deploy-demo.yml"
    ]
   },
+  "ClinicDesk": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2026-12-19T01:56:42Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "DISCLAIMER.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "cli",
+    "docs",
+    "gui",
+    "scripts"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "release.yml"
+   ]
+  },
   "Cobble": {
    "archived": false,
    "default_branch": "main",
@@ -414,6 +451,42 @@
     "release.yml"
    ]
   },
+  "DriveVault": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2026-12-18T14:55:34Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "cli",
+    "docs",
+    "gui",
+    "scripts"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "release.yml"
+   ]
+  },
   "GAMEASSETS": {
    "archived": false,
    "default_branch": "main",
@@ -494,7 +567,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-15T12:48:17Z",
+   "pushed_at": "2026-12-19T01:41:10Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -550,7 +623,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:28Z",
+   "pushed_at": "2026-12-18T18:07:03Z",
    "readable": true,
    "releases": [
     {
@@ -691,7 +764,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-18T00:48:43Z",
+   "pushed_at": "2026-12-18T12:45:10Z",
    "readable": true,
    "releases": [
     {
@@ -859,6 +932,82 @@
     "test.yml"
    ]
   },
+  "Homeopathy": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-19T01:56:44Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "DISCLAIMER.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "cli",
+    "data",
+    "docs",
+    "gui",
+    "scripts"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "release.yml"
+   ]
+  },
+  "HybridKit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-18T14:55:49Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".cargo",
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "config",
+    "docs",
+    "src"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "release.yml"
+   ]
+  },
   "INDIA": {
    "archived": false,
    "default_branch": "main",
@@ -923,7 +1072,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-18T06:52:30Z",
+   "pushed_at": "2026-12-18T10:39:50Z",
    "readable": true,
    "releases": [
     {
@@ -2528,7 +2677,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-18T07:30:40Z",
+   "pushed_at": "2026-12-19T07:12:51Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -2574,6 +2723,50 @@
     "data.yml"
    ]
   },
+  "OMI": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2026-12-18T14:55:43Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "Directory.Build.props",
+    "ENHANCEMENTS_AND_AUDIT.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "REPOLIST.txt",
+    "SECURITY.md",
+    "STATE.md",
+    "build",
+    "docs",
+    "omi.sln",
+    "plan.md",
+    "prompt.md",
+    "src",
+    "tests",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "release.yml"
+   ]
+  },
   "Print-kit": {
    "archived": false,
    "default_branch": "main",
@@ -2585,11 +2778,12 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-14T18:43:44Z",
+   "pushed_at": "2026-12-19T02:00:59Z",
    "readable": true,
    "releases": [],
    "root_files": [
     ".github",
+    "ASSETS.json",
     "CHANGELOG.md",
     "LICENSE",
     "README.md",
@@ -3226,6 +3420,39 @@
     "release.yml"
    ]
   },
+  "Terminal": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-19T07:35:42Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "VERSION",
+    "docs",
+    "test-node.js",
+    "workspace.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
+   ]
+  },
   "The_Browser": {
    "archived": false,
    "default_branch": "main",
@@ -3359,7 +3586,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:30Z",
+   "pushed_at": "2026-12-19T01:41:04Z",
    "readable": true,
    "releases": [
     {
@@ -3474,7 +3701,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-17T18:24:40Z",
+   "pushed_at": "2026-12-19T09:37:24Z",
    "readable": true,
    "releases": [
     {
@@ -3516,6 +3743,127 @@
     "test.yml"
    ]
   },
+  "WinForge": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2026-12-18T14:55:40Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "cli",
+    "docs",
+    "gui",
+    "scripts"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "release.yml"
+   ]
+  },
+  "WinGetPro": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2026-12-18T14:55:42Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "cli",
+    "docs",
+    "gui",
+    "scripts"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "release.yml"
+   ]
+  },
+  "WinPERust": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-18T14:55:52Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".cargo",
+    ".gitattributes",
+    ".github",
+    ".gitignore",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "ENHANCEMENTS.md",
+    "FEASIBILITY-AND-METRICS.md",
+    "LICENSE",
+    "NOTICE.md",
+    "PRIVACY.md",
+    "README.md",
+    "ROADMAP.md",
+    "SECURITY.md",
+    "SOFTWARE-CATALOG.md",
+    "SPEC.md",
+    "TASKS.md",
+    "catalog",
+    "docs",
+    "findings.md",
+    "progress.md",
+    "src",
+    "task_plan.md"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml",
+    "release.yml"
+   ]
+  },
   "a2z": {
    "archived": false,
    "default_branch": "main",
@@ -3527,7 +3875,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:38:14Z",
+   "pushed_at": "2026-12-19T05:08:08Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -6859,7 +7207,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-18T06:34:45Z",
+   "pushed_at": "2026-12-19T07:26:43Z",
    "readable": true,
    "releases": [
     {
@@ -6983,7 +7331,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-17T11:14:07Z",
+   "pushed_at": "2026-12-19T07:27:30Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -7309,7 +7657,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T10:38:13Z",
+   "pushed_at": "2026-12-19T02:00:56Z",
    "readable": true,
    "releases": [
     {
@@ -7319,6 +7667,7 @@
    ],
    "root_files": [
     ".github",
+    "ASSETS.json",
     "CHANGELOG.md",
     "LICENSE",
     "PRIVACY.md",
@@ -7566,7 +7915,7 @@
    "licence_file": "",
    "licence_spdx": null,
    "pages_status": null,
-   "pushed_at": "2026-12-18T07:00:20Z",
+   "pushed_at": "2026-12-19T07:36:14Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -7650,7 +7999,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:12Z",
+   "pushed_at": "2026-12-18T18:03:07Z",
    "readable": true,
    "releases": [
     {
@@ -8213,6 +8562,39 @@
     "test.yml"
    ]
   },
+  "data-workbench": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Open a CSV, TSV or JSON file and ask it a question \u2014 offline, in the browser, on the machine the data is already on. No upload, no account, no server, no CDN.",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2026-12-19T07:34:53Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "LICENSE",
+    "PRIVACY.md",
+    "README.md",
+    "SECURITY.md",
+    "VERSION",
+    "index.html",
+    "test-node.js",
+    "workbench.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "test.yml"
+   ]
+  },
   "diagram-kit": {
    "archived": false,
    "default_branch": "main",
@@ -8224,11 +8606,12 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-17T11:14:15Z",
+   "pushed_at": "2026-12-19T02:00:51Z",
    "readable": true,
    "releases": [],
    "root_files": [
     ".github",
+    "ASSETS.json",
     "CHANGELOG.md",
     "LICENSE",
     "PRIVACY.md",
@@ -8258,7 +8641,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-17T11:03:04Z",
+   "pushed_at": "2026-12-19T09:22:42Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8301,7 +8684,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-18T05:50:57Z",
+   "pushed_at": "2026-12-19T05:40:51Z",
    "readable": true,
    "releases": [
     {
@@ -8843,7 +9226,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-17T11:14:21Z",
+   "pushed_at": "2026-12-19T02:00:42Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8859,6 +9242,7 @@
     "docs",
     "gate-kit.js",
     "test-kit.js",
+    "test-live.js",
     "test-node.js"
    ],
    "topics": [],
@@ -8940,7 +9324,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:30Z",
+   "pushed_at": "2026-12-19T05:28:25Z",
    "readable": true,
    "releases": [
     {
@@ -9235,11 +9619,12 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-17T11:14:25Z",
+   "pushed_at": "2026-12-19T07:27:29Z",
    "readable": true,
    "releases": [],
    "root_files": [
     ".github",
+    "ASSETS.json",
     "CHANGELOG.md",
     "LICENSE",
     "PRIVACY.md",
@@ -9248,6 +9633,7 @@
     "VERSION",
     "assets",
     "cli.js",
+    "docs",
     "i18n-kit.js",
     "test-cli.js",
     "test-node.js"
@@ -9669,7 +10055,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:39Z",
+   "pushed_at": "2026-12-18T18:00:28Z",
    "readable": true,
    "releases": [
     {
@@ -9775,7 +10161,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-18T00:47:59Z",
+   "pushed_at": "2026-12-18T17:55:04Z",
    "readable": true,
    "releases": [
     {
@@ -9812,6 +10198,7 @@
     "LICENSE",
     "NOTICE",
     "PRIVACY.md",
+    "PROJECT_OVERVIEW.md",
     "README.md",
     "SECURITY.md",
     "assets",
@@ -10636,7 +11023,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-18T06:44:22Z",
+   "pushed_at": "2026-12-18T18:43:35Z",
    "readable": true,
    "releases": [
     {
@@ -11228,7 +11615,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:00Z",
+   "pushed_at": "2026-12-19T06:38:59Z",
    "readable": true,
    "releases": [
     {
@@ -12138,11 +12525,12 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-17T12:49:28Z",
+   "pushed_at": "2026-12-19T06:49:22Z",
    "readable": true,
    "releases": [],
    "root_files": [
     ".github",
+    "ASSETS.json",
     "CHANGELOG.md",
     "LICENSE",
     "PRIVACY.md",
@@ -13321,7 +13709,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:27Z",
+   "pushed_at": "2026-12-19T01:40:58Z",
    "readable": true,
    "releases": [
     {
@@ -14092,7 +14480,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:40:38Z",
+   "pushed_at": "2026-12-18T17:52:43Z",
    "readable": true,
    "releases": [
     {
