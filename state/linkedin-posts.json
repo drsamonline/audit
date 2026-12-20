@@ -173,6 +173,40 @@
    "published_with_image": true,
    "link": "https://drsamonline.github.io/app-attention/",
    "approved_in_live_turn": "2026-12-19, Dr Momin: \"post with screenshot\""
+  },
+  "general-2026-12-20": {
+   "repo": null,
+   "category": "general",
+   "kind": "general",
+   "date": "2026-12-20",
+   "commentary": "The most useful line in a case report is the line that limits it.\n\nI published one in June, in Hpathy. A patient on targeted therapy for chronic myeloid leukaemia had developed pancytopenia and needed repeated blood transfusions. Homoeopathic treatment was added alongside his oncology, never in place of it. Twelve months of follow-up, recorded month by month, and over that year the transfusion requirement came down.\n\nThen the limits, written into the same article. One patient. No control group. The cancer drug continued throughout, and so did the transfusions and the oncologist's review. Nothing in that file can separate what the remedy contributed from what the rest of his care did. It is published as supportive care, not as proof.\n\nWritten consent was taken before submission. The conventional treatment is named in the article, not edited out. A reader can see what was given, when, and what changed.\n\nSame rule in the software I build: a number a reader can check is a number they can argue with.\n\nhttps://drsohil.freebuff.site\n\n#Healthcare #Homeopathy #ClinicalPractice #CaseReport #IntegrativeMedicine #MedicalWriting #DrSohilMomin",
+   "link": "https://drsohil.freebuff.site",
+   "screenshot": null,
+   "keywords_used": [],
+   "trend_shortlist": [
+    "WHO Disease Outbreak News 19 Dec 2026: 7 lab-confirmed Nipah cases and 5 deaths in Jagtial and Karimnagar, Telangana; ~579 contacts under follow-up; national and global risk assessed low",
+    "Telangana reports no fresh Nipah cases for a week, all 17 samples tested on Saturday negative (Deccan Chronicle, 19-20 Dec 2026)",
+    "Winter cold plus PM2.5: 204 of 238 Indian cities above the 40 ug/m3 PM2.5 limit in the CREA winter 2025-26 assessment; vasoconstriction raises blood pressure, extra strain on heart and lungs (India Today, 20 Dec 2026)",
+    "ICMR-INDIAB figures quoted today: diabetes 11.4%, prediabetes 15.3%, hypertension 35.5% among Indian adults (India Today, 20 Dec 2026)",
+    "FSSAI issues notices to Nestle India and Hindustan Unilever over nutrition-supplement claims (20 Dec 2026)",
+    "Google Trends India 20 Dec 2026: cricket, films, astrology, cyberattack - no in-scope health topic"
+   ],
+   "hashtags": [
+    "#Healthcare",
+    "#Homeopathy",
+    "#ClinicalPractice",
+    "#CaseReport",
+    "#IntegrativeMedicine",
+    "#MedicalWriting",
+    "#DrSohilMomin"
+   ],
+   "opening_device": "maxim that the most useful line in a case report is the line that limits it, then the limits of his own published case",
+   "status": "published",
+   "note": "Sunday general post (STEP 6.5); app scope gate not applied because no app is posted. Grounded in his Hpathy case report published 17 June 2026 (CML with pancytopenia, supportive homoeopathy alongside ongoing oncology, 12-month follow-up, written consent). No screenshot: drsohil.freebuff.site did not respond (TLS handshake failure) so no image could be fetched, and none was substituted. Trend survey is news/trending-topic based, not an impressions ranking; no trend keyword fitted a case-report post, so none was used.",
+   "published_urn": "urn:li:share:7540341809181446144",
+   "published_at": "2026-12-20T14:36:25+05:30",
+   "published_with_image": false,
+   "approved_in_live_turn": "2026-12-20, Dr Momin: \"post\""
   }
  },
  "_published_detail": {
