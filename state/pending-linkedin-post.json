@@ -25,7 +25,11 @@
   "#DrSohilMomin"
  ],
  "opening_device": "maxim that the most useful line in a case report is the line that limits it, then the limits of his own published case",
- "status": "pending",
+ "status": "published",
  "note": "Sunday general post (STEP 6.5); app scope gate not applied because no app is posted. Grounded in his Hpathy case report published 17 June 2026 (CML with pancytopenia, supportive homoeopathy alongside ongoing oncology, 12-month follow-up, written consent). No screenshot: drsohil.freebuff.site did not respond (TLS handshake failure) so no image could be fetched, and none was substituted. Trend survey is news/trending-topic based, not an impressions ranking; no trend keyword fitted a case-report post, so none was used.",
- "record_key": "general-2026-12-20"
+ "record_key": "general-2026-12-20",
+ "published_urn": "urn:li:share:7540341809181446144",
+ "published_at": "2026-12-20T14:36:25+05:30",
+ "published_with_image": false,
+ "approved_in_live_turn": "2026-12-20, Dr Momin: \"post\""
 }
