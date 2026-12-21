@@ -1,13 +1,13 @@
 {
   "source": "drsamonline/corpus-extendum",
-  "commit": "62d984e2d7f31349e3e6ef242c5fcd26e13bc3df",
-  "synced": "2026-12-14T18:47Z",
+  "commit": "8e9b68f6a52c26d4f7bb1e576fe483378ed3db35",
+  "synced": "2026-12-21T10:15Z",
   "files": {
     "README.md": "b8bc2eebe17e31f0",
     "CHANGELOG.md": "2858be7480971162",
     "SECURITY.md": "9bc0b453d28902d4",
     "CONTRIBUTING.md": "c89a3fd4ad531421",
-    "docs/README.md": "2b3c23665b73d68c",
+    "docs/README.md": "5c56441a19f0020d",
     "docs/ARCHITECTURE.md": "9dc35554c672e58a",
     "docs/PIPELINE.md": "96811c4817049f3c",
     "docs/DATA-MODEL.md": "5cc805523f8cd705",
