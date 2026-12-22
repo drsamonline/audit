@@ -1,30 +1,31 @@
 {
- "repo": "app-organon-reader",
+ "repo": "app-opd-register",
  "category": "medical-health",
- "kind": "rotation",
- "date": "2026-12-21",
- "commentary": "Hahnemann's Organon of Medicine was never translated into English in its second or third edition. Not in 1819, not in 1824, not since.\n\nEnglish readers got the fourth edition in 1833, the fifth in 1849, the sixth in 1922, and the first only in 1913. The two middle books stayed German and French. Brunnow's French of 1824 exists. There is no English of either.\n\nSo I built Organon Reader: nine books, each kept as its own text, in one offline page.\n\nThe sixth edition (Boericke, 1922) carries all 291 sections. OCR alone reached 255 — three scans of one printing lose different marks — so the other 36 come from a transcription, accepted only where the wording is found verbatim in the scans. Nothing renumbered.\n\nThe fifth (Dudgeon, 1849) is a different book, not a variant: 74 sections are worded differently, and §292 to §294 exist only there. The fourth (Devrient, 1833) numbered in Roman numerals; OCR lost 51 of its 292 marks, and all 51 are named, never filled in.\n\nAlso German 1819 and 1824, French 1824, and a labelled machine translation.\n\nA reader, not an interpreter: no summaries, no merging, no account, no server, no network call.\n\nhttps://drsamonline.github.io/app-organon-reader/\n\n#Healthcare #OpenSource #DigitalHealth #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #DrSohilMomin",
- "link": "https://drsamonline.github.io/app-organon-reader/",
- "screenshot": "state/pending/app-organon-reader-shot.png",
- "keywords_used": [],
+ "kind": "update",
+ "date": "2026-12-22",
+ "commentary": "I updated OPD Register this week, and it was housekeeping, not a feature. The app shipped binary assets it never declared. Its tests printed \"N/M assertions passed\" \u2014 a shape my own checker could not read, so the count was invisible even when everything passed. Both fixed.\n\nRight week for it: this app is only ever about counting honestly.\n\nThree of its rules are awkward on purpose.\n\nA child under 15 entered under Medicine is counted there and again in Pediatrics. Department totals will not add up to the day's total. That is intended.\n\nAny department containing gyn, obs or obstet counts as female, whatever the sex field says \u2014 once, not twice.\n\nDay status is a label, not a filter. Mark a day a holiday and its patients still count in the month; only the per-active-day average leaves them out.\n\nA row can carry a mobile number and a follow-up date. Neither makes it a patient, so a stray date can never inflate a total.\n\nBulletins report dengue a month at a time. The count is kept a day at a time.\n\n141 checks run without a browser, 176 more inside one. One HTML file, about 130 KB, from a USB stick. No account, no server, no network call.\n\nhttps://drsamonline.github.io/app-opd-register/\n\n#Healthcare #DigitalHealth #PublicHealth #OpenSource #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
+ "link": "https://drsamonline.github.io/app-opd-register/",
+ "screenshot": "state/pending/app-opd-register-shot.png",
+ "keywords_used": [
+  "dengue bulletins vs daily counts"
+ ],
  "trend_shortlist": [
-  "front-of-pack nutrition labels and sugar/salt/fat thresholds",
-  "Nipah outbreak surveillance gaps, Telangana",
-  "cervical cancer screening and follow-through",
-  "addiction treatment capacity, Nasha Mukt Bharat"
+  "Bombay HC strikes down provisions letting homoeopaths practise modern medicine",
+  "WHO El Nino warning: dengue and heat illness risk in southern India (33,864 dengue cases in Oct, +44% over Sept)",
+  "Nipah surveillance advisories in neighbouring states",
+  "Magnesium supplements no magic pill for blood pressure",
+  "Papaya leaf extract platelet claims under journal review"
  ],
  "hashtags": [
   "#Healthcare",
-  "#OpenSource",
   "#DigitalHealth",
-  "#Homeopathy",
-  "#MateriaMedica",
+  "#PublicHealth",
+  "#OpenSource",
   "#ClinicalPractice",
   "#OfflineFirst",
+  "#MedicalApps",
   "#DrSohilMomin"
  ],
- "opening_device": "states a gap in the record - the Organon was never translated into English in editions two and three",
- "status": "published",
- "published_urn": "urn:li:share:7540623481927983104",
- "published_at": "2026-12-21T09:15:38+05:30"
+ "opening_device": "update-as-confession: own paperwork miscounted",
+ "status": "pending"
 }
