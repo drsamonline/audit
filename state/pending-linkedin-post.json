@@ -1,31 +1,27 @@
 {
- "repo": "app-opd-register",
- "category": "medical-health",
- "kind": "update",
- "date": "2026-12-22",
- "commentary": "OPD Register got an update this week, and it was housekeeping. It had shipped binary assets it never declared, and its test suites printed \"N/M assertions passed\", a shape my own checker could not read, so the count stayed invisible even when everything passed. Both fixed.\n\nFitting, since the app exists to count patients honestly.\n\nA child under 15 entered under Medicine is counted in Medicine and again in Pediatrics, so department totals will not add up to the day's total. That is deliberate.\n\nAny department containing gyn, obs or obstet counts as female whatever the sex field says, once rather than twice.\n\nA day marked holiday still contributes its patients to the month. Only the per-active-day average leaves it out; day status is a label, not a filter.\n\nEach row can hold a mobile number and a follow-up date; neither makes it a patient, so a stray date cannot inflate a total.\n\nBulletins report dengue a month at a time; the count is kept a day at a time.\n\n141 checks run without a browser and 176 more inside one. The app is one HTML file of about 130 KB that opens from a USB stick, with no account, no server and no network call.\n\nhttps://drsamonline.github.io/app-opd-register/\n\n#Healthcare #DigitalHealth #PublicHealth #OpenSource #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
- "link": "https://drsamonline.github.io/app-opd-register/",
- "screenshot": "state/pending/app-opd-register-shot.png",
- "keywords_used": [
-  "dengue bulletins vs daily counts"
- ],
- "trend_shortlist": [
-  "Bombay HC strikes down provisions letting homoeopaths practise modern medicine",
-  "WHO El Nino warning: dengue and heat illness risk in southern India",
-  "Nipah surveillance advisories in neighbouring states",
-  "Magnesium supplements no magic pill for blood pressure",
-  "Papaya leaf extract platelet claims under journal review"
- ],
- "hashtags": [
-  "#Healthcare",
-  "#DigitalHealth",
-  "#PublicHealth",
-  "#OpenSource",
-  "#ClinicalPractice",
-  "#OfflineFirst",
-  "#MedicalApps",
-  "#DrSohilMomin"
- ],
- "opening_device": "update-as-confession: own paperwork miscounted",
- "status": "pending"
+  "repo": "app-study",
+  "category": "mind-mental-health",
+  "kind": "update",
+  "date": "2026-12-23",
+  "commentary": "Study was updated this week: its five test suites now run on every push, instead of when a scheduled sweep remembered to run them.\n\nThe app itself is narrower than that sounds. Every card it makes from a page of your notes carries an answer that is a slice of that page - a substring, checked, zero exceptions. If a sentence cannot become a card whose answer sits inside your own text, no card is made.\n\nThe part I have to be honest about: the spec begins with reading a photograph of your notes. There is no OCR in my estate, so Study ships none, claims none, and says so on its own page. You paste the text.\n\nTwo decisions worth naming:\n\nA new card comes back in 10 minutes after \"again\" and 4 days after \"easy\". The standard algorithm puts both at one day, which is the opposite of what a first review needs.\n\nThe tutor has eight moves and a rule enforced in code that it never states the answer - each question is checked against the card before it is shown.\n\nIt is a page, a deck and a schedule on your own device. Nothing leaves it.\n\nhttps://drsamonline.github.io/app-study/\n\n#Healthcare #OpenSource #DigitalHealth #MedicalApps #OfflineFirst #ClinicalPractice #DrSohilMomin",
+  "link": "https://drsamonline.github.io/app-study/",
+  "screenshot": null,
+  "keywords_used": [],
+  "trend_shortlist": [
+    "household pesticide and chemical exposure safety",
+    "National Rare Disease Policy expanded to 68 diseases",
+    "acute respiratory and influenza-like illness burden",
+    "misleading health claims on nutritional supplements (FSSAI notices)"
+  ],
+  "hashtags": [
+    "#Healthcare",
+    "#OpenSource",
+    "#DigitalHealth",
+    "#MedicalApps",
+    "#OfflineFirst",
+    "#ClinicalPractice",
+    "#DrSohilMomin"
+  ],
+  "opening_device": "spec's own first step is the one step not built",
+  "status": "pending"
 }
