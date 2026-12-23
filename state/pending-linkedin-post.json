@@ -1,6 +1,6 @@
 {
   "repo": "app-study",
-  "category": "mind-mental-health",
+  "category": "lifestyle-wellness",
   "kind": "update",
   "date": "2026-12-23",
   "commentary": "Study was updated this week: its five test suites now run on every push, instead of when a scheduled sweep remembered to run them.\n\nThe app itself is narrower than that sounds. Every card it makes from a page of your notes carries an answer that is a slice of that page - a substring, checked, zero exceptions. If a sentence cannot become a card whose answer sits inside your own text, no card is made.\n\nThe part I have to be honest about: the spec begins with reading a photograph of your notes. There is no OCR in my estate, so Study ships none, claims none, and says so on its own page. You paste the text.\n\nTwo decisions worth naming:\n\nA new card comes back in 10 minutes after \"again\" and 4 days after \"easy\". The standard algorithm puts both at one day, which is the opposite of what a first review needs.\n\nThe tutor has eight moves and a rule enforced in code that it never states the answer - each question is checked against the card before it is shown.\n\nIt is a page, a deck and a schedule on your own device. Nothing leaves it.\n\nhttps://drsamonline.github.io/app-study/\n\n#Healthcare #OpenSource #DigitalHealth #MedicalApps #OfflineFirst #ClinicalPractice #DrSohilMomin",
@@ -23,5 +23,6 @@
     "#DrSohilMomin"
   ],
   "opening_device": "spec's own first step is the one step not built",
-  "status": "pending"
+  "status": "pending",
+  "category_note": "gate printed lifestyle-wellness from keyword counts; the app itself is a study/recall tool (attention and memory) - kept as the gate printed it"
 }
