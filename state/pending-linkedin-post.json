@@ -1,28 +1,32 @@
 {
-  "repo": "app-study",
-  "category": "lifestyle-wellness",
-  "kind": "update",
-  "date": "2026-12-23",
-  "commentary": "Study was updated this week: its five test suites now run on every push, instead of when a scheduled sweep remembered to run them.\n\nThe app itself is narrower than that sounds. Every card it makes from a page of your notes carries an answer that is a slice of that page - a substring, checked, zero exceptions. If a sentence cannot become a card whose answer sits inside your own text, no card is made.\n\nThe part I have to be honest about: the spec begins with reading a photograph of your notes. There is no OCR in my estate, so Study ships none, claims none, and says so on its own page. You paste the text.\n\nTwo decisions worth naming:\n\nA new card comes back in 10 minutes after \"again\" and 4 days after \"easy\". The standard algorithm puts both at one day, which is the opposite of what a first review needs.\n\nThe tutor has eight moves and a rule enforced in code that it never states the answer - each question is checked against the card before it is shown.\n\nIt is a page, a deck and a schedule on your own device. Nothing leaves it.\n\nhttps://drsamonline.github.io/app-study/\n\n#Healthcare #OpenSource #DigitalHealth #MedicalApps #OfflineFirst #ClinicalPractice #DrSohilMomin",
-  "link": "https://drsamonline.github.io/app-study/",
-  "screenshot": null,
-  "keywords_used": [],
-  "trend_shortlist": [
-    "household pesticide and chemical exposure safety",
-    "National Rare Disease Policy expanded to 68 diseases",
-    "acute respiratory and influenza-like illness burden",
-    "misleading health claims on nutritional supplements (FSSAI notices)"
-  ],
-  "hashtags": [
-    "#Healthcare",
-    "#OpenSource",
-    "#DigitalHealth",
-    "#MedicalApps",
-    "#OfflineFirst",
-    "#ClinicalPractice",
-    "#DrSohilMomin"
-  ],
-  "opening_device": "spec's own first step is the one step not built",
-  "status": "pending",
-  "category_note": "gate printed lifestyle-wellness from keyword counts; the app itself is a study/recall tool (attention and memory) - kept as the gate printed it"
+ "repo": "app-opd-register",
+ "category": "medical-health",
+ "kind": "update",
+ "date": "2026-12-24",
+ "commentary": "OPD Register was updated yesterday. The change is in how it is checked: every push now runs five checks against the repo, and the job installs nothing, because the suite has no dependencies.\n\nIt is a daily OPD register for clinics with more than one centre: every day of the month is on screen to type into, and counts and the daily trend move as you write.\n\nThe counting rules are written down in the app: a row is a patient when any one field is filled, and a half-typed row is still saved; any department containing gyn, obs or obstet counts as female whatever the sex column says; a child under 15 entered under Medicine counts in both Medicine and Pediatrics.\n\nHospitals have been directed to record pollution-related illness in a standard way. Whatever the code list, it starts with the diagnosis field being filled, so the dashboard counts the rows saved without one.\n\nFollow-ups due in the next 14 days sit on the dashboard with the mobile number. One HTML file, about 130 KB, opens from a USB stick: no account, no server, no network request.\n\nhttps://drsamonline.github.io/app-opd-register/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
+ "link": "https://drsamonline.github.io/app-opd-register/",
+ "screenshot": "state/pending/app-opd-register-shot.png",
+ "keywords_used": [
+  "recording pollution-related illness in OPD (diagnosis field)"
+ ],
+ "trend_shortlist": [
+  "pollution-related illness recording in hospitals with ICD codes",
+  "diabetic foot ulcer hair-follicle graft trial (120 patients)",
+  "FSSAI notices to Nestle India and Hindustan Unilever over misleading health claims",
+  "Nipah virus in Telangana (year-ender)",
+  "bird flu H5N1 alert in Dhanbad",
+  "Char Dham ECG screening: 4,625 of 13,768 tests abnormal",
+  "follow-up continuity through digital health records"
+ ],
+ "hashtags": [
+  "#Healthcare",
+  "#DigitalHealth",
+  "#OpenSource",
+  "#ClinicalPractice",
+  "#OfflineFirst",
+  "#MedicalApps",
+  "#DrSohilMomin"
+ ],
+ "opening_device": "the update is in the checking, not the app",
+ "status": "pending"
 }
