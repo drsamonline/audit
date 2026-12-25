@@ -1,29 +1,32 @@
 {
- "repo": "remedy-finder",
- "category": "medical-health",
+ "repo": "app-memory",
+ "category": "mind-mental-health",
  "kind": "rotation",
  "date": "2026-12-25",
- "commentary": "A rubric carried by one remedy cannot discriminate. So Remedy Finder keeps only the rubrics in Repertorium Publicum that carry at least two of its 297 remedies: 39,737 of them, and 9,353 carry exactly two, the sharpest material in the repertory.\n\nA repertory is not a list. It is a weighted argument: which symptoms you chose, how characteristic each one is, and how many remedies share it. All three sit on screen at once.\n\nEvery link keeps its grade 1-3 from Repertorium Publicum (2008), and every remedy monograph carries verbatim quotations from a public-domain materia medica with book and year: Boericke 1906, Allen 1916, Nash 1899.\n\nWhere it is thin, it says so. 46 of the 297 remedies have no Boericke quote and 8 have no verified source text; thermal tendency is shown for 135 and reads \"not stated\" for the rest.\n\nOne page, 947 KB. English, हिंदी and ગુજરાતી. No account, no network request; cases stay in IndexedDB, and the encrypted backup is decrypted back before it is called saved. It ranks similarity; it does not diagnose.\n\nhttps://drsamonline.github.io/remedy-finder/\n\n#Healthcare #Homeopathy #MateriaMedica #ClinicalPractice #OpenSource #OfflineFirst #MedicalApps",
- "link": "https://drsamonline.github.io/remedy-finder/",
- "screenshot": "state/pending/remedy-finder-shot.png",
- "keywords_used": [],
+ "commentary": "A UI test caught a privacy bug in Memory: the place a person typed - \"almirah, top shelf\" - was stored beside the ciphertext, not inside it. The field a searcher would use was the one field in the clear. Text and place are now one encrypted payload.\n\nMemory keeps the day: a typed note or a short clip, encrypted on the device with AES-256-GCM. The key is derived from your passphrase each time and never stored. No index on disk; search decrypts in memory when you ask. The export is ciphertext.\n\nWhat it does not do: always-listening capture or on-device transcription - no speech model exists in the project, so words are typed or the clip is kept and marked silent. No passphrase recovery: that would be a backdoor.\n\nWith the DPDP Act's consent framework in force from 13 November, health data privacy is mostly discussed as a compliance duty. In software it can be architecture: the app has no network code, so there is nothing to call it with.\n\n75 tests pass; six deliberate mutations were each caught. Windows, Android and Linux builds share the same source.\n\nhttps://drsamonline.github.io/app-memory/\n\n#DigitalHealth #OpenSource #DataPrivacy #OfflineFirst #Memory #PersonalData #DrSohilMomin",
+ "link": "https://drsamonline.github.io/app-memory/",
+ "screenshot": null,
+ "keywords_used": [
+  "health data privacy",
+  "DPDP Act consent framework"
+ ],
  "trend_shortlist": [
-  "Delhi: 2.4 lakh acute respiratory illness and influenza-like illness cases in 3 years, air pollution link unproven, chest clinics advisory",
-  "congenital syphilis: 442 babies affected, 1,941 pregnant women untreated (NACO Sankalak)",
-  "Nipah in Telangana: 7 confirmed cases, 5 deaths",
-  "TNMSC allows hospitals to buy 66 drugs locally for 30 days",
-  "UP high-risk pregnancy WhatsApp chatbot and maternal deaths",
-  "FSSAI notices to Nestle India and Hindustan Unilever over misleading health claims"
+  "Delhi: 2.4 lakh acute respiratory illness and influenza-like illness cases in 3 years; air pollution link unproven (TOI, 25 Dec)",
+  "Nipah in Telangana: 7 confirmed cases, 5 deaths; WHO risk low, no fresh cases on 24 Dec",
+  "Assam: counterfeit medicines bearing 22 brands detected; bottled water samples fail safety tests (25 Dec)",
+  "India congenital syphilis: 66.8 per lakh live births, 1,941 pregnant women untreated (NACO Sankalak, 24 Dec)",
+  "FSSAI notices to Nestle India and Hindustan Unilever over misleading health claims (25 Dec)",
+  "DPDP Act consent-manager framework in force from 13 Nov 2026; core compliance from 13 May 2027 (Express Healthcare, 23 Dec)"
  ],
  "hashtags": [
-  "#Healthcare",
-  "#Homeopathy",
-  "#MateriaMedica",
-  "#ClinicalPractice",
+  "#DigitalHealth",
   "#OpenSource",
+  "#DataPrivacy",
   "#OfflineFirst",
-  "#MedicalApps"
+  "#Memory",
+  "#PersonalData",
+  "#DrSohilMomin"
  ],
- "opening_device": "a rule about what the repertory drops (single-remedy rubrics)",
+ "opening_device": "a privacy bug a UI test caught: the typed place was stored beside the ciphertext",
  "status": "pending"
 }
