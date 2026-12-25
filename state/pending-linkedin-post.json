@@ -5,7 +5,7 @@
  "date": "2026-12-25",
  "commentary": "A UI test caught a privacy bug in Memory: the place a person typed - \"almirah, top shelf\" - was stored beside the ciphertext, not inside it. The field a searcher would use was the one field in the clear. Text and place are now one encrypted payload.\n\nMemory keeps the day: a typed note or a short clip, encrypted on the device with AES-256-GCM. The key is derived from your passphrase each time and never stored. No index on disk; search decrypts in memory when you ask. The export is ciphertext.\n\nWhat it does not do: always-listening capture or on-device transcription - no speech model exists in the project, so words are typed or the clip is kept and marked silent. No passphrase recovery: that would be a backdoor.\n\nWith the DPDP Act's consent framework in force from 13 November, health data privacy is mostly discussed as a compliance duty. In software it can be architecture: the app has no network code, so there is nothing to call it with.\n\n75 tests pass; six deliberate mutations were each caught. Windows, Android and Linux builds share the same source.\n\nhttps://drsamonline.github.io/app-memory/\n\n#DigitalHealth #OpenSource #DataPrivacy #OfflineFirst #Memory #PersonalData #DrSohilMomin",
  "link": "https://drsamonline.github.io/app-memory/",
- "screenshot": null,
+ "screenshot": "state/pending/app-memory-shot.png",
  "keywords_used": [
   "health data privacy",
   "DPDP Act consent framework"
@@ -28,5 +28,9 @@
   "#DrSohilMomin"
  ],
  "opening_device": "a privacy bug a UI test caught: the typed place was stored beside the ciphertext",
- "status": "pending"
+ "status": "published",
+ "published_urn": "urn:li:share:7542277245780983808",
+ "published_at": "2026-12-25T22:47:12+05:30",
+ "published_with_image": true,
+ "approved_in_live_turn": "2026-12-25, Dr Momin: \"post with screenshot\""
 }
