@@ -1,32 +1,29 @@
 {
- "repo": "app-opd-register",
+ "repo": "remedy-finder",
  "category": "medical-health",
- "kind": "update",
- "date": "2026-12-24",
- "commentary": "OPD Register was updated yesterday. The change is in how it is checked: every push now runs five checks against the repo, and the job installs nothing, because the suite has no dependencies.\n\nIt is a daily OPD register for clinics with more than one centre: every day of the month is on screen to type into, and counts and the daily trend move as you write.\n\nThe counting rules are written down in the app: a row is a patient when any one field is filled, and a half-typed row is still saved; any department containing gyn, obs or obstet counts as female whatever the sex column says; a child under 15 entered under Medicine counts in both Medicine and Pediatrics.\n\nHospitals have been directed to record pollution-related illness in a standard way. Whatever the code list, it starts with the diagnosis field being filled, so the dashboard counts the rows saved without one.\n\nFollow-ups due in the next 14 days sit on the dashboard with the mobile number. One HTML file, about 130 KB, opens from a USB stick: no account, no server, no network request.\n\nhttps://drsamonline.github.io/app-opd-register/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
- "link": "https://drsamonline.github.io/app-opd-register/",
- "screenshot": "state/pending/app-opd-register-shot.png",
- "keywords_used": [
-  "recording pollution-related illness in OPD (diagnosis field)"
- ],
+ "kind": "rotation",
+ "date": "2026-12-25",
+ "commentary": "A rubric carried by one remedy cannot discriminate. So Remedy Finder keeps only the rubrics in Repertorium Publicum that carry at least two of its 297 remedies: 39,737 of them, and 9,353 carry exactly two, the sharpest material in the repertory.\n\nA repertory is not a list. It is a weighted argument: which symptoms you chose, how characteristic each one is, and how many remedies share it. All three sit on screen at once.\n\nEvery link keeps its grade 1-3 from Repertorium Publicum (2008), and every remedy monograph carries verbatim quotations from a public-domain materia medica with book and year: Boericke 1906, Allen 1916, Nash 1899.\n\nWhere it is thin, it says so. 46 of the 297 remedies have no Boericke quote and 8 have no verified source text; thermal tendency is shown for 135 and reads \"not stated\" for the rest.\n\nOne page, 947 KB. English, हिंदी and ગુજરાતી. No account, no network request; cases stay in IndexedDB, and the encrypted backup is decrypted back before it is called saved. It ranks similarity; it does not diagnose.\n\nhttps://drsamonline.github.io/remedy-finder/\n\n#Healthcare #Homeopathy #MateriaMedica #ClinicalPractice #OpenSource #OfflineFirst #MedicalApps",
+ "link": "https://drsamonline.github.io/remedy-finder/",
+ "screenshot": "state/pending/remedy-finder-shot.png",
+ "keywords_used": [],
  "trend_shortlist": [
-  "pollution-related illness recording in hospitals with ICD codes",
-  "diabetic foot ulcer hair-follicle graft trial (120 patients)",
-  "FSSAI notices to Nestle India and Hindustan Unilever over misleading health claims",
-  "Nipah virus in Telangana (year-ender)",
-  "bird flu H5N1 alert in Dhanbad",
-  "Char Dham ECG screening: 4,625 of 13,768 tests abnormal",
-  "follow-up continuity through digital health records"
+  "Delhi: 2.4 lakh acute respiratory illness and influenza-like illness cases in 3 years, air pollution link unproven, chest clinics advisory",
+  "congenital syphilis: 442 babies affected, 1,941 pregnant women untreated (NACO Sankalak)",
+  "Nipah in Telangana: 7 confirmed cases, 5 deaths",
+  "TNMSC allows hospitals to buy 66 drugs locally for 30 days",
+  "UP high-risk pregnancy WhatsApp chatbot and maternal deaths",
+  "FSSAI notices to Nestle India and Hindustan Unilever over misleading health claims"
  ],
  "hashtags": [
   "#Healthcare",
-  "#DigitalHealth",
-  "#OpenSource",
+  "#Homeopathy",
+  "#MateriaMedica",
   "#ClinicalPractice",
+  "#OpenSource",
   "#OfflineFirst",
-  "#MedicalApps",
-  "#DrSohilMomin"
+  "#MedicalApps"
  ],
- "opening_device": "the update is in the checking, not the app",
+ "opening_device": "a rule about what the repertory drops (single-remedy rubrics)",
  "status": "pending"
 }
