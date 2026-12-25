@@ -39,7 +39,8 @@
   "Repertorium-Publicum",
   "whispering-body-first-aid",
   "app-attention",
-  "app-organon-reader"
+  "app-organon-reader",
+  "app-memory"
  ],
  "_published_records": {
   "hpathy-cml-case": {
@@ -218,6 +219,15 @@
    "published_at": "2026-12-21T09:15:38+05:30",
    "published_with_image": true,
    "link": "https://drsamonline.github.io/app-organon-reader/"
+  },
+  "app-memory": {
+   "repo": "app-memory",
+   "kind": "rotation",
+   "date": "2026-12-25",
+   "published_urn": "urn:li:share:7542277245780983808",
+   "published_at": "2026-12-25T22:47:12+05:30",
+   "published_with_image": true,
+   "link": "https://drsamonline.github.io/app-memory/"
   }
  },
  "_published_detail": {
@@ -248,6 +258,16 @@
    "published_at": "2026-12-21T09:15:38+05:30",
    "published_with_image": true,
    "approved_in_live_turn": "2026-12-21, Dr Momin: \"post wth ss\""
+  },
+  "app-memory": {
+   "date": "2026-12-25",
+   "kind": "rotation",
+   "category": "mind-mental-health",
+   "published_urn": "urn:li:share:7542277245780983808",
+   "published_at": "2026-12-25T22:47:12+05:30",
+   "published_with_image": true,
+   "approved_in_live_turn": "2026-12-25, Dr Momin: \"post with screenshot\"",
+   "link": "https://drsamonline.github.io/app-memory/"
   }
  }
 }
