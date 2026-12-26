@@ -40,7 +40,8 @@
   "whispering-body-first-aid",
   "app-attention",
   "app-organon-reader",
-  "app-memory"
+  "app-memory",
+  "app-opd-register"
  ],
  "_published_records": {
   "hpathy-cml-case": {
@@ -93,7 +94,7 @@
    "category": "general",
    "kind": "general",
    "date": "2026-12-13",
-   "commentary": "I keep one rule when I build a tool for a physician — mine is homoeopathic practice, but the rule travels: show the working.\n\nEvery result the calculator gives prints its formula with the reader's own numbers substituted in. BMI 23.3, weight ÷ height², 69 ÷ 1.72². Not because a doctor cannot divide. Because a number you can check is a number you can disagree with, and disagreement is how a clinical judgement gets better.\n\nThree things I refuse to leave out, all of them dull:\n\nThe record, not the form. Printing produces a clinical note — patient, age, measurements, the working in small type, a signature line. A dashboard is not a medical record.\n\nTwo cut-offs, not one. Indian and Asia-Pacific BMI limits sit beside the WHO ones, because one line drawn for one population is a quiet error for another.\n\nThe limit, named. The tamper check reports the first entry that no longer matches, and says in the same breath that it catches an edit, not someone who rewrites the whole file.\n\nRoutine care here is largely paid out of pocket, so the bill decides whether a consultation happens at all. That is why none of this asks for a subscription, a login or a signal.\n\nhttps://drsohil.freebuff.site\n\n#Healthcare #DigitalHealth #ClinicalPractice #Homeopathy #MedicalApps #OfflineFirst #HealthTech",
+   "commentary": "I keep one rule when I build a tool for a physician \u2014 mine is homoeopathic practice, but the rule travels: show the working.\n\nEvery result the calculator gives prints its formula with the reader's own numbers substituted in. BMI 23.3, weight \u00f7 height\u00b2, 69 \u00f7 1.72\u00b2. Not because a doctor cannot divide. Because a number you can check is a number you can disagree with, and disagreement is how a clinical judgement gets better.\n\nThree things I refuse to leave out, all of them dull:\n\nThe record, not the form. Printing produces a clinical note \u2014 patient, age, measurements, the working in small type, a signature line. A dashboard is not a medical record.\n\nTwo cut-offs, not one. Indian and Asia-Pacific BMI limits sit beside the WHO ones, because one line drawn for one population is a quiet error for another.\n\nThe limit, named. The tamper check reports the first entry that no longer matches, and says in the same breath that it catches an edit, not someone who rewrites the whole file.\n\nRoutine care here is largely paid out of pocket, so the bill decides whether a consultation happens at all. That is why none of this asks for a subscription, a login or a signal.\n\nhttps://drsohil.freebuff.site\n\n#Healthcare #DigitalHealth #ClinicalPractice #Homeopathy #MedicalApps #OfflineFirst #HealthTech",
    "link": "https://drsohil.freebuff.site",
    "screenshot": "state/pending/general-2026-12-13-shot.png",
    "keywords_used": [
@@ -228,6 +229,16 @@
    "published_at": "2026-12-25T22:47:12+05:30",
    "published_with_image": true,
    "link": "https://drsamonline.github.io/app-memory/"
+  },
+  "app-opd-register": {
+   "date": "2026-12-26",
+   "kind": "rotation",
+   "category": "medical-health",
+   "published_urn": "urn:li:share:7542531990932180992",
+   "published_at": "2026-12-26T15:45:00+05:30",
+   "published_with_image": true,
+   "approved_in_live_turn": "2026-12-26, Dr Momin: \"post with ss\"",
+   "link": "https://drsamonline.github.io/app-opd-register/"
   }
  },
  "_published_detail": {
@@ -268,6 +279,16 @@
    "published_with_image": true,
    "approved_in_live_turn": "2026-12-25, Dr Momin: \"post with screenshot\"",
    "link": "https://drsamonline.github.io/app-memory/"
+  },
+  "app-opd-register": {
+   "date": "2026-12-26",
+   "kind": "rotation",
+   "category": "medical-health",
+   "published_urn": "urn:li:share:7542531990932180992",
+   "published_at": "2026-12-26T15:45:00+05:30",
+   "published_with_image": true,
+   "approved_in_live_turn": "2026-12-26, Dr Momin: \"post with ss\"",
+   "link": "https://drsamonline.github.io/app-opd-register/"
   }
  }
 }
