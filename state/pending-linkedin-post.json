@@ -1,35 +1,30 @@
 {
- "repo": "app-opd-register",
- "category": "medical-health",
- "kind": "rotation",
- "date": "2026-12-26",
- "commentary": "An OPD register runs on four counting rules, and every one of them is arguable.\n\nGynecology is female-only: a department containing gyn, obs or obstet counts as female whatever the sex column says, counted once, not twice. Under 15 counts in Pediatrics too. A row becomes a patient when any one field is filled; a half-typed row is still saved. Day status is a label, not a filter: a holiday leaves the per-active-day average, but its patients still count in the month's total.\n\nAll four sit inside the app, because a report nobody can explain is worse than no report. The reading panel counts rows saved without a diagnosis; tapping it shows only those days.\n\nThe Union Health Ministry this month asked stem cell clinics to maintain clinical records for every patient treated. Easier to produce when it is one page: month calendar, department splits, follow-ups due in 14 days, print for the file, Excel for the desk. It lives in the browser, makes no network call, needs no account; a 130 KB HTML file opens from a USB stick.\n\nhttps://drsamonline.github.io/app-opd-register/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #MedicalApps #OfflineFirst #PatientRecords #DrSohilMomin",
- "link": "https://drsamonline.github.io/app-opd-register/",
- "screenshot": "state/pending/app-opd-register-shot.png",
- "keywords_used": [
-  "clinical records"
- ],
+ "repo": null,
+ "category": "general",
+ "kind": "general",
+ "date": "2026-12-27",
+ "commentary": "Sepia sinks away from sympathy.\n\nThat is the shortest line in a paper I published in Hpathy this June, on the mollusc remedy group. Eight remedies, one shared picture: Sepia, Murex, Helix tosta, Helix aspersa, Ostrea, Cypraea, Pecten, Mytilus. A soft-bodied animal that withdraws into a shell when threatened. The paper offers that as a metaphor for a patient who feels exposed and pulls back, and it stays a metaphor. A shell is not a diagnosis.\n\nThe sharpest part is the edge between remedies. Sepia is indifferent to loved ones and worse from consolation. Pulsatilla, close to it on a repertory page, wants the sympathy instead. One question, does consolation help or hurt, separates more cases than a long symptom list.\n\nEach remedy gets one line to hold it: \"Ostrea lacks strength despite nourishment.\" \"Cypraea hides within the shell of criticism.\" A mnemonic is for remembering, not for prescribing.\n\nHpathy, June 2026.\n\nhttps://drsohil.freebuff.site\n\n#Healthcare #Homeopathy #MateriaMedica #ClinicalPractice #MedicalEducation #MedicalWriting #DrSohilMomin",
+ "link": "https://drsohil.freebuff.site",
+ "screenshot": null,
+ "keywords_used": [],
  "trend_shortlist": [
-  "Nipah virus, Telangana: 7 confirmed cases and 5 deaths; WHO assesses regional risk as low (WHO SEARO, 19 Dec 2026)",
-  "National Policy for Rare Diseases expanded from 63 to 68 conditions (The Hindu, 22 Dec 2026)",
-  "Union Health Ministry asks stem cell clinics treating autism to register patients and maintain clinical records (Indian Express, 10 Dec 2026)",
-  "India 2026 health year: TB elimination target missed; dengue and Nipah surveillance (The Hindu, 21-22 Dec 2026)",
-  "Obesity drugs: semaglutide generics and retatrutide trial results (India Today, 22 Dec 2026)"
+  "Kyasanur Forest Disease (monkey fever), Karnataka: first suspected death in Shivamogga district; 26 cases, 8 newly detected (ABP Live, 27 Dec 2026)",
+  "Telangana Nipah: no new cases; 7 positive so far, 651 of 658 samples negative (Daily Pinnacle, 26 Dec 2026)",
+  "Telangana winter fever surge: viral fever, dengue, chikungunya and typhoid up; Govt Fever Hospital OPD about 500 a day (Times of India, 27 Dec 2026)",
+  "Drugs Consultative Committee recommends revising drug promotion and marketing guidelines; 3,012 of 1,41,322 samples failed quality tests in 2025-26, 283 spurious (The Tribune; New Indian Express, 27 Dec 2026)",
+  "India missed its 2025 TB elimination target and the 2026 measles-rubella goal looks unlikely (The Hindu Health Matters, 27 Dec 2026)",
+  "FSSAI notices to Nestle India and Hindustan Unilever over nutrition-supplement claims (27 Dec 2026)",
+  "Google Trends India 27 Dec 2026: cricket, NEET, weather, banking cyber attacks - no in-scope health topic"
  ],
  "hashtags": [
   "#Healthcare",
-  "#DigitalHealth",
-  "#OpenSource",
+  "#Homeopathy",
+  "#MateriaMedica",
   "#ClinicalPractice",
-  "#MedicalApps",
-  "#OfflineFirst",
-  "#PatientRecords",
+  "#MedicalEducation",
+  "#MedicalWriting",
   "#DrSohilMomin"
  ],
- "opening_device": "four written counting rules of an OPD register, presented as arguable decisions",
- "status": "published",
- "published_urn": "urn:li:share:7542531990932180992",
- "published_at": "2026-12-26T15:45:00+05:30",
- "published_with_image": true,
- "approved_in_live_turn": "2026-12-26, Dr Momin: \"post with ss\""
+ "opening_device": "opens on a one-line remedy mnemonic from his own June Hpathy paper, then the rule that a metaphor is not a diagnosis",
+ "status": "pending"
 }
