@@ -1,30 +1,31 @@
 {
- "repo": null,
- "category": "general",
- "kind": "general",
- "date": "2026-12-27",
- "commentary": "Sepia sinks away from sympathy.\n\nThat is the shortest line in a paper I published in Hpathy this June, on the mollusc remedy group. Eight remedies, one shared picture: Sepia, Murex, Helix tosta, Helix aspersa, Ostrea, Cypraea, Pecten, Mytilus. A soft-bodied animal that withdraws into a shell when threatened. The paper offers that as a metaphor for a patient who feels exposed and pulls back, and it stays a metaphor. A shell is not a diagnosis.\n\nThe sharpest part is the edge between remedies. Sepia is indifferent to loved ones and worse from consolation. Pulsatilla, close to it on a repertory page, wants the sympathy instead. One question, does consolation help or hurt, separates more cases than a long symptom list.\n\nEach remedy gets one line to hold it: \"Ostrea lacks strength despite nourishment.\" \"Cypraea hides within the shell of criticism.\" A mnemonic is for remembering, not for prescribing.\n\nHpathy, June 2026.\n\nhttps://drsohil.freebuff.site\n\n#Healthcare #Homeopathy #MateriaMedica #ClinicalPractice #MedicalEducation #MedicalWriting #DrSohilMomin",
- "link": "https://drsohil.freebuff.site",
- "screenshot": null,
- "keywords_used": [],
+ "repo": "remedy-relationship-explorer",
+ "category": "medical-health",
+ "kind": "rotation",
+ "date": "2026-12-28",
+ "commentary": "Four remedy pairs in this dataset are named by all four books it comes from.\n\nCarbolicum acidum and Arsenicum album. Phosphoricum acidum and Phosphorus. Rheum and Chamomilla. Sarsaparilla and Sepia.\n\nThe first three the books offer only as comparisons. The fourth, Sarsaparilla and Sepia, all four call complementary - Boericke 1927, Clarke 1900, Hering 1879, Allen 1898, all public domain.\n\nRemedy Relationship Explorer reads the \"Relations\" sections of those four books, OCR'd and merged into one graph. Every link keeps its source: a small B, C, H or A on the chip, so you can see when a relationship rests on one author's word. A toggle called \"corroborated only\" keeps just the links two or more books agree on.\n\nThe reported draft rules on misleading health claims turn on the same question a repertory page asks: who says so. Here the answer sits beside every link.\n\nOne HTML file, offline, no accounts, no telemetry. For study and reference; check the printed books.\n\nhttps://drsamonline.github.io/remedy-relationship-explorer/\n\n#Healthcare #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #MedicalApps #OpenSource",
+ "link": "https://drsamonline.github.io/remedy-relationship-explorer/",
+ "screenshot": "state/pending/remedy-relationship-explorer-shot.png",
+ "keywords_used": [
+  "misleading health claims"
+ ],
  "trend_shortlist": [
-  "Kyasanur Forest Disease (monkey fever), Karnataka: first suspected death in Shivamogga district; 26 cases, 8 newly detected (ABP Live, 27 Dec 2026)",
-  "Telangana Nipah: no new cases; 7 positive so far, 651 of 658 samples negative (Daily Pinnacle, 26 Dec 2026)",
-  "Telangana winter fever surge: viral fever, dengue, chikungunya and typhoid up; Govt Fever Hospital OPD about 500 a day (Times of India, 27 Dec 2026)",
-  "Drugs Consultative Committee recommends revising drug promotion and marketing guidelines; 3,012 of 1,41,322 samples failed quality tests in 2025-26, 283 spurious (The Tribune; New Indian Express, 27 Dec 2026)",
-  "India missed its 2025 TB elimination target and the 2026 measles-rubella goal looks unlikely (The Hindu Health Matters, 27 Dec 2026)",
-  "FSSAI notices to Nestle India and Hindustan Unilever over nutrition-supplement claims (27 Dec 2026)",
-  "Google Trends India 27 Dec 2026: cricket, NEET, weather, banking cyber attacks - no in-scope health topic"
+  "Draft rules on misleading health product ads: CDSCO framework would curb claims like 'safest', '100% effective', 'No. 1' (Mint, 28 Dec 2026)",
+  "KGMU study: 13 of 14 piped oxygen plants defunct at rural UP community health centres (Times of India, 28 Dec 2026)",
+  "Telangana Nipah: no fresh cases for 15 days; 7 confirmed, 5 deaths (Deccan Chronicle, 28 Dec 2026)",
+  "IMA says generics prescribing needs batch quality guarantee; about 98% of medicine batches never lab-tested (Times of India, 28 Dec 2026)",
+  "India missed its 2025 TB elimination target and looks short of the 2026 measles-rubella goal (The Hindu Health Matters, 28 Dec 2026)",
+  "Google Trends India 28 Dec 2026: weather, cricket, bank cyber attack, astrology - no in-scope health topic"
  ],
  "hashtags": [
   "#Healthcare",
   "#Homeopathy",
   "#MateriaMedica",
   "#ClinicalPractice",
-  "#MedicalEducation",
-  "#MedicalWriting",
-  "#DrSohilMomin"
+  "#OfflineFirst",
+  "#MedicalApps",
+  "#OpenSource"
  ],
- "opening_device": "opens on a one-line remedy mnemonic from his own June Hpathy paper, then the rule that a metaphor is not a diagnosis",
+ "opening_device": "opens on the four remedy pairs all four source books name (three compare, one complementary)",
  "status": "pending"
 }
