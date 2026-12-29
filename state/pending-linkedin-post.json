@@ -1,31 +1,28 @@
 {
- "repo": "remedy-relationship-explorer",
- "category": "medical-health",
+ "repo": "app-decay",
+ "category": "mind-mental-health",
  "kind": "rotation",
- "date": "2026-12-28",
- "commentary": "Four remedy pairs in this dataset are named by all four books it comes from.\n\nCarbolicum acidum and Arsenicum album. Phosphoricum acidum and Phosphorus. Rheum and Chamomilla. Sarsaparilla and Sepia.\n\nThe first three the books offer only as comparisons. The fourth, Sarsaparilla and Sepia, all four call complementary - Boericke 1927, Clarke 1900, Hering 1879, Allen 1898, all public domain.\n\nRemedy Relationship Explorer reads the \"Relations\" sections of those four books, OCR'd and merged into one graph. Every link keeps its source: a small B, C, H or A on the chip, so you can see when a relationship rests on one author's word. A toggle called \"corroborated only\" keeps just the links two or more books agree on.\n\nThe reported draft rules on misleading health claims turn on the same question a repertory page asks: who says so. Here the answer sits beside every link.\n\nOne HTML file, offline, no accounts, no telemetry. For study and reference; check the printed books.\n\nhttps://drsamonline.github.io/remedy-relationship-explorer/\n\n#Healthcare #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #MedicalApps #OpenSource",
- "link": "https://drsamonline.github.io/remedy-relationship-explorer/",
- "screenshot": "state/pending/remedy-relationship-explorer-shot.png",
- "keywords_used": [
-  "misleading health claims"
- ],
+ "date": "2026-12-29",
+ "commentary": "A note in Decay carries a score from 0 to 100, and only three things move it: how recently you touched it, how many times you reopened it, how many links you wrote yourself. Nothing else. Below 45 a note is fading. Below 20 it is soil.\n\nSoil is not a bin. A word that occurs only in a composted note still finds it, and re-seeding brings that note back with its links intact. The rot never deletes anything, because a soil you cannot search would be a lie.\n\nTwo choices I will defend. Reopening is the attention signal - not scrolling, not hovering. An open is a decision. And every link is one you made: there is no embedding model in this house, so I did not ship a similarity guess and call it inference.\n\nA note that is firing cannot even be reopened - locked from being worked on, taken literally.\n\n132 tests, 0 failed; mutation-tested five ways on 25 November, and each fault turned the suite red.\n\nIt is one page, and it runs offline. Nothing leaves the device.\n\nhttps://drsamonline.github.io/app-decay/\n\n#Healthcare #DigitalHealth #OpenSource #MentalHealth #OfflineFirst #Attention #DrSohilMomin",
+ "link": "https://drsamonline.github.io/app-decay/",
+ "screenshot": null,
+ "keywords_used": [],
  "trend_shortlist": [
-  "Draft rules on misleading health product ads: CDSCO framework would curb claims like 'safest', '100% effective', 'No. 1' (Mint, 28 Dec 2026)",
-  "KGMU study: 13 of 14 piped oxygen plants defunct at rural UP community health centres (Times of India, 28 Dec 2026)",
-  "Telangana Nipah: no fresh cases for 15 days; 7 confirmed, 5 deaths (Deccan Chronicle, 28 Dec 2026)",
-  "IMA says generics prescribing needs batch quality guarantee; about 98% of medicine batches never lab-tested (Times of India, 28 Dec 2026)",
-  "India missed its 2025 TB elimination target and looks short of the 2026 measles-rubella goal (The Hindu Health Matters, 28 Dec 2026)",
-  "Google Trends India 28 Dec 2026: weather, cricket, bank cyber attack, astrology - no in-scope health topic"
+  "New Covid variant PJ.2.1 under WHO monitoring; experts advise vigilance not panic for India (India Today, 29 Dec 2026)",
+  "35 medicines and healthcare products fail quality tests in Maharashtra; diabetes and BP drugs among them (CNBC-TV18, 29 Dec 2026)",
+  "Winter heart syndrome: Kolkata hospitals report a spurt in cardiac admissions as temperatures fall (Times of India, 29 Dec 2026)",
+  "India's psychiatrist shortage: about one psychiatrist per 1.33 lakh people (Healthcare Reporter, 28 Dec 2026)",
+  "Karnataka suspected monkey fever (KFD) death with 26 cases in Shivamogga; AP Nipah scare ruled out (ETHealthworld, 29 Dec 2026)"
  ],
  "hashtags": [
   "#Healthcare",
-  "#Homeopathy",
-  "#MateriaMedica",
-  "#ClinicalPractice",
+  "#DigitalHealth",
+  "#OpenSource",
+  "#MentalHealth",
   "#OfflineFirst",
-  "#MedicalApps",
-  "#OpenSource"
+  "#Attention",
+  "#DrSohilMomin"
  ],
- "opening_device": "opens on the four remedy pairs all four source books name (three compare, one complementary)",
+ "opening_device": "opens on the three-input vitality score and the two thresholds (45 fading, 20 soil)",
  "status": "pending"
 }
