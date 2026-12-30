@@ -1,53 +1,53 @@
 {
- "checked_at": "2026-12-29T11:44:06.591539+00:00",
+ "checked_at": "2026-12-30T11:19:46.862334+00:00",
  "verdict": "degraded",
  "schedules": [
   {
    "repo": "All4ONE",
    "workflow": "python-lint.yml",
-   "state": "ok",
-   "conclusion": "success",
-   "age_hours": 165.1,
+   "state": "failing",
+   "conclusion": "failure",
+   "age_hours": 19.1,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/All4ONE/actions/runs/51084043827"
+   "run_url": "https://github.com/drsamonline/All4ONE/actions/runs/52561555403"
   },
   {
    "repo": "GENTOOL",
    "workflow": "fuzz.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 0.7,
+   "age_hours": 0.5,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/GENTOOL/actions/runs/52506871050"
+   "run_url": "https://github.com/drsamonline/GENTOOL/actions/runs/52734201660"
   },
   {
    "repo": "GENTOOL",
    "workflow": "python-lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 143.8,
+   "age_hours": 19.9,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/GENTOOL/actions/runs/51326526360"
+   "run_url": "https://github.com/drsamonline/GENTOOL/actions/runs/52552066818"
   },
   {
    "repo": "HMS",
    "workflow": "python-lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 11.1,
+   "age_hours": 10.6,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/HMS/actions/runs/52418723879"
+   "run_url": "https://github.com/drsamonline/HMS/actions/runs/52647994762"
   },
   {
    "repo": "INDIA",
    "workflow": "sweep.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 25.0,
+   "age_hours": 48.6,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/INDIA/actions/runs/52278566362"
@@ -57,17 +57,17 @@
    "workflow": "kiln.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 0.9,
+   "age_hours": 22.6,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/KILN/actions/runs/52504348039"
+   "run_url": "https://github.com/drsamonline/KILN/actions/runs/52523252050"
   },
   {
    "repo": "LARGE_GLOBE",
    "workflow": "check.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 22.9,
+   "age_hours": 46.5,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/LARGE_GLOBE/actions/runs/52298323540"
@@ -77,17 +77,17 @@
    "workflow": "blog.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 168.3,
+   "age_hours": 23.0,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/Matneo/actions/runs/51045360022"
+   "run_url": "https://github.com/drsamonline/Matneo/actions/runs/52519543187"
   },
   {
    "repo": "Matneo",
    "workflow": "book-covers.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 632.3,
+   "age_hours": 655.9,
    "max_age_hours": 744,
    "cadence_days": 30,
    "run_url": "https://github.com/drsamonline/Matneo/actions/runs/47027502841"
@@ -97,7 +97,7 @@
    "workflow": "store-images.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 309.8,
+   "age_hours": 333.4,
    "max_age_hours": 384,
    "cadence_days": 15,
    "run_url": "https://github.com/drsamonline/Matneo/actions/runs/49812741605"
@@ -107,17 +107,17 @@
    "workflow": "store.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 167.9,
+   "age_hours": 22.5,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/Matneo/actions/runs/51049728259"
+   "run_url": "https://github.com/drsamonline/Matneo/actions/runs/52524081274"
   },
   {
    "repo": "MyChrome",
    "workflow": "health.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 24.1,
+   "age_hours": 47.7,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/MyChrome/actions/runs/52286981189"
@@ -127,7 +127,7 @@
    "workflow": "bench.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 24.9,
+   "age_hours": 48.4,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/NEO/actions/runs/52279775349"
@@ -137,17 +137,17 @@
    "workflow": "fuzz.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 0.3,
+   "age_hours": 3.8,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/NEO/actions/runs/52510944370"
+   "run_url": "https://github.com/drsamonline/NEO/actions/runs/52703551382"
   },
   {
    "repo": "NEO",
    "workflow": "mutants.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 71.2,
+   "age_hours": 94.8,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/NEO/actions/runs/51948042899"
@@ -157,27 +157,27 @@
    "workflow": "security.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 0.3,
+   "age_hours": 3.8,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/NEO/actions/runs/52510944389"
+   "run_url": "https://github.com/drsamonline/NEO/actions/runs/52703551548"
   },
   {
    "repo": "Nived",
    "workflow": "data.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 7.9,
+   "age_hours": 3.8,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/Nived/actions/runs/52443875392"
+   "run_url": "https://github.com/drsamonline/Nived/actions/runs/52703310035"
   },
   {
    "repo": "UniRep",
    "workflow": "links.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 19.7,
+   "age_hours": 43.3,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/UniRep/actions/runs/52332542628"
@@ -187,7 +187,7 @@
    "workflow": "live.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 24.7,
+   "age_hours": 48.3,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/a2z/actions/runs/52281394340"
@@ -197,7 +197,7 @@
    "workflow": "kit-tests.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 143.7,
+   "age_hours": 167.3,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/app-builder/actions/runs/51327516621"
@@ -207,17 +207,17 @@
    "workflow": "python-lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 165.1,
+   "age_hours": 19.9,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/app-builder/actions/runs/51084412916"
+   "run_url": "https://github.com/drsamonline/app-builder/actions/runs/52552374718"
   },
   {
    "repo": "audit",
    "workflow": "contrast.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 21.1,
+   "age_hours": 44.7,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/audit/actions/runs/52317426152"
@@ -228,14 +228,14 @@
    "state": "running",
    "conclusion": "in_progress",
    "age_hours": 0,
-   "run_url": "https://github.com/drsamonline/audit/actions/runs/52513390975"
+   "run_url": "https://github.com/drsamonline/audit/actions/runs/52739109497"
   },
   {
    "repo": "audit",
    "workflow": "licence-check.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 23.5,
+   "age_hours": 47.0,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/audit/actions/runs/52293106528"
@@ -245,17 +245,17 @@
    "workflow": "python-lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 165.1,
+   "age_hours": 19.9,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/audit/actions/runs/51084343272"
+   "run_url": "https://github.com/drsamonline/audit/actions/runs/52552204640"
   },
   {
    "repo": "compfactory",
    "workflow": "dispatch-sync.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 23.0,
+   "age_hours": 46.6,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/compfactory/actions/runs/52297639635"
@@ -265,17 +265,17 @@
    "workflow": "scan.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 163.6,
+   "age_hours": 18.6,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/control-panel/actions/runs/51104718914"
+   "run_url": "https://github.com/drsamonline/control-panel/actions/runs/52567015480"
   },
   {
    "repo": "corpus-extendum",
    "workflow": "scan.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 24.7,
+   "age_hours": 48.3,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/corpus-extendum/actions/runs/52280765950"
@@ -285,7 +285,7 @@
    "workflow": "loc.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 144.1,
+   "age_hours": 167.7,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/dashboard/actions/runs/51322582087"
@@ -295,7 +295,7 @@
    "workflow": "refresh.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 0.1,
+   "age_hours": 23.7,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/dashboard/actions/runs/52512742281"
@@ -305,47 +305,47 @@
    "workflow": "metrics.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 168.1,
+   "age_hours": 22.8,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/drsamonline/actions/runs/51047685530"
+   "run_url": "https://github.com/drsamonline/drsamonline/actions/runs/52521539147"
   },
   {
    "repo": "drsamonline",
    "workflow": "snake.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 22.4,
+   "age_hours": 22.6,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/drsamonline/actions/runs/52303696020"
+   "run_url": "https://github.com/drsamonline/drsamonline/actions/runs/52523495550"
   },
   {
    "repo": "drsamonline",
    "workflow": "update-profile.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 0.5,
+   "age_hours": 0.4,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/drsamonline/actions/runs/52508745342"
+   "run_url": "https://github.com/drsamonline/drsamonline/actions/runs/52734978361"
   },
   {
    "repo": "drsamonline.github.io",
    "workflow": "refresh-hub.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 4.1,
+   "age_hours": 4.2,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/drsamonline.github.io/actions/runs/52474277320"
+   "run_url": "https://github.com/drsamonline/drsamonline.github.io/actions/runs/52700248791"
   },
   {
    "repo": "drsohil-site",
    "workflow": "check-figures.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 19.9,
+   "age_hours": 43.5,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/drsohil-site/actions/runs/52330383828"
@@ -355,7 +355,7 @@
    "workflow": "backup-all.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 26.2,
+   "age_hours": 49.8,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/dumps/actions/runs/52266901593"
@@ -365,7 +365,7 @@
    "workflow": "adopt.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 22.9,
+   "age_hours": 46.5,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52298089999"
@@ -375,7 +375,7 @@
    "workflow": "app-deliver.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 21.8,
+   "age_hours": 45.4,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52309704982"
@@ -385,7 +385,7 @@
    "workflow": "audit.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 23.2,
+   "age_hours": 46.8,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52296023992"
@@ -395,7 +395,7 @@
    "workflow": "backlog-status.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 21.7,
+   "age_hours": 45.3,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52310297442"
@@ -405,37 +405,37 @@
    "workflow": "code-compression.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 164.9,
+   "age_hours": 19.7,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/51087132899"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52554416762"
   },
   {
    "repo": "forge",
    "workflow": "contrast.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 21.2,
+   "age_hours": 21.6,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/52315867365"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52532992618"
   },
   {
    "repo": "forge",
    "workflow": "credential-guard.yml",
-   "state": "failing",
-   "conclusion": "failure",
-   "age_hours": 165.5,
+   "state": "ok",
+   "conclusion": "success",
+   "age_hours": 20.2,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/51079801700"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52549172333"
   },
   {
    "repo": "forge",
    "workflow": "dumps-dedupe.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 21.5,
+   "age_hours": 45.1,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52313121002"
@@ -445,7 +445,7 @@
    "workflow": "health.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 22.4,
+   "age_hours": 46.0,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52303864067"
@@ -455,7 +455,7 @@
    "workflow": "heartbeat.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 18.5,
+   "age_hours": 42.1,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52345634809"
@@ -465,17 +465,17 @@
    "workflow": "keygen-secret-scan.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 164.7,
+   "age_hours": 19.5,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/51089557051"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52556336707"
   },
   {
    "repo": "forge",
    "workflow": "kit-audit.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 19.8,
+   "age_hours": 43.4,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52331425130"
@@ -485,7 +485,7 @@
    "workflow": "licence.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 144.7,
+   "age_hours": 168.3,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/51315866393"
@@ -495,57 +495,57 @@
    "workflow": "lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 5.0,
+   "age_hours": 4.6,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/52466537459"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52696784523"
   },
   {
    "repo": "forge",
    "workflow": "page-surfaces.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 22.0,
+   "age_hours": 22.3,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/52307118773"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52526576499"
   },
   {
    "repo": "forge",
    "workflow": "python-lint.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 5.0,
+   "age_hours": 4.6,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/52466537447"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52696784451"
   },
   {
    "repo": "forge",
    "workflow": "queue-sync.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 0.2,
+   "age_hours": 0.1,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/52511828645"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52738050993"
   },
   {
    "repo": "forge",
    "workflow": "readme-visuals.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 22.1,
+   "age_hours": 22.3,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/52306528606"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52525762256"
   },
   {
    "repo": "forge",
    "workflow": "repo-learning.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 18.3,
+   "age_hours": 41.9,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52347011136"
@@ -555,17 +555,17 @@
    "workflow": "secret-scan.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 4.9,
+   "age_hours": 4.6,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/52467318826"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52697257694"
   },
   {
    "repo": "forge",
    "workflow": "self-diagnose.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 140.2,
+   "age_hours": 163.8,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/51369412783"
@@ -575,7 +575,7 @@
    "workflow": "self-heal.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 131.1,
+   "age_hours": 154.6,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/51475252675"
@@ -585,7 +585,7 @@
    "workflow": "self-update.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 16.1,
+   "age_hours": 39.7,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52370808659"
@@ -595,7 +595,7 @@
    "workflow": "sweep-drift.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 21.2,
+   "age_hours": 44.8,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/forge/actions/runs/52315631916"
@@ -605,30 +605,30 @@
    "workflow": "topics.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 20.9,
+   "age_hours": 21.4,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/52319250398"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52535890397"
   },
   {
    "repo": "forge",
    "workflow": "typos.yml",
    "state": "failing",
    "conclusion": "failure",
-   "age_hours": 4.9,
+   "age_hours": 4.6,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/forge/actions/runs/52467318762"
+   "run_url": "https://github.com/drsamonline/forge/actions/runs/52697257705"
   },
   {
    "repo": "heavenzip",
    "workflow": "sync-binaries.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 21.2,
+   "age_hours": 21.6,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/heavenzip/actions/runs/52316170441"
+   "run_url": "https://github.com/drsamonline/heavenzip/actions/runs/52533139210"
   },
   {
    "repo": "iamsingle-sfwa-directory",
@@ -647,20 +647,20 @@
    "workflow": "python-lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 105.1,
+   "age_hours": 14.4,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/knowledge/actions/runs/51710395276"
+   "run_url": "https://github.com/drsamonline/knowledge/actions/runs/52611671983"
   },
   {
    "repo": "knowledge",
    "workflow": "refresh.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 167.7,
+   "age_hours": 22.3,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/knowledge/actions/runs/51051744028"
+   "run_url": "https://github.com/drsamonline/knowledge/actions/runs/52525665808"
   },
   {
    "repo": "kosh",
@@ -670,34 +670,34 @@
    "age_hours": 0.1,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/kosh/actions/runs/52512321126"
+   "run_url": "https://github.com/drsamonline/kosh/actions/runs/52738252390"
   },
   {
    "repo": "kosh",
    "workflow": "python-lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 165.2,
+   "age_hours": 19.9,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/kosh/actions/runs/51083484425"
+   "run_url": "https://github.com/drsamonline/kosh/actions/runs/52551659374"
   },
   {
    "repo": "lexora",
    "workflow": "python-lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 23.0,
+   "age_hours": 19.9,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/lexora/actions/runs/52297658126"
+   "run_url": "https://github.com/drsamonline/lexora/actions/runs/52551695385"
   },
   {
    "repo": "lm-kit",
    "workflow": "corpus.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 25.0,
+   "age_hours": 48.6,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/lm-kit/actions/runs/52278382531"
@@ -713,37 +713,37 @@
    "workflow": "python-lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 165.1,
+   "age_hours": 19.9,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/pico/actions/runs/51084492171"
+   "run_url": "https://github.com/drsamonline/pico/actions/runs/52552463565"
   },
   {
    "repo": "profile-kit",
    "workflow": "python-lint.yml",
-   "state": "ok",
-   "conclusion": "success",
-   "age_hours": 154.9,
+   "state": "failing",
+   "conclusion": "failure",
+   "age_hours": 20.0,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/profile-kit/actions/runs/51212598076"
+   "run_url": "https://github.com/drsamonline/profile-kit/actions/runs/52551500221"
   },
   {
    "repo": "registry",
    "workflow": "python-lint.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 165.2,
+   "age_hours": 20.0,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/registry/actions/runs/51083142853"
+   "run_url": "https://github.com/drsamonline/registry/actions/runs/52551501924"
   },
   {
    "repo": "registry",
    "workflow": "refresh.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 22.1,
+   "age_hours": 45.7,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/registry/actions/runs/52306604839"
@@ -753,7 +753,7 @@
    "workflow": "refresh.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 23.9,
+   "age_hours": 47.5,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/skills/actions/runs/52288686219"
@@ -763,17 +763,17 @@
    "workflow": "codeql.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 0.5,
+   "age_hours": 20.7,
    "max_age_hours": 192,
    "cadence_days": 7,
-   "run_url": "https://github.com/drsamonline/smlz/actions/runs/52508158567"
+   "run_url": "https://github.com/drsamonline/smlz/actions/runs/52542933953"
   },
   {
    "repo": "smlz",
    "workflow": "links.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 22.0,
+   "age_hours": 45.6,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/smlz/actions/runs/52307203017"
@@ -783,7 +783,7 @@
    "workflow": "perf.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 18.1,
+   "age_hours": 41.7,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/smlz/actions/runs/52349775889"
@@ -793,7 +793,7 @@
    "workflow": "ratio.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 18.5,
+   "age_hours": 42.1,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/smlz/actions/runs/52345282327"
@@ -801,19 +801,19 @@
   {
    "repo": "smlz",
    "workflow": "smoke.yml",
-   "state": "ok",
-   "conclusion": "success",
-   "age_hours": 0.6,
+   "state": "failing",
+   "conclusion": "failure",
+   "age_hours": 20.1,
    "max_age_hours": 48,
    "cadence_days": 1,
-   "run_url": "https://github.com/drsamonline/smlz/actions/runs/52507810649"
+   "run_url": "https://github.com/drsamonline/smlz/actions/runs/52549313854"
   },
   {
    "repo": "ziptastic",
    "workflow": "vendor-check.yml",
    "state": "ok",
    "conclusion": "success",
-   "age_hours": 22.7,
+   "age_hours": 46.2,
    "max_age_hours": 192,
    "cadence_days": 7,
    "run_url": "https://github.com/drsamonline/ziptastic/actions/runs/52300911726"
@@ -871,6 +871,15 @@
    "detail": "the latest release carries no files; the binaries are on v1.0.0, so every /releases/latest/download link 404s",
    "conclusion": "the latest release carries no files; the binaries are on v1.0.0, so every /releases/latest/download link 404s",
    "state": "failing"
+  },
+  {
+   "repo": "smlz",
+   "workflow": "releases/latest/download",
+   "latest": "v1.34.4",
+   "assets_live_on": "app-latest",
+   "detail": "the latest release carries no files; the binaries are on app-latest, so every /releases/latest/download link 404s",
+   "conclusion": "the latest release carries no files; the binaries are on app-latest, so every /releases/latest/download link 404s",
+   "state": "failing"
   }
  ],
  "generated": [
@@ -878,35 +887,35 @@
    "repo": "dashboard",
    "path": "data.json",
    "state": "ok",
-   "age_hours": 0.1,
+   "age_hours": 23.6,
    "max_age_hours": 192
   },
   {
    "repo": "control-panel",
    "path": "docs/inventory.json",
    "state": "ok",
-   "age_hours": 163.6,
+   "age_hours": 18.5,
    "max_age_hours": 192
   },
   {
    "repo": "drsamonline.github.io",
    "path": "repos.json",
    "state": "ok",
-   "age_hours": 4.1,
+   "age_hours": 4.2,
    "max_age_hours": 408
   },
   {
    "repo": "Matneo",
    "path": "docs/data/posts.json",
    "state": "ok",
-   "age_hours": 168.3,
+   "age_hours": 23.0,
    "max_age_hours": 192
   },
   {
    "repo": "drsamonline.github.io",
    "path": "kits/index.html",
    "state": "ok",
-   "age_hours": 1171.2,
+   "age_hours": 1194.7,
    "max_age_hours": 1440
   }
  ],
