@@ -3,7 +3,7 @@
  "category": "medical-health",
  "kind": "update",
  "date": "2026-12-30",
- "commentary": "A small update to Skin-Case Tracker went out last night.\n\nTwo things changed. The five automated checks now run on every change, not only when someone remembers to sweep. And the two badges that fetched live numbers from GitHub are gone - four counters are drawn inside the page itself. Nothing on the page calls out to a server now.\n\nIt is the HHMS dashboard from my book The Skin Is a Liar: History, Habits, Mapping, Symptoms. One entry a day - severity, the day's habits, five symptom groups scored 0 to 10 - plus a flare log asking about the last 48 hours of food, cycle, stress and sleep.\n\nIt reads a case as a pattern, not a snapshot: a lead-and-lag view between skin and symptoms, a colour-blind-safe heat map, seven organ-skin axes, an audit at 30, 60 and 90 days. It records; it does not diagnose. Reading the pattern is the clinician's job.\n\nClinics are reporting skin damage from steroid cream misuse. For a case like that the record has to belong to the patient: in their own browser, no account, exportable as JSON with the photos.\n\nhttps://drsamonline.github.io/skin-case-tracker/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #OfflineFirst #SkinHealth #DrSohilMomin",
+ "commentary": "Skin-Case Tracker got a small update last night.\n\nThe five automated checks now run on every change, not only when someone remembers to sweep. I also took out the two badges that fetched live numbers from GitHub; four counters are drawn inside the page instead, so nothing on the page calls out to a server.\n\nThe app is the HHMS dashboard from my book The Skin Is a Liar: History, Habits, Mapping, Symptoms. One entry a day - severity, the day's habits, five symptom groups scored 0 to 10 - and a flare log that asks about the last 48 hours of food, cycle, stress and sleep.\n\nIt reads a case as a pattern instead of a snapshot: a lead-and-lag view between skin and symptoms, a colour-blind-safe heat map, seven organ-skin axes, an audit at 30, 60 and 90 days. It records; it does not diagnose. Reading the pattern is the clinician's job.\n\nClinics are reporting skin damage from steroid cream misuse. For a case like that the record should belong to the patient: in their own browser, no account, exportable as JSON with the photos.\n\nhttps://drsamonline.github.io/skin-case-tracker/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #OfflineFirst #SkinHealth #DrSohilMomin",
  "link": "https://drsamonline.github.io/skin-case-tracker/",
  "screenshot": "state/pending/skin-case-tracker-shot.png",
  "keywords_used": [
@@ -27,5 +27,9 @@
   "#DrSohilMomin"
  ],
  "opening_device": "opens on the update itself - the checks now run on every change and the two live GitHub badges were replaced by counters drawn in the page",
- "status": "pending"
+ "status": "published",
+ "published_urn": "urn:li:share:7543936152697794561",
+ "published_at": "2026-12-30T12:39:00+05:30",
+ "published_with_image": true,
+ "approved_in_live_turn": "2026-12-30, Dr Momin: \"post with screenshot and humanised post\""
 }
