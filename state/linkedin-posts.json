@@ -42,7 +42,8 @@
   "app-organon-reader",
   "app-memory",
   "app-opd-register",
-  "skin-case-tracker"
+  "skin-case-tracker",
+  "remedy-finder"
  ],
  "_published_records": {
   "hpathy-cml-case": {
@@ -250,6 +251,16 @@
    "published_with_image": true,
    "approved_in_live_turn": "2026-12-30, Dr Momin: \"post with screenshot and humanised post\"",
    "link": "https://drsamonline.github.io/skin-case-tracker/"
+  },
+  "remedy-finder": {
+   "repo": "remedy-finder",
+   "kind": "rotation",
+   "date": "2026-12-31",
+   "published_urn": "urn:li:share:7544254149186686976",
+   "published_at": "2026-12-31T09:42:00+05:30",
+   "published_with_image": true,
+   "approved_in_live_turn": "2026-12-31, Dr Momin: \"POST WITH SCREENSHOT AND HUMANIZED\"",
+   "link": "https://drsamonline.github.io/remedy-finder/"
   }
  },
  "_published_detail": {
@@ -309,6 +320,16 @@
    "published_with_image": true,
    "approved_in_live_turn": "2026-12-30, Dr Momin: \"post with screenshot and humanised post\"",
    "link": "https://drsamonline.github.io/skin-case-tracker/"
+  },
+  "remedy-finder": {
+   "date": "2026-12-31",
+   "kind": "rotation",
+   "category": "medical-health",
+   "published_urn": "urn:li:share:7544254149186686976",
+   "published_at": "2026-12-31T09:42:00+05:30",
+   "published_with_image": true,
+   "approved_in_live_turn": "2026-12-31, Dr Momin: \"POST WITH SCREENSHOT AND HUMANIZED\"",
+   "link": "https://drsamonline.github.io/remedy-finder/"
   }
  }
 }
