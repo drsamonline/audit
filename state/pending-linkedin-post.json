@@ -1,35 +1,29 @@
 {
- "repo": "skin-case-tracker",
+ "repo": "remedy-finder",
  "category": "medical-health",
- "kind": "update",
- "date": "2026-12-30",
- "commentary": "Skin-Case Tracker got a small update last night.\n\nThe five automated checks now run on every change, not only when someone remembers to sweep. I also took out the two badges that fetched live numbers from GitHub; four counters are drawn inside the page instead, so nothing on the page calls out to a server.\n\nThe app is the HHMS dashboard from my book The Skin Is a Liar: History, Habits, Mapping, Symptoms. One entry a day - severity, the day's habits, five symptom groups scored 0 to 10 - and a flare log that asks about the last 48 hours of food, cycle, stress and sleep.\n\nIt reads a case as a pattern instead of a snapshot: a lead-and-lag view between skin and symptoms, a colour-blind-safe heat map, seven organ-skin axes, an audit at 30, 60 and 90 days. It records; it does not diagnose. Reading the pattern is the clinician's job.\n\nClinics are reporting skin damage from steroid cream misuse. For a case like that the record should belong to the patient: in their own browser, no account, exportable as JSON with the photos.\n\nhttps://drsamonline.github.io/skin-case-tracker/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #OfflineFirst #SkinHealth #DrSohilMomin",
- "link": "https://drsamonline.github.io/skin-case-tracker/",
- "screenshot": "state/pending/skin-case-tracker-shot.png",
- "keywords_used": [
-  "steroid cream misuse"
- ],
+ "kind": "rotation",
+ "date": "2026-12-31",
+ "commentary": "A rubric that only one remedy carries cannot tell you anything. A repertory earns its value from what it separates — so when I built the repertory mode in Remedy Finder, I dropped every single-remedy rubric.\n\nWhat was left: 39,737 rubrics from Repertorium Publicum (2008), each carried by at least two of the app's 297 remedies, with the printed grade kept. 9,353 of them are carried by exactly two — the sharpest material in the book.\n\nThree things I chose to show rather than hide:\n- Boericke 1906 covers 379 of roughly 700 entries, so 46 remedies have no Boericke quote and 8 have no verified source text.\n- Thermal tendency is stated for 135 of 297 remedies. The other 162 say \"not stated\", not a guess.\n- Every symptom shows the rubric behind it, and every quotation names its book and year.\n\nIt ranks similarity; it does not diagnose or prescribe. Reading a repertorisation is still the prescriber's work.\n\nhttps://drsamonline.github.io/remedy-finder/\n\n#Healthcare #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #OpenSource #DrSohilMomin",
+ "link": "https://drsamonline.github.io/remedy-finder/",
+ "screenshot": "state/pending/remedy-finder-shot.png",
+ "keywords_used": [],
  "trend_shortlist": [
-  "Bird flu confirmed in Kozhikode, Kerala; containment steps begun (The Hindu, 30 Dec 2026)",
-  "New Covid variant PJ.2.1: doctors in Telangana say be cautious, not panicky (New Indian Express, 30 Dec 2026)",
-  "Karnataka draft Rutu Taare policy on mid-life women's health; tighter checks on hysterectomies (ETHealthworld, 30 Dec 2026)",
-  "Chennai to screen migrant workers in commercial hubs for hypertension and diabetes (DT Next, 30 Dec 2026)",
-  "Clinics report skin damage from steroid and fairness creams used without guidance (The Hans India, 26 Dec 2026; Hindustan Times, 12 Dec 2026)",
-  "Tamil Nadu pharmacies asked to retain prescription copies for habit-forming drugs (New Indian Express, 30 Dec 2026)"
+  "Centre drafts national hospital standards: generic-name prescriptions, a qualified doctor round the clock (Mint, 31 Dec 2026)",
+  "Delhi orders Arogya Mandirs to run as DOTS centres with free TB drugs (Hindustan Times, 31 Dec 2026)",
+  "Cama Hospital Mumbai recommends mandatory newborn hearing screening; 3.25% of 862 infants flagged (Hindustan Times, 31 Dec 2026)",
+  "Karnataka draft 'Ruthu Taare' policy brings women's midlife health into public healthcare (The Hindu, 31 Dec 2026)",
+  "Maharashtra FDA survey exposes medicine markups of up to 2,841% (India Today, 31 Dec 2026)",
+  "Kochi health officials warn of food- and water-borne disease spread in the festive season (The Hindu, 31 Dec 2026)"
  ],
  "hashtags": [
   "#Healthcare",
-  "#DigitalHealth",
-  "#OpenSource",
+  "#Homeopathy",
+  "#MateriaMedica",
   "#ClinicalPractice",
   "#OfflineFirst",
-  "#SkinHealth",
+  "#OpenSource",
   "#DrSohilMomin"
  ],
- "opening_device": "opens on the update itself - the checks now run on every change and the two live GitHub badges were replaced by counters drawn in the page",
- "status": "published",
- "published_urn": "urn:li:share:7543936152697794561",
- "published_at": "2026-12-30T12:39:00+05:30",
- "published_with_image": true,
- "approved_in_live_turn": "2026-12-30, Dr Momin: \"post with screenshot and humanised post\""
+ "opening_device": "a rubric carried by one remedy cannot discriminate - opens on the single-remedy rubrics dropped from the repertory",
+ "status": "pending"
 }
