@@ -792,7 +792,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T00:44:55Z",
+   "pushed_at": "2027-01-01T00:50:23Z",
    "readable": true,
    "releases": [
     {
@@ -1118,7 +1118,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T05:43:59Z",
+   "pushed_at": "2027-01-01T00:51:53Z",
    "readable": true,
    "releases": [
     {
@@ -2360,7 +2360,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-29T12:49:21Z",
+   "pushed_at": "2027-01-01T10:34:59Z",
    "readable": true,
    "releases": [
     {
@@ -2519,7 +2519,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-31T10:29:47Z",
+   "pushed_at": "2027-01-01T03:03:47Z",
    "readable": true,
    "releases": [
     {
@@ -2742,7 +2742,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T09:40:03Z",
+   "pushed_at": "2027-01-01T11:40:36Z",
    "readable": true,
    "releases": [
     {
@@ -2958,7 +2958,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T10:29:28Z",
+   "pushed_at": "2026-12-31T12:44:26Z",
    "readable": true,
    "releases": [
     {
@@ -3798,7 +3798,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T10:41:16Z",
+   "pushed_at": "2027-01-01T00:28:39Z",
    "readable": true,
    "releases": [
     {
@@ -6086,7 +6086,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T05:25:10Z",
+   "pushed_at": "2027-01-01T00:46:50Z",
    "readable": true,
    "releases": [
     {
@@ -7453,7 +7453,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T04:12:47Z",
+   "pushed_at": "2027-01-01T03:41:58Z",
    "readable": true,
    "releases": [
     {
@@ -8169,7 +8169,7 @@
    "licence_file": "",
    "licence_spdx": null,
    "pages_status": null,
-   "pushed_at": "2026-12-31T10:36:42Z",
+   "pushed_at": "2027-01-01T03:08:40Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8764,7 +8764,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T05:25:42Z",
+   "pushed_at": "2026-12-31T12:40:51Z",
    "readable": true,
    "releases": [
     {
@@ -8910,7 +8910,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-30T11:59:06Z",
+   "pushed_at": "2026-12-31T12:28:15Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8953,7 +8953,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T07:17:19Z",
+   "pushed_at": "2027-01-01T07:34:52Z",
    "readable": true,
    "releases": [
     {
@@ -9012,7 +9012,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T05:23:28Z",
+   "pushed_at": "2027-01-01T03:54:53Z",
    "readable": true,
    "releases": [
     {
@@ -9079,7 +9079,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T05:48:12Z",
+   "pushed_at": "2026-12-31T12:43:50Z",
    "readable": true,
    "releases": [
     {
@@ -9177,9 +9177,16 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T10:30:26Z",
+   "pushed_at": "2027-01-01T03:00:34Z",
    "readable": true,
    "releases": [
+    {
+     "assets": [
+      "equastic-portable.exe",
+      "equastic.apk"
+     ],
+     "tag": "v1.19.1"
+    },
     {
      "assets": [
       "equastic-portable.exe",
@@ -10514,7 +10521,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-30T12:42:01Z",
+   "pushed_at": "2026-12-31T12:38:54Z",
    "readable": true,
    "releases": [
     {
@@ -11392,7 +11399,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-30T18:40:06Z",
+   "pushed_at": "2026-12-31T18:42:22Z",
    "readable": true,
    "releases": [
     {
@@ -12220,7 +12227,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T05:25:59Z",
+   "pushed_at": "2027-01-01T03:08:27Z",
    "readable": true,
    "releases": [
     {
@@ -13412,7 +13419,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T00:41:58Z",
+   "pushed_at": "2027-01-01T00:46:24Z",
    "readable": true,
    "releases": [
     {
