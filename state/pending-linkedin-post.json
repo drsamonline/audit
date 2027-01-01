@@ -1,13 +1,13 @@
 {
- "repo": "app-opd-register",
- "category": "medical-health",
- "kind": "update",
+ "repo": "ambient-sound-studio",
+ "category": "mind-mental-health",
+ "kind": "rotation",
  "date": "2027-01-01",
- "commentary": "I updated OPD Register this morning. The fix is one line of arithmetic: an age was coming out a year low on the morning of a birthday.\n\n1997-01-01 to 2027-01-01 is 10,957 days. Divided by 365.2425 it gives 29.9993, floored to 29. A person turning 30 was recorded as 29 on the one day it mattered. It now counts calendar years: the year difference, minus one if the birthday has not been reached.\n\nThe same morning the test runner reported \"0 of 141 passed\". It was matching a string the suite no longer prints, and the README had been edited to agree with it. Both are fixed. 141 pass.\n\nThe counting rules are written inside the app, so a report can be explained:\n- Gynecology is counted female-only, whatever the sex field says, and counted once.\n- Under 15 counts under Pediatrics as well as Medicine.\n- A holiday label takes a day out of the averages; its patients still count in the totals.\n\nEvery OPD visit in a district hospital is a row in a paper register. This is that register, one page, offline, no account, no network call.\n\nhttps://drsamonline.github.io/app-opd-register/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
- "link": "https://drsamonline.github.io/app-opd-register/",
- "screenshot": "state/pending/app-opd-register-shot.png",
+ "commentary": "Ambient Sound Studio has 25 sound layers - rain, thunder, cafe murmur, ocean, crickets, a cat purr, binaural beats - and not one audio file in it.\n\nEvery layer is generated in the browser from filtered noise, oscillators and modal partials. The wind chimes are inharmonic partials, each with its own decay time; the rain is filtered hiss with separate droplet impacts laid over it. The whole app is one HTML file, 137 KB.\n\nTwo decisions worth naming:\n\n- Exports are cut from several distinct crossfaded tiles, so a 10-minute WAV does not repeat audibly. A loop you can hear is the failure.\n- The only network request the app can ever make is the optional Opus encoder, about 230 KB. It asks first and says why; decline, or be offline, and it falls back to the browser's own recorder or plain WAV.\n\nIt carries a breathing guide (4-4-4-4, 4-7-8, 4-6) and binaural beats, because sleep and focus were what I built it for. No accounts, no telemetry, no cloud. It installs to a phone and speaks English, Hindi and Gujarati.\n\nhttps://drsamonline.github.io/ambient-sound-studio/\n\n#DigitalHealth #MentalHealth #Sleep #Wellness #OfflineFirst #Privacy #DrSohilMomin",
+ "link": "https://drsamonline.github.io/ambient-sound-studio/",
+ "screenshot": "state/pending/ambient-sound-studio-shot.png",
  "keywords_used": [
-  "OPD visits"
+  "sleep"
  ],
  "trend_shortlist": [
   "PGIMER Chandigarh crossed 30 lakh OPD visits in 2026 (healthandfamily.in, 1 Jan 2027)",
@@ -18,14 +18,14 @@
   "AI reading chest X-rays for TB screening where there is no radiologist (Indian Express, 1 Jan 2027)"
  ],
  "hashtags": [
-  "#Healthcare",
   "#DigitalHealth",
-  "#OpenSource",
-  "#ClinicalPractice",
+  "#MentalHealth",
+  "#Sleep",
+  "#Wellness",
   "#OfflineFirst",
-  "#MedicalApps",
+  "#Privacy",
   "#DrSohilMomin"
  ],
- "opening_device": "bug found on new year's morning: a patient's age came out a year low on their birthday (date arithmetic defect, named with the exact day count)",
+ "opening_device": "corpus fact of absence: a 25-layer sound mixer with not one audio file in it (every layer synthesised), then two named craft decisions",
  "status": "pending"
 }
