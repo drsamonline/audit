@@ -1,33 +1,31 @@
 {
- "repo": "remedy-finder",
+ "repo": "app-opd-register",
  "category": "medical-health",
- "kind": "rotation",
- "date": "2026-12-31",
- "commentary": "A rubric that only one remedy carries cannot tell you anything. A repertory earns its value from what it separates — so when I built the repertory mode in Remedy Finder, I dropped every single-remedy rubric.\n\nWhat was left: 39,737 rubrics from Repertorium Publicum (2008), each carried by at least two of the app's 297 remedies, with the printed grade kept. 9,353 of them are carried by exactly two — the sharpest material in the book.\n\nThree things I chose to show rather than hide:\n- Boericke 1906 covers 379 of roughly 700 entries, so 46 remedies have no Boericke quote and 8 have no verified source text.\n- Thermal tendency is stated for 135 of 297 remedies. The other 162 say \"not stated\", not a guess.\n- Every symptom shows the rubric behind it, and every quotation names its book and year.\n\nIt ranks similarity; it does not diagnose or prescribe. Reading a repertorisation is still the prescriber's work.\n\nhttps://drsamonline.github.io/remedy-finder/\n\n#Healthcare #Homeopathy #MateriaMedica #ClinicalPractice #OfflineFirst #OpenSource #DrSohilMomin",
- "link": "https://drsamonline.github.io/remedy-finder/",
- "screenshot": "state/pending/remedy-finder-shot.png",
- "keywords_used": [],
+ "kind": "update",
+ "date": "2027-01-01",
+ "commentary": "I updated OPD Register this morning. The fix is one line of arithmetic: an age was coming out a year low on the morning of a birthday.\n\n1997-01-01 to 2027-01-01 is 10,957 days. Divided by 365.2425 it gives 29.9993, floored to 29. A person turning 30 was recorded as 29 on the one day it mattered. It now counts calendar years: the year difference, minus one if the birthday has not been reached.\n\nThe same morning the test runner reported \"0 of 141 passed\". It was matching a string the suite no longer prints, and the README had been edited to agree with it. Both are fixed. 141 pass.\n\nThe counting rules are written inside the app, so a report can be explained:\n- Gynecology is counted female-only, whatever the sex field says, and counted once.\n- Under 15 counts under Pediatrics as well as Medicine.\n- A holiday label takes a day out of the averages; its patients still count in the totals.\n\nEvery OPD visit in a district hospital is a row in a paper register. This is that register, one page, offline, no account, no network call.\n\nhttps://drsamonline.github.io/app-opd-register/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #OfflineFirst #MedicalApps #DrSohilMomin",
+ "link": "https://drsamonline.github.io/app-opd-register/",
+ "screenshot": "state/pending/app-opd-register-shot.png",
+ "keywords_used": [
+  "OPD visits"
+ ],
  "trend_shortlist": [
-  "Centre drafts national hospital standards: generic-name prescriptions, a qualified doctor round the clock (Mint, 31 Dec 2026)",
-  "Delhi orders Arogya Mandirs to run as DOTS centres with free TB drugs (Hindustan Times, 31 Dec 2026)",
-  "Cama Hospital Mumbai recommends mandatory newborn hearing screening; 3.25% of 862 infants flagged (Hindustan Times, 31 Dec 2026)",
-  "Karnataka draft 'Ruthu Taare' policy brings women's midlife health into public healthcare (The Hindu, 31 Dec 2026)",
-  "Maharashtra FDA survey exposes medicine markups of up to 2,841% (India Today, 31 Dec 2026)",
-  "Kochi health officials warn of food- and water-borne disease spread in the festive season (The Hindu, 31 Dec 2026)"
+  "PGIMER Chandigarh crossed 30 lakh OPD visits in 2026 (healthandfamily.in, 1 Jan 2027)",
+  "Leprosy cases 41% above projections in FY26, per the 2025-26 NLEP report (ET Health, 1 Jan 2027)",
+  "Karnataka draft 'Ruthu Taare' policy brings women's midlife health from age 35 into public healthcare (The Hindu, 1 Jan 2027)",
+  "About 89.8 million Indian adults live with diabetes, 38.6 million undiagnosed (Indian Express, 1 Jan 2027)",
+  "Pooled prevalence of sleep disorders around 51% in Indian studies (Indian Express, 1 Jan 2027)",
+  "AI reading chest X-rays for TB screening where there is no radiologist (Indian Express, 1 Jan 2027)"
  ],
  "hashtags": [
   "#Healthcare",
-  "#Homeopathy",
-  "#MateriaMedica",
+  "#DigitalHealth",
+  "#OpenSource",
   "#ClinicalPractice",
   "#OfflineFirst",
-  "#OpenSource",
+  "#MedicalApps",
   "#DrSohilMomin"
  ],
- "opening_device": "a rubric carried by one remedy cannot discriminate - opens on the single-remedy rubrics dropped from the repertory",
- "status": "published",
- "published_urn": "urn:li:share:7544254149186686976",
- "published_at": "2026-12-31T09:42:00+05:30",
- "published_with_image": true,
- "approved_in_live_turn": "2026-12-31, Dr Momin: \"POST WITH SCREENSHOT AND HUMANIZED\""
+ "opening_device": "bug found on new year's morning: a patient's age came out a year low on their birthday (date arithmetic defect, named with the exact day count)",
+ "status": "pending"
 }
