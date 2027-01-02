@@ -24,6 +24,14 @@ honesty, no Apple targets.
     reports/2027-01-pages-rollout/PLAN.md   the plan
     docs/index.html in each batch-1 repo    the landing page
 
+## Added on the owner's follow-up
+
+- `reports/2027-01-pages-rollout/PLAN.md` gained a **Linux track**: 31 of 41 repos can run on
+  Linux (29 eframe apps, tp-radio's C99 edition, the-elder-crypts in any browser) and 10 are
+  Windows only. The track: ubuntu CI job, a screenshot from the Linux build into
+  `docs/assets/app-desktop.png`, a Linux release artifact, and a Linux line on the page.
+- `reports/2027-01-pages-rollout/pages-links.md`: the 41 Pages settings links and live URLs.
+
 ## Still open
 
 - Screenshots: no display on the build machine, so `docs/assets/app-desktop.png` is missing in
