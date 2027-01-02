@@ -62,7 +62,7 @@ counted, not estimated.
 
 | # | Work | Adopters | Why first |
 |---|---|---|---|
-| 1 | `egui-kit` crate, extract `apply_theme` and `run_gui` | 29 | biggest measured duplication, lowest risk |
+| 1 | `egui-kit` crate, extract `apply_theme` and `run_gui` | 29 | done 2027-01-02: crate pushed, all 29 adopted, CI green |
 | 2 | `winstate` crate | 6 + 3 | the state code is already the same shape |
 | 3 | commit `tools/landing_kit.py` in audit | next repos | the pages are done; the tool is not |
 | 4 | settle the omnishell overlaps | 4 repos | a product decision, not a refactor |
