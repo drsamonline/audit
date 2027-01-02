@@ -37,6 +37,31 @@ A demo page is only honest where the thing actually runs, which is the-elder-cry
    the build machine has no display. Every repo's PLAN.md already lists this as open.
 6. README link to the live page.
 
+
+## Linux track
+
+31 of the 41 can run on Linux; 10 cannot.
+
+| Group | Repos |
+|---|---|
+| Cross-platform eframe/egui apps, SPEC targets "Windows 10/11 & Linux" (29) | audix, clintrix, containr, croniq, datacmp, dayflow, deckr, docx2md, envx, ghostterm, homeo-suite, imgkit, invoix, iotrap, mediaforge, meetnote, netguard, nexdir, pdfx, pubz, regexr, renamx, restx, shet, signdoc, skycast, snipr, vclip, xtr |
+| Linux edition already in the tree (`langs/linux`, C99) | tp-radio |
+| Runs in any browser | the-elder-crypts |
+| Windows only (Win32, WASAPI, registry, ADB, driver store) | apvm, wvm, noor, omnishell, droidctl, drvscan, jetcopy, pkgwatch, portlock, traymini |
+
+What the Linux track adds, per repo:
+
+1. An `ubuntu-latest` job beside the Windows one: install the egui system libraries
+   (`libxkbcommon-dev`, `libxcb-render0-dev`, `libxcb-shape0-dev`, `libxcb-xfixes0-dev`,
+   `libgtk-3-dev`), then `cargo check`, `cargo test`, `cargo build --release`.
+2. A screenshot from the Linux build: run the release binary under `xvfb-run` and capture it into
+   `docs/assets/app-desktop.png` — the same file the landing page gate asks for, which is the one
+   surface no repo has yet.
+3. A Linux artifact on the release: `tar.gz` with the binary and the licence.
+4. A Linux line on the landing page and in the README, next to the Windows download.
+
+Nothing here is claimed until the ubuntu job is green in CI.
+
 ## Batches
 
 | Batch | Repos | Why now |
@@ -59,6 +84,7 @@ A demo page is only honest where the thing actually runs, which is the-elder-cry
 | 3 | Demo page for the-elder-crypts: build `dist/`, publish it at `docs/play/` | not started |
 | 4 | Documentation pass: README live link, stale entries out, CHANGELOG.md per repo | not started |
 | 5 | Fixes from each PLAN.md: unwrap calls (386 across 24 repos), tests for the 2 repos with none | not started |
+| 5b | Linux track: ubuntu CI job, Linux screenshot into docs/assets/app-desktop.png, Linux release artifact, README line (31 repos) | not started |
 | 6 | Session save; next session: cross-repo synthesis over the whole fleet | not started |
 
 ## Order of work
