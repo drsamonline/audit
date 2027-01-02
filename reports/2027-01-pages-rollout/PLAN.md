@@ -66,10 +66,10 @@ Nothing here is claimed until the ubuntu job is green in CI.
 
 | Batch | Repos | Why now |
 |---|---|---|
-| 1 | audix, croniq, deckr, shet, regexr | smallest single-window tools, quick wins |
-| 2 | datacmp, dayflow, docx2md, envx, imgkit | |
-| 3 | invoix, iotrap, mediaforge, meetnote, nexdir | |
-| 4 | pdfx, pubz, renamx, restx, signdoc | |
+| 1 | audix, croniq, deckr, shet, regexr | done 2027-01-02 |
+| 2 | datacmp, dayflow, docx2md, envx, imgkit | done 2027-01-02 |
+| 3 | invoix, iotrap, mediaforge, meetnote, nexdir | done 2027-01-02 |
+| 4 | pdfx, pubz, renamx, restx, signdoc | done 2027-01-02 |
 | 5 | skycast, snipr, vclip, xtr, ghostterm | |
 | 6 | netguard, containr, clintrix, homeo-suite, omnishell | larger windows |
 | 7 | apvm, wvm, noor, tp-radio, the-elder-crypts | the big five, the-elder-crypts gets the demo |
@@ -80,7 +80,7 @@ Nothing here is claimed until the ubuntu job is green in CI.
 | Phase | Work | State |
 |---|---|---|
 | 1 | Landing page kit: support block, portrait, QR, badge generator, builder | in progress |
-| 2 | Batches 1–8: one landing page per repo, pushed, verified with `tools/verify.py` | batch 1 landed (5 repos) |
+| 2 | Batches 1–8: one landing page per repo, pushed, verified with `tools/verify.py` | batches 1–4 landed (20 repos) |
 | 3 | Demo page for the-elder-crypts: build `dist/`, publish it at `docs/play/` | not started |
 | 4 | Documentation pass: README live link, stale entries out, CHANGELOG.md per repo | not started |
 | 5 | Fixes from each PLAN.md: unwrap calls (386 across 24 repos), tests for the 2 repos with none | not started |
