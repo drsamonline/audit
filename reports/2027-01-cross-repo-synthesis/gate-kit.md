@@ -8,7 +8,7 @@
 | `meta` | 41 of 41 ok | |
 | `docs` | 41 of 41 ok | 0 checked — the gate looks for JSDoc on JS exports; these are Rust |
 | `assets` | 41 of 41 ok | after adding `ASSETS.json` to every repo today |
-| `claims` | 0 of 41 | README states no "N passed" count, so there is nothing to check against |
+| `claims` | 39 of 41 | after the runner and the README count landed 2027-01-02 |
 
 ## What I added
 
@@ -16,12 +16,19 @@
 `source: own`, `licence: own`, `author: Dr Sohil Momin`. 10–20 entries per repo (the card, six
 badges, favicon, portrait, UPI QR, the screenshot where there is one).
 
-## What is still open
+## claims: the runner, added 2027-01-02
 
-**claims.** The gate wants the README to state the number its suite printed, and a runner to
-print it. The repos carry `tests: N passing` in a shields badge, which the gate cannot read, and
-the Rust runner is `cargo test`, whose output format the gate does not parse. Adopting it means a
-small Rust runner shim — a real piece of work, not a copy.
+- 29 eframe apps: `tools/claims_runner.sh` (bash) sums every `test result:` line from
+  `cargo test` and prints one `N passed`. `GATE.json` names it as the runner; the README states
+  the count; the ubuntu job runs `node gate-kit.js claims`.
+- 10 Windows-only Rust repos (six utilities, apvm, wvm, omnishell, noor): the same runner in
+  Node (`tools/claims_runner.cjs`), because the runner string is spawned by cmd.exe on a Windows
+  runner and `VAR=value cmd` is not cmd syntax. noor runs `cd app && cargo test`; the three
+  workspaces run `cargo test --workspace`.
+- **39 of 41 pass the claims gate.** omnishell's README claimed 67; the suite printed 60 — the
+  count was corrected to 60, which is also what its badge said.
+- Not adopted: the-elder-crypts (vitest; no count in the README yet) and tp-radio (C, no test
+  framework — `make check` is its self-test).
 
 **the-elder-crypts' root `index.html`** is the Vite dev entry: it links `./manifest.json`,
 `./favicon.ico`, `./icon-192.png`, which Vite serves from `public/` at build time and which do not
