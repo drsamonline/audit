@@ -1,18 +1,18 @@
 {
- "count": 223,
+ "count": 267,
  "repos": {
   "APEX": {
    "archived": false,
    "default_branch": "main",
    "description": "A browser-based open-world superpower simulation built on Three.js (WebGPU + TSL), Rust/WASM and Rapier. Batch 1 of 7 is playable.",
-   "docs_index": true,
+   "docs_index": false,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/APEX/",
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-29T11:10:08Z",
+   "pushed_at": "2027-01-02T08:07:05Z",
    "readable": true,
    "releases": [
     {
@@ -40,7 +40,10 @@
     "package-lock.json",
     "package.json",
     "play.html",
+    "robots.txt",
     "scripts",
+    "shots",
+    "sitemap.xml",
     "src",
     "stream.png",
     "test-node.js",
@@ -222,7 +225,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-21T18:36:55Z",
+   "pushed_at": "2027-01-02T06:59:02Z",
    "readable": true,
    "releases": [
     {
@@ -279,6 +282,7 @@
     "rust-toolchain.toml",
     "scripts",
     "src",
+    "test-node.js",
     "tools"
    ],
    "topics": [
@@ -300,8 +304,8 @@
    "description": "Universal Offline Workstation Pre-Flight Guard, SHA-256 Delta Backup Vault & SQLite Desk Register 100% localhost-only Windows utility combining a zero-dependency Rust CLI (clinicdesk.exe) and zero-console Win10 Colourful Box Flask + SQLite GUI (ClinicDesk_GUI.exe).",
    "docs_index": false,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/ClinicDesk/",
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
@@ -479,8 +483,8 @@
    "description": "Universal Offline Multi-Drive Organizer, Archive Peeker, SHA-256 Deduplicator & Large Bloat Auditor Auto-discovers every fixed & removable Windows volume (C:\\\u2013Z:\\), explains every file routing decision, peeks inside archives (.zip, .7z, .rar, .tar), finds exact SHA-256 duplicates & large bloat files, and writes byte-verified reversible Undo Ledgers",
    "docs_index": false,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/DriveVault/",
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
@@ -592,7 +596,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-29T10:54:28Z",
+   "pushed_at": "2027-01-01T12:46:03Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -890,14 +894,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "Description A Doom-style 2.5D arena FPS in the browser \u2014 procedural sector maps, three weapons, zero external assets. Built with Three.js.",
-   "docs_index": true,
+   "docs_index": false,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/Hellgate/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-21T08:24:46Z",
+   "pushed_at": "2027-01-02T06:44:25Z",
    "readable": true,
    "releases": [
     {
@@ -944,7 +948,6 @@
     "START-HERE.md",
     "VERSION",
     "assets",
-    "docs",
     "documentation",
     "favicon.svg",
     "index.html",
@@ -969,8 +972,8 @@
    "description": "100% Offline Hahnemannian Materia Medica, Differential Repertorizer, Organon of Medicine & Case Journal Standalone zero-dependency Rust binaries (homeopathy.exe & Homeopathy_GUI.exe) with all datasets and UI assets compressed inside \u2014 requiring zero external Python, Flask, or data folders at runtime.",
    "docs_index": false,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/Homeopathy/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
@@ -1006,11 +1009,11 @@
   "HybridKit": {
    "archived": false,
    "default_branch": "main",
-   "description": "",
+   "description": "HybridKit \u2014 Windows 10/11 Image Debloat, Tweak & Rust Suite Builder",
    "docs_index": false,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/HybridKit/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
@@ -1118,7 +1121,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2027-01-01T00:51:53Z",
+   "pushed_at": "2027-01-01T12:57:03Z",
    "readable": true,
    "releases": [
     {
@@ -2519,7 +2522,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2027-01-01T03:03:47Z",
+   "pushed_at": "2027-01-02T07:02:28Z",
    "readable": true,
    "releases": [
     {
@@ -2742,7 +2745,7 @@
    "licence_file": "",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2027-01-01T11:40:36Z",
+   "pushed_at": "2027-01-02T07:22:26Z",
    "readable": true,
    "releases": [
     {
@@ -2803,11 +2806,11 @@
   "OMI": {
    "archived": false,
    "default_branch": "main",
-   "description": "office-micro-installer",
+   "description": "Modular Microsoft Office Click-to-Run (C2R) installer, in-place modifier, channel switcher, and idempotent telemetry/privacy optimizer for Windows 10 (1809+) and Windows 11, built on .NET 8 / C# 12.",
    "docs_index": false,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/OMI/",
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
@@ -3518,8 +3521,8 @@
    "description": "A portable, single-file terminal with tabs and split panes \u2014 same promise as All4ONE and MyChrome: download one file, run it, delete it to uninstall. No installer, no registry, no admin rights.",
    "docs_index": false,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/Terminal/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
@@ -3791,14 +3794,14 @@
    "archived": false,
    "default_branch": "main",
    "description": "A town that builds itself. One hero who has to hold it.",
-   "docs_index": true,
+   "docs_index": false,
    "fork": false,
    "has_pages": true,
    "homepage": "https://drsamonline.github.io/Veldra/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2027-01-01T00:28:39Z",
+   "pushed_at": "2027-01-02T07:30:08Z",
    "readable": true,
    "releases": [
     {
@@ -3824,7 +3827,9 @@
     "package-lock.json",
     "package.json",
     "play",
+    "robots.txt",
     "serve.py",
+    "sitemap.xml",
     "tools"
    ],
    "topics": [
@@ -3847,8 +3852,8 @@
    "description": "Universal Hardware-Adaptive Rust CLI + Zero-Console Windows 10/11 Flask GUI Auto-detects CPU, GPU, SSD/HDD, RAM tier & laptop/desktop profile on any PC to apply reversible tweaks, Focus Mode, Snapshot Rollback, and portable PC Blueprints.",
    "docs_index": false,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/WinForge/",
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
@@ -3885,8 +3890,8 @@
    "description": "Zero-Dependency Rust CLI + Zero-Console Windows 10 Flask GUI for WinGet Search, install, uninstall, update all apps, and trigger Force Install, Force Update & Force Uninstall (with unambiguous MSI Registry {GUID} recovery).",
    "docs_index": false,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/WinGetPro/",
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
@@ -3923,8 +3928,8 @@
    "description": "WinPERust \u2014 Micro Windows 10/11 PE & Rust Recovery Suite",
    "docs_index": false,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/WinPERust/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
@@ -4279,7 +4284,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:38:17Z",
+   "pushed_at": "2027-01-02T07:09:02Z",
    "readable": true,
    "releases": [
     {
@@ -7291,6 +7296,52 @@
     "test.yml"
    ]
   },
+  "apvm": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Portable zero-WSL Android APK and game runner for Windows, pure Rust + Win32",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/apvm/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:36:33Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "ENHANCEMENTS.md",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "README.txt",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "crates",
+    "docs",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "art-kit": {
    "archived": false,
    "default_branch": "main",
@@ -7453,7 +7504,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2027-01-01T03:41:58Z",
+   "pushed_at": "2027-01-02T09:04:12Z",
    "readable": true,
    "releases": [
     {
@@ -7491,6 +7542,54 @@
     "health.yml",
     "licence-check.yml",
     "python-lint.yml"
+   ]
+  },
+  "audix": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Per-app audio mixer: CLI and native GUI for Windows and Linux",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/audix/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:10:26Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "audix-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "awesome-singlefile-tools": {
@@ -7571,7 +7670,7 @@
   "badge-kit": {
    "archived": false,
    "default_branch": "main",
-   "description": "",
+   "description": "badge-kit \u2014 local SVG badges, no image service",
    "docs_index": true,
    "fork": false,
    "has_pages": false,
@@ -8108,6 +8207,54 @@
     "build-apps.yml"
    ]
   },
+  "clintrix": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Bedside clinical workbench: calculators, infusions, NEWS2 triage, drug interactions",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/clintrix/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:16Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "clintrix-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "code-kit": {
    "archived": false,
    "default_branch": "main",
@@ -8169,10 +8316,11 @@
    "licence_file": "",
    "licence_spdx": null,
    "pages_status": null,
-   "pushed_at": "2027-01-01T03:08:40Z",
+   "pushed_at": "2027-01-02T08:08:23Z",
    "readable": true,
    "releases": [],
    "root_files": [
+    ".github",
     ".gitignore",
     "Astur",
     "INDEX.md",
@@ -8183,6 +8331,7 @@
     "RustWTM",
     "SESSION-STATE.md",
     "START-HERE.md",
+    "TOOLCHAIN.md",
     "VoidTweaker",
     "alacritty",
     "andromeda",
@@ -8243,7 +8392,9 @@
    ],
    "topics": [],
    "upstream": null,
-   "workflow_files": []
+   "workflow_files": [
+    "checks.yml"
+   ]
   },
   "compfactory": {
    "archived": false,
@@ -8420,6 +8571,54 @@
     "build-apps.yml",
     "ci.yml",
     "repair-src.yml"
+   ]
+  },
+  "containr": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Docker and Podman dashboard: CLI and native GUI with live logs and prune",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/containr/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:18Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "containr-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "control-panel": {
@@ -8599,6 +8798,54 @@
    "upstream": null,
    "workflow_files": []
   },
+  "croniq": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Cron validator, plain-English explainer and next 10 runs timeline",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/croniq/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:20Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "croniq-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "crypto-kit": {
    "archived": false,
    "default_branch": "main",
@@ -8707,7 +8954,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-29T02:23:45Z",
+   "pushed_at": "2027-01-02T06:54:27Z",
    "readable": true,
    "releases": [
     {
@@ -8834,11 +9081,11 @@
    "docs_index": true,
    "fork": false,
    "has_pages": true,
-   "homepage": "",
+   "homepage": "https://drsamonline.github.io/data-workbench/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-21T12:46:52Z",
+   "pushed_at": "2027-01-02T06:10:26Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8860,17 +9107,162 @@
    "upstream": null,
    "workflow_files": [
     "build-apps.yml",
+    "jekyll-gh-pages.yml",
     "test.yml"
+   ]
+  },
+  "datacmp": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Zero-copy mmap viewer for large CSV, TSV and JSONL files",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/datacmp/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:23Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "datacmp-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "dayflow": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Calendar, date diff, checklist and task-bound Pomodoro in one desktop window",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/dayflow/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:25Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "dayflow-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "deckr": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Fullscreen Markdown slide presenter for the desktop",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/deckr/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:27Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "deckr-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "diagram-kit": {
    "archived": false,
    "default_branch": "main",
-   "description": "",
+   "description": "A diagram in a document should be text in the repository, not a binary nobody can diff. Four kinds, one file, no dependencies: the same input gives the same bytes, so a diagram can be reviewed like code and a diff says what changed.",
    "docs_index": true,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/diagram-kit/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
@@ -8899,6 +9291,97 @@
     "test.yml"
    ]
   },
+  "docx2md": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Streaming DOCX to Markdown converter with a native GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/docx2md/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:30Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "docx2md-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "droidctl": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Android device and package manager over ADB: CLI and Win32 GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/droidctl/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:36:24Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v1.0.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "STATE.md",
+    "VERIFY.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "drsamonline": {
    "archived": false,
    "default_branch": "main",
@@ -8910,7 +9393,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T12:28:15Z",
+   "pushed_at": "2027-01-02T10:32:56Z",
    "readable": true,
    "releases": [],
    "root_files": [
@@ -8953,7 +9436,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2027-01-01T07:34:52Z",
+   "pushed_at": "2027-01-02T07:02:50Z",
    "readable": true,
    "releases": [
     {
@@ -9001,6 +9484,113 @@
     "refresh-hub.yml"
    ]
   },
+  "drsohil-site": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Source for Dr Sohil Momin's personal site, with a weekly check of the dated figures",
+   "docs_index": false,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/drsohil-site/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T06:45:28Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    "ASSETS.json",
+    "LICENSE",
+    "PAGES.json",
+    "README.md",
+    "scripts",
+    "src",
+    "tests"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "check-figures.yml"
+   ]
+  },
+  "drvscan": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Windows driver inventory, health audit, backup verification and update utility",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/drvscan/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:36:25Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v1.0.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "STATE.md",
+    "VERIFY.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "egui-kit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "egui-kit: the theme, console attach and worker loop the 29 eframe apps share",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:59:59Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.toml",
+    "GATE.json",
+    "LICENSE",
+    "README.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "eldervale": {
    "archived": false,
    "default_branch": "main",
@@ -9012,7 +9602,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2027-01-01T03:54:53Z",
+   "pushed_at": "2027-01-02T06:38:22Z",
    "readable": true,
    "releases": [
     {
@@ -9042,10 +9632,8 @@
     "editor",
     "eldervale-itch.zip",
     "game",
-    "index.html",
     "package-lock.json",
     "package.json",
-    "play",
     "test-node.js",
     "tests",
     "tools",
@@ -9065,6 +9653,54 @@
    "upstream": null,
    "workflow_files": [
     "build-apps.yml",
+    "ci.yml"
+   ]
+  },
+  "envx": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Masked .env inspector and PATH health auditor: CLI and GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/envx/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:32Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "envx-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
     "ci.yml"
    ]
   },
@@ -9177,9 +9813,16 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2027-01-01T03:00:34Z",
+   "pushed_at": "2027-01-02T06:44:54Z",
    "readable": true,
    "releases": [
+    {
+     "assets": [
+      "equastic-portable.exe",
+      "equastic.apk"
+     ],
+     "tag": "v1.19.3"
+    },
     {
      "assets": [
       "equastic-portable.exe",
@@ -9561,7 +10204,7 @@
   "gate-kit": {
    "archived": false,
    "default_branch": "main",
-   "description": "",
+   "description": "gate-kit \u2014 six self-checks a repository runs on itself",
    "docs_index": true,
    "fork": false,
    "has_pages": false,
@@ -9654,6 +10297,54 @@
    "upstream": null,
    "workflow_files": [
     "build-apps.yml"
+   ]
+  },
+  "ghostterm": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "256 KB cyclic mmap PTY logger and session resurrector: CLI and GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/ghostterm/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:34Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "ghostterm-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "heavenzip": {
@@ -9904,6 +10595,54 @@
     "release.yml"
    ]
   },
+  "homeo-suite": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Five-tab homeopathic clinical suite: biochem, miasm, remedy, plus, labels",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/homeo-suite/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:37Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "homeo-suite-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "homoeopathic-materia-medica-repertory-json": {
    "archived": false,
    "default_branch": "main",
@@ -9961,11 +10700,11 @@
   "i18n-kit": {
    "archived": false,
    "default_branch": "main",
-   "description": "",
+   "description": "The gettext pipeline a browser app actually needs. Zero dependencies, one file, works offline in Node and in a page.",
    "docs_index": true,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/i18n-kit/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
@@ -10126,6 +10865,193 @@
     "test.yml"
    ]
   },
+  "imgkit": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Image format converter, 6-layer .ico builder and EXIF scrubber",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/imgkit/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:39Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "imgkit-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "invoix": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Native GUI TOML invoice editor and vector A4 PDF compiler",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/invoix/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:41Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "invoix-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "iotrap": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "100 ms disk latency and per-PID stall tracer: CLI and GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/iotrap/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:43Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "iotrap-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "jetcopy": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "High-speed Windows file copy, sync and verify utility: CLI and GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/jetcopy/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:36:27Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v1.0.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "STATE.md",
+    "VERIFY.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "kinemorph": {
    "archived": false,
    "default_branch": "main",
@@ -10137,7 +11063,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "MIT",
    "pages_status": null,
-   "pushed_at": "2026-12-29T18:50:31Z",
+   "pushed_at": "2027-01-01T15:45:29Z",
    "readable": true,
    "releases": [
     {
@@ -10521,7 +11447,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T12:38:54Z",
+   "pushed_at": "2027-01-02T06:36:28Z",
    "readable": true,
    "releases": [
     {
@@ -11018,6 +11944,102 @@
     "test.yml"
    ]
   },
+  "mediaforge": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "FFmpeg media studio: audio demux, lossless trim, GIF, 2-pass compress",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/mediaforge/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:45Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "mediaforge-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "meetnote": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Native GUI meeting notes composer and Markdown exporter",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/meetnote/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:48Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "meetnote-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "ml-kit": {
    "archived": false,
    "default_branch": "main",
@@ -11399,7 +12421,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-31T18:42:22Z",
+   "pushed_at": "2027-01-01T18:45:10Z",
    "readable": true,
    "releases": [
     {
@@ -11632,7 +12654,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-13T04:39:55Z",
+   "pushed_at": "2027-01-02T06:53:44Z",
    "readable": true,
    "releases": [
     {
@@ -11676,6 +12698,7 @@
     ".github",
     ".gitignore",
     "AUDIT.md",
+    "GATE.json",
     "LICENSE",
     "PAGES.json",
     "PRIVACY.md",
@@ -11848,6 +12871,102 @@
     "test.yml"
    ]
   },
+  "netguard": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Socket and PID inspector, process killer and timed firewall port lock",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/netguard/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:50Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "netguard-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "nexdir": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Fast repo and project launcher with .git/HEAD telemetry",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/nexdir/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:52Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "nexdir-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "nodus": {
    "archived": false,
    "default_branch": "main",
@@ -11913,6 +13032,48 @@
     "build.yaml",
     "monkey-test.yaml",
     "static-analysis.yaml"
+   ]
+  },
+  "noor": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Offline Quran and Hadith reader with search, marks and an Insert tool for Windows",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/noor/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:36:37Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v1.0.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "STATE.md",
+    "VERIFY.md",
+    "app",
+    "assets",
+    "docs",
+    "packs",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "offline-pdf-toolkit": {
@@ -11987,6 +13148,51 @@
    "upstream": null,
    "workflow_files": [
     "build-apps.yml"
+   ]
+  },
+  "omnishell": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Pure-Win32 card-based control hub for the modular native Windows utility suite",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/omnishell/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:41:32Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v0.2.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "assets",
+    "crates",
+    "docs",
+    "omnishell-crates",
+    "omnishell",
+    "scripts",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "open-materia-medica": {
@@ -12106,6 +13312,54 @@
     "test.yml"
    ]
   },
+  "pdfx": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Low-memory PDF text inspector, metadata viewer and page splitter",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/pdfx/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:55Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "pdfx-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "pico": {
    "archived": false,
    "default_branch": "main",
@@ -12214,6 +13468,49 @@
     "ci.yml",
     "python-lint.yml",
     "release.yml"
+   ]
+  },
+  "pkgwatch": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Installed software inventory, winget update check and silent install/uninstall wrapper",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/pkgwatch/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:36:28Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v1.0.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "STATE.md",
+    "VERIFY.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "planner-pro": {
@@ -12326,6 +13623,49 @@
     "test.yml"
    ]
   },
+  "portlock": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "USB and removable drive security: autorun scanner, quarantine vault, drive vaccination",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/portlock/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:36:30Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v1.0.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "STATE.md",
+    "VERIFY.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "profile-kit": {
    "archived": false,
    "default_branch": "main",
@@ -12371,6 +13711,54 @@
    "workflow_files": [
     "python-lint.yml",
     "test.yml"
+   ]
+  },
+  "pubz": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "HTML to EPUB3 compiler and chapter builder with a native GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/pubz/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:21:57Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "pubz-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "raylib-starter": {
@@ -12511,6 +13899,54 @@
    "workflow_files": [
     "build-apps.yml",
     "test.yml"
+   ]
+  },
+  "regexr": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Live regex tester with highlighter and capture inspector",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/regexr/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:22:00Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "regexr-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "remedy-finder": {
@@ -12695,6 +14131,54 @@
     "test.yml"
    ]
   },
+  "renamx": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Safe dry-run batch renamer with collision guard and undo: CLI and GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/renamx/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:22:02Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "renamx-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "repertory-kit": {
    "archived": false,
    "default_branch": "main",
@@ -12788,6 +14272,54 @@
     "test.yml"
    ]
   },
+  "restx": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "API client, cURL importer and DNS, TCP, TTFB latency profiler",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/restx/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:22:05Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "restx-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "retro-strike": {
    "archived": false,
    "default_branch": "main",
@@ -12799,7 +14331,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-29T16:13:45Z",
+   "pushed_at": "2027-01-02T06:57:45Z",
    "readable": true,
    "releases": [
     {
@@ -12917,11 +14449,11 @@
   "sandbox-kit": {
    "archived": false,
    "default_branch": "main",
-   "description": "",
+   "description": "Run an untrusted command with a stated blast radius \u2014 or refuse. Zero dependencies, one file. The JavaScript implementation of the contract in Samhati's docs/EXEC-TIER.md, for pico's actions and any Node host that turns text into a process.",
    "docs_index": true,
    "fork": false,
-   "has_pages": false,
-   "homepage": "",
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/sandbox-kit/",
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
@@ -12961,7 +14493,7 @@
    "licence_file": "LICENSE",
    "licence_spdx": "NOASSERTION",
    "pages_status": null,
-   "pushed_at": "2026-12-20T11:10:20Z",
+   "pushed_at": "2027-01-02T07:56:10Z",
    "readable": true,
    "releases": [
     {
@@ -13044,6 +14576,7 @@
     ".nojekyll",
     "ASSETS.json",
     "CHANGELOG.md",
+    "Cargo.lock",
     "Cargo.toml",
     "LICENSE",
     "PLAN.md",
@@ -13057,7 +14590,8 @@
     "docs",
     "index.html",
     "rust-toolchain.toml",
-    "scripts"
+    "scripts",
+    "test-node.js"
    ],
    "topics": [],
    "upstream": null,
@@ -13165,6 +14699,102 @@
    "upstream": null,
    "workflow_files": [
     "test.yml"
+   ]
+  },
+  "shet": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "26x100 micro-spreadsheet with formula evaluator and cycle guard",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/shet/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:22:07Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "shet-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "signdoc": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Streaming SHA-256 document stamper and integrity verifier: CLI and GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/signdoc/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:22:10Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "signdoc-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "skills": {
@@ -13279,6 +14909,54 @@
    "workflow_files": [
     "build-apps.yml",
     "gate.yml"
+   ]
+  },
+  "skycast": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Async weather widget with a 2 second timeout (wttr.in)",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/skycast/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:22:12Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "skycast-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "smartbill-app": {
@@ -13510,6 +15188,54 @@
     "test.yml"
    ]
   },
+  "snipr": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "In-memory Python, shell and JSON scratchpad with timeout guard",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/snipr/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:22:14Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "snipr-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
   "sorex": {
    "archived": false,
    "default_branch": "main",
@@ -13714,7 +15440,7 @@
   "sw-kit": {
    "archived": false,
    "default_branch": "main",
-   "description": "",
+   "description": "sw-kit \u2014 the service worker and the offline page, generated",
    "docs_index": true,
    "fork": false,
    "has_pages": false,
@@ -13914,7 +15640,7 @@
   "test-kit": {
    "archived": false,
    "default_branch": "main",
-   "description": "",
+   "description": "test-kit \u2014 the four tests a single-file app needs",
    "docs_index": true,
    "fork": false,
    "has_pages": false,
@@ -13945,6 +15671,56 @@
    "upstream": null,
    "workflow_files": [
     "test.yml"
+   ]
+  },
+  "the-elder-crypts": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "First-person retro 3D dungeon crawler in the browser, built with Three.js and Vite",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/the-elder-crypts/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:58:59Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".editorconfig",
+    ".github",
+    ".gitignore",
+    "AGENTS.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "PLAY.bat",
+    "README.md",
+    "assets",
+    "docs",
+    "index.html",
+    "package-lock.json",
+    "package.json",
+    "play.sh",
+    "public",
+    "scripts",
+    "src",
+    "test",
+    "vite.config.js"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "the-symphony-companion": {
@@ -14125,6 +15901,89 @@
    "upstream": null,
    "workflow_files": [
     "test.yml"
+   ]
+  },
+  "tp-radio": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "TP Radio: ultra-compact multi-edition Windows media player in C++, C# and x64 assembly",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/tp-radio/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:55:05Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v1.0.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "assets",
+    "dist",
+    "docs",
+    "langs",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "traymini": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Window manager: hide to tray, always-on-top, opacity, auto-rules and hotkeys",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/traymini/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "NOASSERTION",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:36:31Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v1.0.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "STATE.md",
+    "VERIFY.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "trestle": {
@@ -14388,6 +16247,54 @@
    "workflow_files": [
     "build-apps.yml",
     "check-sw.yml"
+   ]
+  },
+  "vclip": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "50-item clipboard ring with transforms and visual diff",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/vclip/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:22:17Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "vclip-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "volumen": {
@@ -14902,6 +16809,133 @@
    "upstream": null,
    "workflow_files": [
     "test.yml"
+   ]
+  },
+  "winstate": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "winstate: atomic state.json, .json.bad quarantine and the test-mode guard the Windows utilities share",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": false,
+   "homepage": "",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T09:00:00Z",
+   "readable": true,
+   "releases": [],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.toml",
+    "GATE.json",
+    "LICENSE",
+    "README.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "wvm": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Windows app packer and virtualizer: single-EXE packing, VFS and virtual registry in Rust",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/wvm/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:36:34Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "ENHANCEMENTS.md",
+    "GATE.json",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "crates",
+    "docs",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
+   ]
+  },
+  "xtr": {
+   "archived": false,
+   "default_branch": "main",
+   "description": "Universal archive and PE-SFX overlay extractor: CLI and GUI",
+   "docs_index": true,
+   "fork": false,
+   "has_pages": true,
+   "homepage": "https://drsamonline.github.io/xtr/",
+   "licence_file": "LICENSE",
+   "licence_spdx": "MIT",
+   "pages_status": null,
+   "pushed_at": "2027-01-02T08:22:19Z",
+   "readable": true,
+   "releases": [
+    {
+     "assets": [
+      "xtr-linux-x64.tar.gz"
+     ],
+     "tag": "v0.1.0"
+    }
+   ],
+   "root_files": [
+    ".github",
+    ".gitignore",
+    "ARCHITECTURE.md",
+    "ASSETS.json",
+    "CHANGELOG.md",
+    "Cargo.lock",
+    "Cargo.toml",
+    "GATE.json",
+    "GUI_PLAN.md",
+    "LICENSE",
+    "PLAN.md",
+    "README.md",
+    "ROADMAP.md",
+    "SPEC.md",
+    "TASKS.md",
+    "assets",
+    "docs",
+    "src",
+    "tools"
+   ],
+   "topics": [],
+   "upstream": null,
+   "workflow_files": [
+    "ci.yml"
    ]
   },
   "ziptastic": {
