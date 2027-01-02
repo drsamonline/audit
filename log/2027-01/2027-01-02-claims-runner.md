@@ -21,3 +21,14 @@
 
     gh run list -> 39 of 39 Rust repos green with the claims step
     reports/2027-01-cross-repo-synthesis/gate-kit.md
+
+## The last two
+
+- **the-elder-crypts:** `npx vitest run` locally printed `Tests 221 passed (70 files)`, so the
+  README now states 221. Its first CI run failed with "require is not defined in ES module
+  scope" — the repo is `"type": "module"`, so the workflow fetches gate-kit as `gate-kit.cjs`.
+  Green.
+- **tp-radio:** `tools/claims_runner.sh` runs `make -C langs/linux check` and prints `1 passed`;
+  the C edition has no test framework and the self-check is one assertion. Green.
+
+**41 of 41 pass the claims gate.**
