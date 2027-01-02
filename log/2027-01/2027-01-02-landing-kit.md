@@ -12,3 +12,10 @@ Usage:
 
     python3 tools/landing_kit.py <repo_dir> <config.json>
     python3 tools/verify.py <repo_dir>
+
+## The links check found two 404s
+
+`verify.py` checks that images resolve, not links. Two landing pages linked `docs/SPEC.md` from
+inside `docs/` (a 404 on Pages), and apvm's SPEC sits at the repo root, so its link points at the
+GitHub blob instead. `tools/links_check.py` is the new check: every local href/src in docs/ must
+resolve. 41 repos, 0 broken.
