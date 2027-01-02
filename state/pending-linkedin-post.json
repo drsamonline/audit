@@ -1,31 +1,28 @@
 {
- "repo": "ambient-sound-studio",
- "category": "mind-mental-health",
- "kind": "rotation",
- "date": "2027-01-01",
- "commentary": "Ambient Sound Studio has 25 sound layers - rain, thunder, cafe murmur, ocean, crickets, a cat purr, binaural beats - and not one audio file in it.\n\nEvery layer is generated in the browser from filtered noise, oscillators and modal partials. The wind chimes are inharmonic partials, each with its own decay time; the rain is filtered hiss with separate droplet impacts laid over it. The whole app is one HTML file, 137 KB.\n\nTwo decisions worth naming:\n\n- Exports are cut from several distinct crossfaded tiles, so a 10-minute WAV does not repeat audibly. A loop you can hear is the failure.\n- The only network request the app can ever make is the optional Opus encoder, about 230 KB. It asks first and says why; decline, or be offline, and it falls back to the browser's own recorder or plain WAV.\n\nIt carries a breathing guide (4-4-4-4, 4-7-8, 4-6) and binaural beats, because sleep and focus were what I built it for. No accounts, no telemetry, no cloud. It installs to a phone and speaks English, Hindi and Gujarati.\n\nhttps://drsamonline.github.io/ambient-sound-studio/\n\n#DigitalHealth #MentalHealth #Sleep #Wellness #OfflineFirst #Privacy #DrSohilMomin",
- "link": "https://drsamonline.github.io/ambient-sound-studio/",
- "screenshot": "state/pending/ambient-sound-studio-shot.png",
- "keywords_used": [
-  "sleep"
- ],
+ "repo": "app-opd-register",
+ "category": "medical-health",
+ "kind": "update",
+ "date": "2027-01-02",
+ "commentary": "OPD Register was updated yesterday, and the fix is worth telling you about.\n\nA patient's age came out a year low on the morning of their birthday. The app divided days by 365.2425 and rounded down: 1 January 1997 to 1 January 2027 is 10,957 days, and 10,957 / 365.2425 = 29.9993, which it read as 29. Age is now counted in calendar years.\n\nThe second defect was in my own test runner. It looked for 'N/M assertions passed' while the suite prints '141 passed, 0 failed', so it reported 0 of 141 - and the README had been edited to match that wrong number. It now reads 141 passed, 0 failed, 5 of 5 gates ok.\n\nWhy it matters at the desk: the register tallies an Indian district hospital OPD the way the paper register does. Under 15 counts in Pediatrics as well, gynecology is female-only, and a half-typed row is still saved.\n\nOffline, no account, no server, one page that opens from a USB stick.\n\nhttps://drsamonline.github.io/app-opd-register/\n\n#Healthcare #DigitalHealth #OpenSource #ClinicalPractice #OfflineFirst #MedicalApps",
+ "link": "https://drsamonline.github.io/app-opd-register/",
+ "screenshot": "state/pending/app-opd-register-shot.png",
+ "keywords_used": [],
  "trend_shortlist": [
-  "PGIMER Chandigarh crossed 30 lakh OPD visits in 2026 (healthandfamily.in, 1 Jan 2027)",
-  "Leprosy cases 41% above projections in FY26, per the 2025-26 NLEP report (ET Health, 1 Jan 2027)",
-  "Karnataka draft 'Ruthu Taare' policy brings women's midlife health from age 35 into public healthcare (The Hindu, 1 Jan 2027)",
-  "About 89.8 million Indian adults live with diabetes, 38.6 million undiagnosed (Indian Express, 1 Jan 2027)",
-  "Pooled prevalence of sleep disorders around 51% in Indian studies (Indian Express, 1 Jan 2027)",
-  "AI reading chest X-rays for TB screening where there is no radiologist (Indian Express, 1 Jan 2027)"
+  "KFD (monkey fever) outbreak, Karnataka - 36 cases, one death",
+  "Delhi TB prevalence 747 per 100,000 vs 312 nationally, expert committee",
+  "Substance use disorder action plan (National Drug Dependence Treatment Centre review)",
+  "Karnataka 'Ruthu Taare' draft policy on women's midlife health",
+  "Draft uniform minimum hospital standards, feedback by 15 January 2027",
+  "Nipah virus cases in Telangana"
  ],
  "hashtags": [
+  "#Healthcare",
   "#DigitalHealth",
-  "#MentalHealth",
-  "#Sleep",
-  "#Wellness",
+  "#OpenSource",
+  "#ClinicalPractice",
   "#OfflineFirst",
-  "#Privacy",
-  "#DrSohilMomin"
+  "#MedicalApps"
  ],
- "opening_device": "corpus fact of absence: a 25-layer sound mixer with not one audio file in it (every layer synthesised), then two named craft decisions",
+ "opening_device": "update notice opening on a birthday age-calculation bug",
  "status": "pending"
 }
