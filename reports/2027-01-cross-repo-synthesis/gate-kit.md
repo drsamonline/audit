@@ -35,4 +35,5 @@ badges, favicon, portrait, UPI QR, the screenshot where there is one).
 
 **the-elder-crypts' root `index.html`** is the Vite dev entry: it links `./manifest.json`,
 `./favicon.ico`, `./icon-192.png`, which Vite serves from `public/` at build time and which do not
-exist at the repo root. It is the only page the links gate had to be told about.
+exist at the repo root. GATE.json now declares it: `"ignore": ["index.html"]` — the gate's own
+way of saying a file is not a page.
