@@ -3,16 +3,18 @@
 Pick **Deploy from a branch → main → /docs** on each page. The live URL is
 https://drsamonline.github.io/<repo>/ once Pages is on.
 
-| Repo (settings link) | Live URL | Batch | Linux |
-|---|---|---|---|
-| [apvm](https://github.com/drsamonline/apvm/settings/pages) | https://drsamonline.github.io/apvm/ | 7 | Windows only |
+Pages already on: apvm, clintrix, containr, croniq, datacmp (all main /docs, 2027-01-02).
+
+| Repo (settings link) | Live URL | Batch | Linux | Pages |
+|---|---|---|---|---|
+| [apvm](https://github.com/drsamonline/apvm/settings/pages) | https://drsamonline.github.io/apvm/ | 7 | Windows only  on |
 | [wvm](https://github.com/drsamonline/wvm/settings/pages) | https://drsamonline.github.io/wvm/ | 7 | Windows only |
 | [noor](https://github.com/drsamonline/noor/settings/pages) | https://drsamonline.github.io/noor/ | 7 | Windows only |
 | [audix](https://github.com/drsamonline/audix/settings/pages) | https://drsamonline.github.io/audix/ | 1 | yes |
-| [clintrix](https://github.com/drsamonline/clintrix/settings/pages) | https://drsamonline.github.io/clintrix/ | 6 | yes |
-| [containr](https://github.com/drsamonline/containr/settings/pages) | https://drsamonline.github.io/containr/ | 6 | yes |
-| [croniq](https://github.com/drsamonline/croniq/settings/pages) | https://drsamonline.github.io/croniq/ | 1 | yes |
-| [datacmp](https://github.com/drsamonline/datacmp/settings/pages) | https://drsamonline.github.io/datacmp/ | 2 | yes |
+| [clintrix](https://github.com/drsamonline/clintrix/settings/pages) | https://drsamonline.github.io/clintrix/ | 6 | yes  on |
+| [containr](https://github.com/drsamonline/containr/settings/pages) | https://drsamonline.github.io/containr/ | 6 | yes  on |
+| [croniq](https://github.com/drsamonline/croniq/settings/pages) | https://drsamonline.github.io/croniq/ | 1 | yes  on |
+| [datacmp](https://github.com/drsamonline/datacmp/settings/pages) | https://drsamonline.github.io/datacmp/ | 2 | yes  on |
 | [dayflow](https://github.com/drsamonline/dayflow/settings/pages) | https://drsamonline.github.io/dayflow/ | 2 | yes |
 | [deckr](https://github.com/drsamonline/deckr/settings/pages) | https://drsamonline.github.io/deckr/ | 1 | yes |
 | [meetnote](https://github.com/drsamonline/meetnote/settings/pages) | https://drsamonline.github.io/meetnote/ | 3 | yes |
