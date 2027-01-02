@@ -14,8 +14,10 @@ honesty, no Apple targets.
 
 - Wrote `reports/2027-01-pages-rollout/PLAN.md` — tiers, batches, phases, the Pages setting.
 - Told the owner the one setting to pick: **main → /docs**, same for all 41.
-- Started batch 1: landing pages for audix, croniq, deckr, shet, regexr, each its own design,
-  with the house support block, the portrait and the UPI QR committed beside it.
+- Batch 1 landed: landing pages for audix, croniq, deckr, shet, regexr, each its own design,
+  with the house support block, the portrait, the UPI QR, a favicon and six local badges.
+  Each one reads 52 checks · 0 failed in `tools/verify.py`; the 8 warnings are the app-shaped
+  checks a Windows desktop app cannot meet (no docs/play/, no screenshot).
 
 ## Evidence
 

@@ -55,7 +55,7 @@ A demo page is only honest where the thing actually runs, which is the-elder-cry
 | Phase | Work | State |
 |---|---|---|
 | 1 | Landing page kit: support block, portrait, QR, badge generator, builder | in progress |
-| 2 | Batches 1–8: one landing page per repo, pushed, verified with `tools/verify.py` | batch 1 started |
+| 2 | Batches 1–8: one landing page per repo, pushed, verified with `tools/verify.py` | batch 1 landed (5 repos) |
 | 3 | Demo page for the-elder-crypts: build `dist/`, publish it at `docs/play/` | not started |
 | 4 | Documentation pass: README live link, stale entries out, CHANGELOG.md per repo | not started |
 | 5 | Fixes from each PLAN.md: unwrap calls (386 across 24 repos), tests for the 2 repos with none | not started |
@@ -63,5 +63,5 @@ A demo page is only honest where the thing actually runs, which is the-elder-cry
 
 ## Order of work
 
-Quick wins first: the five small tools in batch 1 get a page each this session. Each batch is
+Quick wins first: batch 1 landed on 2027-01-02 — audix, croniq, deckr, shet, regexr, each 52 checks 0 failed in `tools/verify.py`. Each batch is
 pushed and verified before the next one starts, and this file is updated as batches land.
