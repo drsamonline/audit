@@ -84,7 +84,7 @@ Nothing here is claimed until the ubuntu job is green in CI.
 | 3 | Demo page for the-elder-crypts: build `dist/`, publish it at `docs/play/` | done 2027-01-02 |
 | 4 | Documentation pass: README live link, stale entries out, CHANGELOG.md per repo | not started |
 | 5 | Fixes from each PLAN.md: unwrap calls (386 across 24 repos), tests for the 2 repos with none | not started |
-| 5b | Linux track: ubuntu CI job, Linux screenshot into docs/assets/app-desktop.png, Linux release artifact, README line (31 repos) | ubuntu CI + screenshot done for the 29 (2027-01-02); artifact + README line open |
+| 5b | Linux track: ubuntu CI job, Linux screenshot into docs/assets/app-desktop.png, Linux release artifact, README line (31 repos) | done for the 29 (2027-01-02) |
 | 6 | Session save; next session: cross-repo synthesis over the whole fleet | not started |
 
 ## Order of work

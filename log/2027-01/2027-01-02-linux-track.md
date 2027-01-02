@@ -30,3 +30,12 @@
 - Linux release artifact (tar.gz) on each release, and a Linux line in the README.
 - the-elder-crypts and tp-radio already build on ubuntu (node / make); the 10 Windows-only
   repos have no Linux job by design.
+
+## Added after the first pass
+
+- The linux job now packages `target/release/<app>` + LICENSE into `<repo>-linux-x64.tar.gz`,
+  uploads it as an artifact, and attaches it to the release (`gh release upload --clobber`,
+  `permissions: contents: write`). **29 of 29 releases carry the Linux asset.**
+- Each README got a Linux line: CI on ubuntu-latest, and the tar.gz on the release.
+- snipr's Windows job flaked once: `runs_shell_in_memory_via_stdin` hit the 15 s timeout because
+  PowerShell was slow to start on the runner. The test timeout is 30 s now; green.
