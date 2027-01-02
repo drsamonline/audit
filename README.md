@@ -33,6 +33,8 @@ what moved.
     tools/fix_licence_badges.py        make a badge say what its LICENSE grants
     tools/presentation_audit.py        landing page, app, badges, shots, support block, per repo
     tools/verify.py                    the repo-presentation skill's gate, copied verbatim
+    tools/landing_kit.py               one config in, docs/index.html + six badges + the support assets out
+    tools/assets/                      support-block.html, support-portrait.jpg, upi-qr.svg
 
 Five report sets live here so far: `reports/2026-11-fleet-audit/` (the whole estate read end to
 end), `reports/2026-11-forge-release/` (the plan to ship the control plane as one release),
