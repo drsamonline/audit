@@ -70,18 +70,18 @@ Nothing here is claimed until the ubuntu job is green in CI.
 | 2 | datacmp, dayflow, docx2md, envx, imgkit | done 2027-01-02 |
 | 3 | invoix, iotrap, mediaforge, meetnote, nexdir | done 2027-01-02 |
 | 4 | pdfx, pubz, renamx, restx, signdoc | done 2027-01-02 |
-| 5 | skycast, snipr, vclip, xtr, ghostterm | |
-| 6 | netguard, containr, clintrix, homeo-suite, omnishell | larger windows |
-| 7 | apvm, wvm, noor, tp-radio, the-elder-crypts | the big five, the-elder-crypts gets the demo |
-| 8 | droidctl, drvscan, jetcopy, pkgwatch, portlock, traymini | the 1.0.0 utilities |
+| 5 | skycast, snipr, vclip, xtr, ghostterm | done 2027-01-02 |
+| 6 | netguard, containr, clintrix, homeo-suite, omnishell | done 2027-01-02 |
+| 7 | apvm, wvm, noor, tp-radio, the-elder-crypts | done 2027-01-02 · the-elder-crypts demo live at docs/play/ |
+| 8 | droidctl, drvscan, jetcopy, pkgwatch, portlock, traymini | done 2027-01-02 |
 
 ## Phases
 
 | Phase | Work | State |
 |---|---|---|
 | 1 | Landing page kit: support block, portrait, QR, badge generator, builder | in progress |
-| 2 | Batches 1–8: one landing page per repo, pushed, verified with `tools/verify.py` | batches 1–4 landed (20 repos) |
-| 3 | Demo page for the-elder-crypts: build `dist/`, publish it at `docs/play/` | not started |
+| 2 | Batches 1–8: one landing page per repo, pushed, verified with `tools/verify.py` | done: 41 of 41 |
+| 3 | Demo page for the-elder-crypts: build `dist/`, publish it at `docs/play/` | done 2027-01-02 |
 | 4 | Documentation pass: README live link, stale entries out, CHANGELOG.md per repo | not started |
 | 5 | Fixes from each PLAN.md: unwrap calls (386 across 24 repos), tests for the 2 repos with none | not started |
 | 5b | Linux track: ubuntu CI job, Linux screenshot into docs/assets/app-desktop.png, Linux release artifact, README line (31 repos) | not started |
